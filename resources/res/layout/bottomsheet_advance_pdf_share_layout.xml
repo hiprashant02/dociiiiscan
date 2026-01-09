@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:id="@+id/share_bottom_sheet_container" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16dp" android:layout_marginRight="8dp" android:layout_marginBottom="8dp">
+        <com.google.android.material.textview.MaterialTextView android:textAppearance="?attr/textAppearanceBody2" android:id="@+id/share_format_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/share_as_pdf"/>
+        <View android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"/>
+        <com.google.android.material.button.MaterialButtonToggleGroup android:id="@+id/pdf_image_toggle_button" android:layout_width="wrap_content" android:layout_height="wrap_content" app:checkedButton="@+id/pdf_button" app:selectionRequired="true" app:singleSelection="true" style="@style/TextAppearance.AppCompat.Headline">
+            <Button android:id="@+id/pdf_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/pdf" style="?attr/materialButtonOutlinedStyleSecondaryColor"/>
+            <Button android:id="@+id/image_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/jpeg" style="?attr/materialButtonOutlinedStyleSecondaryColor"/>
+        </com.google.android.material.button.MaterialButtonToggleGroup>
+    </LinearLayout>
+    <View android:layout_width="match_parent" android:layout_height="1dp" style="@style/DividerStyle"/>
+    <com.google.android.material.switchmaterial.SwitchMaterial android:textAppearance="?attr/textAppearanceBody2" android:gravity="start|center_vertical" android:id="@+id/password_switch" android:background="?attr/selectableItemBackground" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16dp" android:layout_marginRight="8dp" android:text="@string/enable_password_protection"/>
+    <View android:layout_width="match_parent" android:layout_height="1dp" style="@style/DividerStyle"/>
+    <com.google.android.material.switchmaterial.SwitchMaterial android:textAppearance="?attr/textAppearanceBody2" android:gravity="start|center_vertical" android:id="@+id/create_long_image" android:background="?attr/selectableItemBackground" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16dp" android:layout_marginRight="8dp" android:text="@string/create_long_image"/>
+    <View android:id="@+id/long_image_view" android:layout_width="match_parent" android:layout_height="1dp" style="@style/DividerStyle"/>
+    <com.google.android.material.switchmaterial.SwitchMaterial android:textAppearance="?attr/textAppearanceBody2" android:gravity="start|center_vertical" android:id="@+id/create_zip" android:background="?attr/selectableItemBackground" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16dp" android:layout_marginRight="8dp" android:text="@string/create_zip_file"/>
+    <View android:id="@+id/share_all_divider" android:layout_width="match_parent" android:layout_height="1dp" style="@style/DividerStyle"/>
+    <com.google.android.material.switchmaterial.SwitchMaterial android:textAppearance="?attr/textAppearanceBody2" android:gravity="start|center_vertical" android:id="@+id/share_all_checkbox" android:background="?attr/selectableItemBackground" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16dp" android:layout_marginRight="8dp" android:text="@string/save_all"/>
+    <View android:layout_width="match_parent" android:layout_height="1dp" style="@style/DividerStyle"/>
+</LinearLayout>

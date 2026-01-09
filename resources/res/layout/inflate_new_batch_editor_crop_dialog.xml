@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent">
+    <com.cv.lufick.common.helper.CustomViewPager android:id="@+id/viewpager" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@+id/bottom_menu_layout"/>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/bottom_menu_layout" android:background="?attr/bottomToolbarBGColor" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <RelativeLayout android:orientation="horizontal" android:padding="8dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.google.android.material.card.MaterialCardView android:id="@+id/left_icon" android:focusable="true" android:clickable="true" android:layout_width="40dp" android:layout_height="40dp" android:foreground="?attr/selectableItemBackground" android:layout_marginStart="8dp" app:cardCornerRadius="20dp" app:cardElevation="4dp">
+                <com.mikepenz.iconics.view.IconicsImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" app:iiv_color="?attr/iconColorPrimary" app:iiv_icon="cmd_chevron_left" app:iiv_padding="8dp" app:iiv_size="32dp"/>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.chip.Chip android:gravity="center" android:id="@+id/page_no_chip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/app_name" android:layout_centerInParent="true" android:elevation="4dp" style="@style/Widget.MaterialComponents.Chip.Action"/>
+            <com.google.android.material.card.MaterialCardView android:layout_gravity="center" android:id="@+id/right_icon" android:layout_width="40dp" android:layout_height="40dp" android:layout_marginEnd="8dp" android:layout_alignParentEnd="true" app:cardCornerRadius="20dp" app:cardElevation="4dp">
+                <com.mikepenz.iconics.view.IconicsImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" app:iiv_color="?attr/iconColorPrimary" app:iiv_icon="cmd_chevron_right" app:iiv_padding="8dp" app:iiv_size="32dp"/>
+            </com.google.android.material.card.MaterialCardView>
+        </RelativeLayout>
+        <View android:layout_width="match_parent" android:layout_height="1dp" style="@style/DividerStyle"/>
+        <com.cv.lufick.common.helper.HorizontalRecyclerView android:scrollbarSize="2dp" android:scrollbarAlwaysDrawHorizontalTrack="true" android:layout_gravity="center" android:id="@+id/menu_recycler_view" android:scrollbars="horizontal" android:layout_width="match_parent" android:layout_height="match_parent" android:fadeScrollbars="true"/>
+        <View android:layout_width="match_parent" android:layout_height="1dp" style="@style/DividerStyle"/>
+    </LinearLayout>
+</RelativeLayout>

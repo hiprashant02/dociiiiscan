@@ -1,0 +1,27 @@
+package com.google.android.gms.internal.ads;
+
+import java.lang.ref.WeakReference;
+/* compiled from: com.google.android.gms:play-services-ads@@24.2.0 */
+/* loaded from: classes3.dex */
+public final class zzcgt implements zzhey {
+    private final zzcgo zza;
+
+    public zzcgt(zzcgo zzcgoVar) {
+        this.zza = zzcgoVar;
+    }
+
+    public static WeakReference zzc(zzcgo zzcgoVar) {
+        WeakReference zzg = zzcgoVar.zzg();
+        zzhfg.zzb(zzg);
+        return zzg;
+    }
+
+    public final WeakReference zza() {
+        return zzc(this.zza);
+    }
+
+    @Override // com.google.android.gms.internal.ads.zzhfn, com.google.android.gms.internal.ads.zzhfm
+    public final /* synthetic */ Object zzb() {
+        return zzc(this.zza);
+    }
+}

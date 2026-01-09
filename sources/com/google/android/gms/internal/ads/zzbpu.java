@@ -1,0 +1,54 @@
+package com.google.android.gms.internal.ads;
+
+import android.os.RemoteException;
+import com.google.android.gms.ads.AdError;
+import com.google.android.gms.ads.mediation.MediationAdLoadCallback;
+import com.google.android.gms.ads.mediation.MediationInterstitialAd;
+/* JADX INFO: Access modifiers changed from: package-private */
+/* compiled from: com.google.android.gms:play-services-ads-api@@24.2.0 */
+/* loaded from: classes3.dex */
+public final class zzbpu implements MediationAdLoadCallback {
+    final /* synthetic */ zzbpe zza;
+    final /* synthetic */ zzbpz zzb;
+
+    /* JADX INFO: Access modifiers changed from: package-private */
+    public zzbpu(zzbpz zzbpzVar, zzbpe zzbpeVar) {
+        this.zza = zzbpeVar;
+        this.zzb = zzbpzVar;
+    }
+
+    @Override // com.google.android.gms.ads.mediation.MediationAdLoadCallback
+    public final void onFailure(AdError adError) {
+        Object obj;
+        try {
+            obj = this.zzb.zza;
+            String canonicalName = obj.getClass().getCanonicalName();
+            int code = adError.getCode();
+            String message = adError.getMessage();
+            String domain = adError.getDomain();
+            com.google.android.gms.ads.internal.util.client.zzo.zze(canonicalName + "failed to loaded mediation ad: ErrorCode = " + code + ". ErrorMessage = " + message + ". ErrorDomain = " + domain);
+            zzbpe zzbpeVar = this.zza;
+            zzbpeVar.zzh(adError.zza());
+            zzbpeVar.zzi(adError.getCode(), adError.getMessage());
+            zzbpeVar.zzg(adError.getCode());
+        } catch (RemoteException e10) {
+            com.google.android.gms.ads.internal.util.client.zzo.zzh("", e10);
+        }
+    }
+
+    @Override // com.google.android.gms.ads.mediation.MediationAdLoadCallback
+    public final /* bridge */ /* synthetic */ Object onSuccess(Object obj) {
+        try {
+            this.zzb.zzf = (MediationInterstitialAd) obj;
+            this.zza.zzo();
+        } catch (RemoteException e10) {
+            com.google.android.gms.ads.internal.util.client.zzo.zzh("", e10);
+        }
+        return new zzbpp(this.zza);
+    }
+
+    @Override // com.google.android.gms.ads.mediation.MediationAdLoadCallback
+    public final void onFailure(String str) {
+        onFailure(new AdError(0, str, AdError.UNDEFINED_DOMAIN));
+    }
+}

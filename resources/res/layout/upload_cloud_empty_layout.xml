@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@+id/bucket_empty_view" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerInParent="true">
+    <com.mikepenz.iconics.view.IconicsImageView android:layout_width="100dp" android:layout_height="100dp" android:layout_margin="4dp" app:iiv_color="?attr/iconColorPrimary" app:iiv_icon="cmd_file_cloud" app:iiv_size="100dp"/>
+    <TextView android:textSize="18sp" android:textColor="@color/md_grey_500" android:gravity="center" android:layout_gravity="center" android:padding="4dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/no_files_found" android:maxLines="1"/>
+    <TextView android:textSize="18sp" android:textColor="@color/md_grey_500" android:gravity="center" android:layout_gravity="center" android:padding="4dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/you_have_nt_uploaded_any_files_on_cloud"/>
+</LinearLayout>

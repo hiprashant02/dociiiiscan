@@ -1,0 +1,73 @@
+package com.github.javiersantos.materialstyleddialogs;
+/* loaded from: classes2.dex */
+public final class R$layout {
+    public static final int abc_action_bar_title_item = 2131558400;
+    public static final int abc_action_bar_up_container = 2131558401;
+    public static final int abc_action_menu_item_layout = 2131558402;
+    public static final int abc_action_menu_layout = 2131558403;
+    public static final int abc_action_mode_bar = 2131558404;
+    public static final int abc_action_mode_close_item_material = 2131558405;
+    public static final int abc_activity_chooser_view = 2131558406;
+    public static final int abc_activity_chooser_view_list_item = 2131558407;
+    public static final int abc_alert_dialog_button_bar_material = 2131558408;
+    public static final int abc_alert_dialog_material = 2131558409;
+    public static final int abc_alert_dialog_title_material = 2131558410;
+    public static final int abc_dialog_title_material = 2131558412;
+    public static final int abc_expanded_menu_layout = 2131558413;
+    public static final int abc_list_menu_item_checkbox = 2131558414;
+    public static final int abc_list_menu_item_icon = 2131558415;
+    public static final int abc_list_menu_item_layout = 2131558416;
+    public static final int abc_list_menu_item_radio = 2131558417;
+    public static final int abc_popup_menu_header_item_layout = 2131558418;
+    public static final int abc_popup_menu_item_layout = 2131558419;
+    public static final int abc_screen_content_include = 2131558420;
+    public static final int abc_screen_simple = 2131558421;
+    public static final int abc_screen_simple_overlay_action_mode = 2131558422;
+    public static final int abc_screen_toolbar = 2131558423;
+    public static final int abc_search_dropdown_item_icons_2line = 2131558424;
+    public static final int abc_search_view = 2131558425;
+    public static final int abc_select_dialog_material = 2131558426;
+    public static final int md_dialog_basic = 2131558892;
+    public static final int md_dialog_basic_check = 2131558893;
+    public static final int md_dialog_custom = 2131558895;
+    public static final int md_dialog_input = 2131558896;
+    public static final int md_dialog_input_check = 2131558897;
+    public static final int md_dialog_list = 2131558898;
+    public static final int md_dialog_list_check = 2131558899;
+    public static final int md_dialog_progress = 2131558900;
+    public static final int md_dialog_progress_indeterminate = 2131558901;
+    public static final int md_dialog_progress_indeterminate_horizontal = 2131558902;
+    public static final int md_listitem = 2131558903;
+    public static final int md_listitem_multichoice = 2131558904;
+    public static final int md_listitem_singlechoice = 2131558905;
+    public static final int md_stub_actionbuttons = 2131558908;
+    public static final int md_stub_progress = 2131558912;
+    public static final int md_stub_progress_indeterminate = 2131558913;
+    public static final int md_stub_progress_indeterminate_horizontal = 2131558914;
+    public static final int md_stub_titleframe = 2131558915;
+    public static final int md_stub_titleframe_lesspadding = 2131558916;
+    public static final int notification_action = 2131558972;
+    public static final int notification_action_tombstone = 2131558973;
+    public static final int notification_media_action = 2131558974;
+    public static final int notification_media_cancel_action = 2131558975;
+    public static final int notification_template_big_media = 2131558976;
+    public static final int notification_template_big_media_custom = 2131558977;
+    public static final int notification_template_big_media_narrow = 2131558978;
+    public static final int notification_template_big_media_narrow_custom = 2131558979;
+    public static final int notification_template_custom_big = 2131558980;
+    public static final int notification_template_icon_group = 2131558981;
+    public static final int notification_template_lines_media = 2131558982;
+    public static final int notification_template_media = 2131558983;
+    public static final int notification_template_media_custom = 2131558984;
+    public static final int notification_template_part_chronometer = 2131558985;
+    public static final int notification_template_part_time = 2131558986;
+    public static final int select_dialog_item_material = 2131559110;
+    public static final int select_dialog_multichoice_material = 2131559111;
+    public static final int select_dialog_singlechoice_material = 2131559112;
+    public static final int style_dialog_header_icon = 2131559134;
+    public static final int style_dialog_header_title = 2131559135;
+    public static final int support_simple_spinner_dropdown_item = 2131559141;
+
+    private R$layout() {
+    }
+}

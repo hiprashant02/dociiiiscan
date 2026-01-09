@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:id="@+id/crop_view" android:background="?attr/imageBackgroundColor" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@+id/bottom_layout" android:background="?attr/bottomToolbarBGColor" android:layout_width="match_parent" android:layout_height="50dp" android:layout_alignParentBottom="true">
+        <com.cv.lufick.editor.docscannereditor.ext.internal.cmp.componentview.customview.btn.CloseBtn android:background="?attr/selectableItemBackgroundBorderless" android:focusable="true" android:clickable="true" android:scaleType="center" style="@style/HeaderToolbarButtonStyle"/>
+        <LinearLayout android:textSize="14sp" android:orientation="horizontal" android:clickable="true" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1">
+            <ImageButton android:layout_gravity="center" android:id="@+id/expand_selection" android:background="?attr/selectableItemBackgroundBorderless" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="2" android:contentDescription="@string/expand_collapse_selection" app:tint="?attr/iconColorPrimary"/>
+            <ImageButton android:layout_gravity="center" android:id="@+id/rotate_left" android:background="?attr/selectableItemBackgroundBorderless" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="2" android:contentDescription="@string/expand_collapse_selection" app:tint="?attr/iconColorPrimary"/>
+            <ImageButton android:layout_gravity="center" android:id="@+id/rotate_right" android:background="?attr/selectableItemBackgroundBorderless" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="2" android:contentDescription="@string/expand_collapse_selection" app:tint="?attr/iconColorPrimary"/>
+            <com.facebook.shimmer.ShimmerFrameLayout android:layout_gravity="center" android:id="@+id/shimmer_view_container" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="2" app:shimmer_base_color="?attr/iconColorPrimary" app:shimmer_colored="true" app:shimmer_duration="3000" app:shimmer_highlight_color="?attr/colorSecondary" app:shimmer_tilt="40">
+                <ImageView android:layout_gravity="center" android:id="@+id/component_help_button" android:scaleType="center" style="@style/HeaderToolbarButtonStyle"/>
+            </com.facebook.shimmer.ShimmerFrameLayout>
+        </LinearLayout>
+        <com.cv.lufick.editor.docscannereditor.ext.internal.cmp.componentview.customview.btn.OkBtn android:id="@+id/component_okbutton" android:background="?attr/selectableItemBackgroundBorderless" android:focusable="true" android:clickable="true" android:scaleType="center" style="@style/HeaderToolbarButtonStyle"/>
+    </LinearLayout>
+    <RelativeLayout android:id="@+id/crop_container" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="8dp" android:layout_above="@+id/bottom_layout">
+        <FrameLayout android:layout_gravity="center" android:id="@+id/source_parent_frame" android:layout_width="match_parent" android:layout_height="match_parent">
+            <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@+id/sourceImageView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/scanPadding" android:adjustViewBounds="true"/>
+            <com.cv.lufick.editor.docscannereditor.view.PolygonView android:layout_gravity="center" android:id="@+id/polygonView" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layoutDirection="ltr"/>
+        </FrameLayout>
+        <com.cv.lufick.common.helper.ImageMagnifier android:id="@+id/imageMagnifier" android:layout_width="match_parent" android:layout_height="match_parent"/>
+        <ProgressBar android:id="@+id/edge_loading_view" android:layout_width="32dp" android:layout_height="32dp" android:layout_marginLeft="32dp" android:layout_centerInParent="true" android:layout_marginStart="32dp"/>
+    </RelativeLayout>
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_above="@+id/bottom_layout" style="@style/DividerStyle"/>
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_alignParentBottom="true" style="@style/DividerStyle"/>
+</RelativeLayout>

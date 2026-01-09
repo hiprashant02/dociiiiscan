@@ -1,0 +1,30 @@
+package com.google.api.client.util;
+
+import java.util.ArrayList;
+import java.util.Collection;
+import java.util.Iterator;
+/* loaded from: classes3.dex */
+public final class Lists {
+    private Lists() {
+    }
+
+    public static <E> ArrayList<E> newArrayList() {
+        return new ArrayList<>();
+    }
+
+    public static <E> ArrayList<E> newArrayListWithCapacity(int i10) {
+        return new ArrayList<>(i10);
+    }
+
+    public static <E> ArrayList<E> newArrayList(Iterable<? extends E> iterable) {
+        return iterable instanceof Collection ? new ArrayList<>(Collections2.cast(iterable)) : newArrayList(iterable.iterator());
+    }
+
+    public static <E> ArrayList<E> newArrayList(Iterator<? extends E> it2) {
+        ArrayList<E> newArrayList = newArrayList();
+        while (it2.hasNext()) {
+            newArrayList.add(it2.next());
+        }
+        return newArrayList;
+    }
+}

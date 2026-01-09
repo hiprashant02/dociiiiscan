@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+    <RelativeLayout android:id="@+id/copied_item_list_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@+id/bottom_list_layout">
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/copied_item_list" android:background="@color/grey_400" android:layout_width="match_parent" android:layout_height="match_parent"/>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/crop_rotare_empty_view" android:background="@color/white" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerInParent="true">
+            <ImageView android:gravity="center" android:layout_gravity="center" android:layout_width="200dp" android:layout_height="200dp" android:src="@drawable/gdocs1"/>
+            <TextView android:textSize="30dp" android:gravity="center" android:layout_width="match_parent" android:layout_height="100dp" android:text="@string/sorry_no_text_to_clipboard" android:shadowColor="@color/grey_700" android:shadowRadius="20" android:layout_centerInParent="true" android:outlineSpotShadowColor="@color/colorPrimaryDark"/>
+        </LinearLayout>
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:id="@+id/bottom_list_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <include android:layout_width="match_parent" android:layout_height="@dimen/toolbar_height" layout="@layout/pes_option_list"/>
+        <include layout="@layout/ps_title_bar"/>
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/camera_flash_recycle_view" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <com.google.android.material.button.MaterialButton android:textSize="12sp" android:textColor="@color/white" android:layout_gravity="right" android:id="@+id/flashlight_close_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="8dp" android:text="@string/close" android:textAllCaps="false" app:backgroundTint="@color/transparent" app:strokeColor="@color/white" app:strokeWidth="2dp" style="@style/Widget.MaterialComponents.Button"/>
+</LinearLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="140dp">
+    <com.google.android.material.card.MaterialCardView android:layout_gravity="center" android:id="@+id/bucket_grid" android:layout_width="match_parent" android:layout_height="140dp" android:layout_margin="8dp" android:foreground="?attr/selectableItemBackground" app:cardElevation="3dp" app:strokeColor="?attr/primaryDividerColor" app:strokeWidth="1dp" style="@style/CardRowStyle">
+        <RelativeLayout android:id="@+id/conversion_top_header" android:layout_width="match_parent" android:layout_height="match_parent">
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@+id/header">
+                <ImageView android:id="@+id/conversion_picture_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_bucket_folder" android:scaleType="centerInside" android:layout_centerInParent="true"/>
+            </RelativeLayout>
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_above="@+id/header" style="@style/DividerStyle"/>
+            <RelativeLayout android:gravity="bottom" android:layout_gravity="bottom" android:id="@+id/header" android:padding="6dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+                <LinearLayout android:orientation="vertical" android:id="@+id/linear_layout" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="@dimen/text_list_first_line_size" android:ellipsize="middle" android:gravity="center_vertical" android:padding="8dp" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/conversion_list" android:singleLine="true"/>
+                </LinearLayout>
+            </RelativeLayout>
+        </RelativeLayout>
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

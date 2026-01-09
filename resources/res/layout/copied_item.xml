@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:id="@+id/copied_item_view_lauout" android:background="?android:attr/colorBackground" android:layout_width="match_parent" android:layout_height="150dp">
+    <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="150dp" android:layout_margin="12dp" app:cardCornerRadius="5dp" app:strokeColor="?attr/primaryDividerColor" app:strokeWidth="1dp">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent">
+            <ImageView android:gravity="center" android:layout_gravity="center" android:id="@+id/copied_item_view" android:layout_width="0dp" android:layout_height="match_parent" android:src="@drawable/support" android:text="@string/signature" android:layout_weight="1" app:autoSizeStepGranularity="2sp"/>
+            <com.google.android.material.card.MaterialCardView android:layout_width="80dp" android:layout_height="match_parent" app:cardCornerRadius="0dp">
+                <LinearLayout android:orientation="vertical" android:layout_width="80dp" android:layout_height="match_parent">
+                    <ImageButton android:gravity="center" android:layout_gravity="center" android:id="@+id/copied_item_view_paste" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" app:autoSizeStepGranularity="2sp" style="@style/Widget.AppCompat.Button.Borderless"/>
+                    <ImageButton android:layout_gravity="center" android:id="@+id/copied_item_view_save" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" app:autoSizeStepGranularity="2sp" style="@style/Widget.AppCompat.Button.Borderless"/>
+                    <ImageButton android:layout_gravity="center" android:id="@+id/copied_item_view_delete" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" app:autoSizeStepGranularity="2sp" style="@style/Widget.AppCompat.Button.Borderless"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</RelativeLayout>

@@ -1,0 +1,24 @@
+{
+  "id": 1000015,
+  "frame": {
+    "picName": "frame/frame_000015.webp",
+    "frameLeft": 0.1,
+    "frameTop": 0.4335,
+    "frameRight": 0.893,
+    "frameBottom": 0.9622
+  },
+  "logo": {
+    "picName": null
+  },
+  "text": {
+    "text": "",
+    "textColor": ""
+  },
+  "foreground": {
+    "color": "#04A7E6"
+  },
+  "background": {
+    "color": "#FFFFFF",
+    "borderRadius": 0
+  }
+}

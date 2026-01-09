@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/manage_tags" android:visible="true" android:orderInCategory="101" android:title="@string/manage_tags" app:ico_color="?attr/iconColorSecondary" app:ico_icon="cmd_tag_multiple" app:ico_size="20dp" app:showAsAction="collapseActionView|always"/>
+</menu>

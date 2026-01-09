@@ -1,0 +1,17 @@
+package com.google.android.gms.internal.ads;
+/* compiled from: com.google.android.gms:play-services-ads@@24.2.0 */
+/* loaded from: classes3.dex */
+public final /* synthetic */ class zzdby implements zzdas {
+    public final /* synthetic */ String zza;
+    public final /* synthetic */ String zzb;
+
+    public /* synthetic */ zzdby(String str, String str2) {
+        this.zza = str;
+        this.zzb = str2;
+    }
+
+    @Override // com.google.android.gms.internal.ads.zzdas
+    public final void zza(Object obj) {
+        ((zzdcd) obj).zzb(this.zza, this.zzb);
+    }
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/tag_option_menu_title" android:title="@string/create">
+        <menu>
+            <item android:id="@+id/rename_tag" android:visible="true" android:title="@string/rename" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_rename_box" app:ico_size="20dp"/>
+            <item android:id="@+id/delete_tag" android:visible="true" android:title="@string/delete" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_delete" app:ico_size="20dp"/>
+        </menu>
+    </item>
+</menu>

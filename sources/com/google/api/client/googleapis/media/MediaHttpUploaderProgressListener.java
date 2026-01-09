@@ -1,0 +1,5 @@
+package com.google.api.client.googleapis.media;
+/* loaded from: classes3.dex */
+public interface MediaHttpUploaderProgressListener {
+    void progressChanged(MediaHttpUploader mediaHttpUploader);
+}

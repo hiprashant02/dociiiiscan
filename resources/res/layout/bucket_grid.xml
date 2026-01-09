@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_gravity="center" android:id="@+id/bucket_grid" android:layout_width="match_parent" android:layout_height="190dp" android:layout_marginLeft="12dp" android:layout_marginTop="8dp" android:layout_marginRight="12dp" android:layout_marginBottom="8dp" android:foreground="?attr/selectableItemBackground" app:cardElevation="3dp" app:strokeColor="?attr/primaryDividerColor" app:strokeWidth="0.5dp" style="@style/CardRowStyle">
+    <RelativeLayout android:id="@+id/bucket_details_wrapper" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:id="@+id/overflowHeader" android:background="@drawable/circle_shape_more_bg" android:layout_width="30dp" android:layout_height="30dp" android:layout_marginTop="4dp" android:layout_alignParentRight="true" android:layout_marginEnd="4dp" android:layout_alignParentEnd="true">
+            <com.mikepenz.iconics.view.IconicsImageView android:gravity="center" android:id="@+id/bucket_properties" android:background="?attr/selectableItemBackgroundBorderless" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent" app:iiv_color="@color/white"/>
+        </LinearLayout>
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@+id/header">
+            <ImageView android:id="@+id/bucket_picture_icon" android:padding="12dp" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/ic_bucket_folder" android:scaleType="fitCenter" android:layout_centerInParent="true"/>
+            <ImageView android:id="@+id/lock_image_view" android:visibility="visible" android:layout_width="34dp" android:layout_height="34dp" android:layout_centerInParent="true"/>
+        </RelativeLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/info_shape_bg" android:padding="4dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="-10dp" android:layout_above="@+id/header" android:layout_alignParentEnd="true" android:elevation="4dp">
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="4dp"/>
+            <LinearLayout android:id="@+id/bucket__lin_red_box" android:background="@drawable/squre_shap" android:paddingLeft="@dimen/album_title_padding" android:paddingRight="@dimen/album_title_padding" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@+id/bucket_firstline" android:layout_marginEnd="4dp">
+                <TextView android:textSize="11sp" android:ellipsize="end" android:id="@+id/bucket_secondLine" android:paddingBottom="1dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:maxLines="1"/>
+            </LinearLayout>
+            <include android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="4dp" layout="@layout/new_tag_layout"/>
+        </LinearLayout>
+        <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_above="@+id/header" style="@style/DividerStyle"/>
+        <RelativeLayout android:gravity="bottom" android:layout_gravity="bottom" android:id="@+id/header" android:background="?attr/colorSurface" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+            <LinearLayout android:orientation="vertical" android:id="@+id/linear_layout" android:background="?attr/colorSurface" android:paddingTop="4dp" android:paddingBottom="6dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:paddingStart="8dp" android:paddingEnd="8dp">
+                <TextView android:textSize="15sp" android:ellipsize="end" android:id="@+id/bucket_firstline" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/document" android:maxLines="1"/>
+                <LinearLayout android:gravity="center_vertical" android:layout_gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp">
+                    <TextView android:textSize="12sp" android:ellipsize="end" android:gravity="center_vertical" android:id="@+id/bucket_date" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/second_line_1" android:maxLines="1"/>
+                </LinearLayout>
+            </LinearLayout>
+        </RelativeLayout>
+    </RelativeLayout>
+</com.google.android.material.card.MaterialCardView>

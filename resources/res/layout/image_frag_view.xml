@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent">
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="4dp" android:layout_above="@+id/banner_view_wrapper">
+        <com.google.android.material.appbar.AppBarLayout android:id="@+id/app_bar_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:elevation="6dp">
+            <androidx.appcompat.widget.Toolbar android:theme="@style/AppToolbarStyle" android:id="@+id/image_toolbar" android:layout_width="match_parent" android:layout_height="?attr/actionBarSize" app:contentInsetStartWithNavigation="0dp" app:titleTextAppearance="@style/ToolbarText"/>
+        </com.google.android.material.appbar.AppBarLayout>
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+            <com.google.android.material.card.MaterialCardView android:id="@+id/sync_warning_card" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="8dp" app:cardBackgroundColor="@color/red_transparent_bg" app:cardElevation="0dp">
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="12sp" android:gravity="start|center_vertical" android:id="@+id/sync_warning_msg" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="8dp" android:text=""/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <include android:id="@+id/ocr_message_template" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@+id/sync_warning_card" layout="@layout/ocr_progress_layout"/>
+            <RelativeLayout android:id="@+id/relativeLayout" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@+id/ocr_message_template" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0">
+                <androidx.recyclerview.widget.RecyclerView android:id="@+id/recycler_image_view" android:scrollbars="none" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:layout_marginEnd="8dp"/>
+                <include android:id="@+id/search_not_found_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@+id/recycler_image_view" android:layout_centerInParent="true" android:layout_centerVertical="true" layout="@layout/empty_search_result_layout"/>
+                <com.cv.docscanner.helper.FastScroller android:orientation="vertical" android:id="@+id/fastscroll" android:background="@color/transparent" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginEnd="2dp" android:layout_alignParentEnd="true"/>
+            </RelativeLayout>
+        </RelativeLayout>
+        <include android:layout_gravity="end|bottom" android:id="@+id/fab_two_button" android:layout_width="120dp" android:layout_height="48dp" android:layout_marginRight="16dp" android:layout_marginBottom="32dp" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" android:layout_marginEnd="16dp" android:layout_alignParentEnd="true" layout="@layout/material_fab_with_two_buttons"/>
+        <include android:layout_gravity="bottom" android:id="@+id/fab_two_button_large" android:layout_width="match_parent" android:layout_height="124dp" android:layout_marginLeft="16dp" android:layout_marginTop="16dp" android:layout_marginRight="16dp" android:layout_marginBottom="24dp" android:layout_alignParentBottom="true" layout="@layout/material_fab_with_two_buttons_large"/>
+        <com.google.android.material.chip.Chip android:textColor="@color/white" android:layout_gravity="bottom|center_horizontal" android:id="@+id/chip_count" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16dp" android:layout_marginTop="16dp" android:layout_marginRight="16dp" android:layout_marginBottom="32dp" android:text="0/0" android:elevation="4dp" app:chipBackgroundColor="@color/black_25" app:chipSurfaceColor="@color/black_25"/>
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+    <View android:id="@+id/ad_bar_divider" android:layout_width="match_parent" android:layout_height="2dp" android:layout_above="@+id/banner_view_wrapper" style="@style/AdDividerStyle"/>
+    <include android:id="@+id/banner_view_wrapper" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" layout="@layout/adaptive_ad_layout"/>
+    <ProgressBar android:id="@+id/loader_bar" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true"/>
+</RelativeLayout>

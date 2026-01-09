@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:gravity="center" android:orientation="vertical" android:id="@+id/container_layout" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="10dp">
+    <LinearLayout android:gravity="center" android:id="@+id/images" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="4">
+        <ImageView android:layout_gravity="center" android:id="@+id/a000" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="24dp" android:layout_marginTop="10dp" android:layout_marginRight="24dp" android:scaleType="fitCenter"/>
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/desc_container" android:layout_width="match_parent" android:layout_height="0dp" android:layout_margin="10dp" android:layout_marginBottom="20dp" android:layout_weight="2">
+        <TextView android:textAppearance="@style/WelcomeHeadingAppearance" android:textSize="@dimen/welcome_images_text_size_top" android:textStyle="bold" android:layout_gravity="center" android:id="@+id/intro_heading" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="16dp" android:text="@string/smart_ai_scan" android:fontFamily="sans-serif"/>
+        <TextView android:textAppearance="@style/WelcomeContentAppearance" android:textSize="@dimen/welcome_images_text_size_bottom" android:typeface="sans" android:gravity="center" android:id="@+id/intro_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/welcome_text_margin" android:layout_marginRight="@dimen/welcome_text_margin" android:text="@string/smart_ai_description"/>
+    </LinearLayout>
+</LinearLayout>

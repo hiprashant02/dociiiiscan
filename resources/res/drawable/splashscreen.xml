@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <color android:color="?android:attr/colorBackground"/>
+    </item>
+    <item android:gravity="center" android:height="150dp" android:width="150dp" android:drawable="@drawable/doc_scanner_new_icon1"/>
+    <item android:gravity="bottom|center_horizontal" android:drawable="@drawable/splash_screen_lufick" android:bottom="?android:attr/actionBarSize"/>
+</layer-list>

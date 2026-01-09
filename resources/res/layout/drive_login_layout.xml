@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent">
+    <com.google.android.material.appbar.AppBarLayout android:id="@+id/app_bar_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:elevation="6dp">
+        <androidx.appcompat.widget.Toolbar android:theme="@style/AppToolbarStyle" android:id="@+id/toolbar" android:layout_width="match_parent" android:layout_height="?attr/actionBarSize"/>
+    </com.google.android.material.appbar.AppBarLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <TextView android:textSize="16sp" android:gravity="center" android:id="@+id/progress_text" android:padding="24dp" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <RelativeLayout android:gravity="center" android:id="@+id/detail_layout" android:padding="24dp" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.google.android.material.card.MaterialCardView android:id="@+id/profile_img_card_view" android:layout_width="70dp" android:layout_height="70dp" android:layout_marginLeft="8dp" android:layout_centerHorizontal="true" android:layout_marginStart="8dp" app:cardCornerRadius="35dp" app:strokeColor="?attr/colorSecondary" app:strokeWidth="2dp">
+                <ImageView android:layout_gravity="center" android:id="@+id/user_profile_img" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/user_profile_portrait"/>
+            </com.google.android.material.card.MaterialCardView>
+            <LinearLayout android:orientation="vertical" android:id="@+id/text_view_layout" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:layout_below="@+id/profile_img_card_view">
+                <TextView android:textSize="18sp" android:gravity="center" android:id="@+id/name_txt" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/username"/>
+                <TextView android:textSize="13sp" android:gravity="center" android:id="@+id/email_txt" android:padding="8dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/Email"/>
+            </LinearLayout>
+        </RelativeLayout>
+        <com.google.android.material.card.MaterialCardView android:layout_gravity="center" android:id="@+id/login_button" android:layout_width="250dp" android:layout_height="wrap_content" app:cardBackgroundColor="?attr/colorPrimary" app:cardCornerRadius="8dp" app:contentPadding="0dp">
+            <RelativeLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.google.android.material.card.MaterialCardView android:id="@+id/cloud_logo_container" android:layout_width="60dp" android:layout_height="60dp" app:cardCornerRadius="8dp" app:contentPadding="10dp" app:strokeColor="?attr/colorSecondary" app:strokeWidth="2dp">
+                    <ImageView android:id="@+id/cloud_logo" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/dropbox" android:scaleType="centerCrop"/>
+                </com.google.android.material.card.MaterialCardView>
+                <TextView android:textSize="24sp" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center" android:id="@+id/login_button_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/login" android:layout_toRightOf="@+id/cloud_logo_container" android:layout_centerInParent="true" android:layout_toEndOf="@+id/cloud_logo_container"/>
+            </RelativeLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <TextView android:gravity="center" android:id="@+id/logout_btn" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:text="@string/logout"/>
+    </LinearLayout>
+    <FrameLayout android:id="@+id/content_frame" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+</RelativeLayout>

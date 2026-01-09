@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:gravity="center" android:orientation="vertical" android:id="@+id/filter_preview_container" android:layout_width="match_parent" android:layout_height="80dp">
+    <com.google.android.material.card.MaterialCardView android:id="@+id/filter_preview_card" android:layout_width="match_parent" android:layout_height="0dp" android:layout_margin="4dp" android:layout_weight="1" app:strokeColor="?attr/primaryDividerColor" app:strokeWidth="1dp">
+        <ImageView android:id="@+id/filter_preview_image_view" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/filter_original"/>
+    </com.google.android.material.card.MaterialCardView>
+    <TextView android:textSize="12sp" android:ellipsize="marquee" android:id="@+id/filter_name" android:padding="2dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/original" android:singleLine="true"/>
+</LinearLayout>

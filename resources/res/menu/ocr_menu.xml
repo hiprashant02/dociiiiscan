@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/empty" android:orderInCategory="101" android:title="@string/more" app:ico_color="@color/primary_dark" app:ico_icon="cmd_dots_vertical" app:ico_size="20dp" app:showAsAction="always">
+        <menu>
+            <item android:icon="@drawable/general_ocr" android:id="@+id/re_scan" android:orderInCategory="1" android:title="@string/re_scan" app:ico_color="@color/primary_dark" app:ico_icon="cmd_search_web" app:ico_padding="4dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+            <item android:id="@+id/change_scan_area" android:orderInCategory="2" android:title="@string/recognize_selected_area" app:ico_color="@color/primary_dark" app:ico_icon="cmd_crop" app:ico_padding="4dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+            <item android:id="@+id/change_langauge" android:orderInCategory="3" android:title="@string/change_langauge" app:ico_color="@color/primary_dark" app:ico_icon="cmd_web" app:ico_padding="4dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+        </menu>
+    </item>
+</menu>

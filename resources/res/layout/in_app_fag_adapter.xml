@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:paddingLeft="16dp" android:paddingRight="16dp" android:layout_width="match_parent" android:layout_height="match_parent">
+    <RelativeLayout android:padding="3dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="6dp" android:layout_marginLeft="4dp" android:layout_marginStart="4dp">
+        <ImageView android:id="@+id/set_icon" android:layout_width="34dp" android:layout_height="34dp" android:layout_centerVertical="true"/>
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16dp" android:layout_toRightOf="@+id/set_icon" android:layout_marginStart="16dp" android:layout_toEndOf="@+id/set_icon">
+            <TextView android:textSize="18sp" android:id="@+id/title" android:padding="1dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="4dp" android:layout_marginStart="4dp"/>
+            <TextView android:textSize="14sp" android:id="@+id/sub_tile" android:padding="1dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="4dp" android:layout_marginStart="4dp"/>
+        </LinearLayout>
+    </RelativeLayout>
+</LinearLayout>

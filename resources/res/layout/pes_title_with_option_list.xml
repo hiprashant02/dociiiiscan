@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:background="?attr/bottomToolbarBGColor" android:clickable="true" android:layout_width="match_parent" android:layout_height="@dimen/toolbar_height" android:layout_centerHorizontal="true" android:layout_centerVertical="true">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.cv.lufick.editor.docscannereditor.ext.internal.cmp.componentview.customview.btn.CloseBtn android:scaleType="center" style="@style/HeaderToolbarButtonStyle"/>
+        <Space android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"/>
+        <com.cv.lufick.editor.docscannereditor.ext.internal.cmp.componentview.customview.SPEHRecycler android:id="@+id/titlebar_tool_list" android:layout_width="wrap_content" android:layout_height="match_parent"/>
+        <com.facebook.shimmer.ShimmerFrameLayout android:id="@+id/shimmer_view_container" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8dp" android:layout_marginStart="8dp" app:shimmer_base_color="?attr/iconColorPrimary" app:shimmer_colored="true" app:shimmer_duration="3000" app:shimmer_highlight_color="?attr/colorSecondary" app:shimmer_tilt="40">
+            <ImageView android:id="@+id/component_help_button" android:scaleType="center" style="@style/HeaderToolbarButtonStyle"/>
+        </com.facebook.shimmer.ShimmerFrameLayout>
+        <Space android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"/>
+        <com.cv.lufick.editor.docscannereditor.ext.internal.cmp.componentview.customview.btn.OkBtn android:id="@+id/component_okbutton" android:scaleType="center" style="@style/HeaderToolbarButtonStyle"/>
+    </LinearLayout>
+    <RelativeLayout android:textSize="14sp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent"/>
+    <View android:layout_width="match_parent" android:layout_height="1dp" style="@style/DividerStyle"/>
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_alignParentTop="true" style="@style/DividerStyle"/>
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_alignParentBottom="true" style="@style/DividerStyle"/>
+</RelativeLayout>

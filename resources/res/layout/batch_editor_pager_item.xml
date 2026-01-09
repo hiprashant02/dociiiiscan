@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent">
+    <com.davemorrissey.labs.subscaleview.SubsamplingScaleImageView android:id="@+id/scaleImageViewMain" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="4dp"/>
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <Button android:id="@+id/ocr_copy_btn" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="12dp" android:text="@string/copy_txt" android:layout_centerHorizontal="true" android:textAllCaps="false"/>
+        <com.cv.docscanner.SelectableOcrHelper.OCRTouchImageView android:id="@+id/text_view_selection" android:layout_width="match_parent" android:layout_height="match_parent"/>
+        <RelativeLayout android:id="@+id/webview_parent" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.cv.docscanner.SelectableOcrHelper.UntouchableWebViewLayout android:id="@+id/webview_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent"/>
+        </RelativeLayout>
+    </RelativeLayout>
+</RelativeLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/reletive_color_model" android:background="?attr/selectableItemBackgroundBorderless" android:focusable="true" android:clickable="true" android:layout_width="80dp" android:layout_height="80dp" android:layout_marginLeft="4dp" android:layout_marginTop="5dp" android:layout_marginRight="4dp" android:layout_marginBottom="5dp" app:strokeColor="?attr/primaryDividerColor" app:strokeWidth="1dp">
+    <RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@+id/view_coler_effect" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="1dp" android:scaleType="centerCrop" android:layout_centerInParent="true" style="@style/ToolStyle.IconStyle"/>
+        <TextView android:textSize="11sp" android:textColor="@color/white" android:id="@+id/label_effect" android:background="@drawable/filter_text_selection_bg" android:paddingBottom="4dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/orientation" android:lines="1" android:layout_alignParentBottom="true" style="@style/ToolStyle.LabelStyle"/>
+    </RelativeLayout>
+    <RelativeLayout android:background="@drawable/spe_filter_selection_bg" android:layout_width="match_parent" android:layout_height="match_parent"/>
+</com.google.android.material.card.MaterialCardView>

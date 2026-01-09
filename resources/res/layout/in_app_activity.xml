@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@+id/header_layout" android:background="?attr/colorPrimary" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.google.android.material.tabs.TabLayout android:id="@+id/tabLayout" android:background="?attr/colorPrimary" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" app:tabGravity="fill" app:tabMaxWidth="0dp" app:tabMode="fixed" style="@style/Widget.MaterialComponents.TabLayout.Colored">
+                    <com.google.android.material.tabs.TabItem android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/pro"/>
+                    <com.google.android.material.tabs.TabItem android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/vip"/>
+                </com.google.android.material.tabs.TabLayout>
+                <View android:layout_width="1dp" android:layout_height="32dp" style="@style/DividerStyle"/>
+                <com.mikepenz.iconics.view.IconicsImageView android:gravity="center" android:id="@+id/restore_purchase" android:background="?attr/selectableItemBackgroundBorderless" android:clickable="true" android:layout_width="32dp" android:layout_height="32dp" android:layout_margin="8dp" app:iiv_color="@color/grey_500" app:iiv_icon="cmd_dots_vertical" app:iiv_padding="8dp"/>
+            </LinearLayout>
+            <androidx.viewpager.widget.ViewPager android:id="@+id/in_app_pager" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@+id/header_layout"/>
+        </RelativeLayout>
+    </FrameLayout>
+</LinearLayout>

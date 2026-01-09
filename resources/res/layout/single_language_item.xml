@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:id="@+id/single_language_id" android:padding="7dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:layout_marginRight="5dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@+id/text_box" android:layout_width="0dp" android:layout_height="match_parent" android:weightSum="3" android:layout_weight="4">
+            <TextView android:textSize="14sp" android:id="@+id/t_name" android:layout_width="match_parent" android:layout_height="0dp" android:layout_marginLeft="12dp" android:text="@string/test" android:maxLines="1" android:layout_weight="2" android:layout_centerInParent="true" android:layout_toStartOf="@+id/overflowHeader" android:layout_alignParentStart="true"/>
+            <TextView android:textSize="8sp" android:id="@+id/t_size" android:layout_width="match_parent" android:layout_height="0dp" android:layout_marginLeft="12dp" android:layout_marginTop="2dp" android:maxLines="1" android:layout_weight="1" android:layout_centerInParent="true" android:layout_alignParentStart="true"/>
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@+id/overflowHeader" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginRight="4dp" android:layout_weight="1" android:layout_alignParentEnd="true">
+            <RelativeLayout android:layout_width="wrap_content" android:layout_height="match_parent">
+                <com.mikepenz.iconics.view.IconicsImageView android:id="@+id/download_icon" android:background="?attr/selectableItemBackground" android:focusable="true" android:clickable="true" android:layout_width="32dp" android:layout_height="32dp" app:iiv_padding="4dp" app:iiv_size="28dp"/>
+                <RadioButton android:id="@+id/radioButton" android:layout_width="32dp" android:layout_height="32dp" android:layout_centerHorizontal="true" android:layout_centerVertical="true"/>
+            </RelativeLayout>
+            <LinearLayout android:layout_width="32dp" android:layout_height="32dp" android:layout_marginLeft="4dp">
+                <com.mikepenz.iconics.view.IconicsImageView android:id="@+id/delete_icon" android:background="?attr/selectableItemBackground" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="32dp" android:layout_height="32dp" app:iiv_padding="4dp" app:iiv_size="28dp"/>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <View android:layout_gravity="end" android:id="@+id/view_layout" android:background="@color/black_20" android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="4dp"/>
+</LinearLayout>

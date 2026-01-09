@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:left="@dimen/polygonViewBubblePadding" android:top="@dimen/polygonViewBubblePadding" android:right="@dimen/polygonViewBubblePadding" android:bottom="@dimen/polygonViewBubblePadding">
+        <shape android:shape="oval">
+            <solid android:color="#01bdb1"/>
+            <size android:height="@dimen/polygonViewCircleWidth" android:width="@dimen/polygonViewCircleWidth"/>
+            <stroke android:width="@dimen/polygonViewStrokeWidth" android:color="#03eae7"/>
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/app_pro" android:visible="false" android:orderInCategory="100" android:title="@string/get_doc_pro" app:ico_color="@color/accent" app:ico_icon="cmd_crown" app:ico_size="20dp" app:showAsAction="always"/>
+    <item android:id="@+id/empty" android:orderInCategory="103" android:title="@string/more" app:ico_color="?attr/iconColorSecondary" app:ico_icon="cmd_dots_vertical" app:ico_size="18dp" app:showAsAction="always">
+        <menu>
+            <item android:id="@+id/view_history_menu" android:title="@string/view_history" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_history" app:ico_padding="4dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+        </menu>
+    </item>
+</menu>

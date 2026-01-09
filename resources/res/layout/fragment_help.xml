@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:background="?android:attr/colorBackground" android:layout_width="match_parent" android:layout_height="match_parent">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.google.android.material.appbar.AppBarLayout android:id="@+id/help_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:elevation="6dp">
+            <androidx.appcompat.widget.Toolbar android:theme="@style/AppToolbarStyle" android:id="@+id/help_toolbar" android:layout_width="match_parent" android:layout_height="?attr/actionBarSize"/>
+        </com.google.android.material.appbar.AppBarLayout>
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@+id/help_layout">
+            <TextView android:textSize="18sp" android:textColor="@color/colorAccent" android:paddingLeft="20dp" android:paddingTop="7dp" android:paddingBottom="7dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="@string/info" android:maxLines="4" android:layout_weight="0" android:paddingStart="20dp"/>
+            <View android:background="@color/colorAccent" android:layout_width="match_parent" android:layout_height="2dp" android:layout_weight="0"/>
+            <LinearLayout android:background="@drawable/help_fragment_row_bg" android:padding="20dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="14sp" android:textColor="@color/colorAccent" android:paddingLeft="2dp" android:paddingRight="2dp" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/info_first" android:layout_weight="1"/>
+            </LinearLayout>
+            <View android:background="@drawable/dotted" android:layout_width="match_parent" android:layout_height="3dp" android:layerType="software"/>
+            <LinearLayout android:background="@drawable/help_fragment_row_bg" android:padding="20dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="14sp" android:textColor="@color/colorAccent" android:paddingLeft="2dp" android:paddingRight="2dp" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/info_second" android:layout_weight="1"/>
+            </LinearLayout>
+            <View android:background="@drawable/dotted" android:layout_width="match_parent" android:layout_height="3dp" android:layerType="software"/>
+            <LinearLayout android:background="@drawable/help_fragment_row_bg" android:padding="20dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="14sp" android:textColor="@color/colorAccent" android:paddingLeft="2dp" android:paddingRight="2dp" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/info_third" android:layout_weight="1"/>
+            </LinearLayout>
+            <TextView android:textSize="18sp" android:textColor="@color/colorAccent" android:paddingLeft="20dp" android:paddingTop="7dp" android:paddingBottom="7dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/about_us" android:maxLines="4" android:layout_weight="0"/>
+            <View android:background="@color/material_blue_500" android:layout_width="match_parent" android:layout_height="2dp" android:layout_weight="0"/>
+            <com.cv.docscanner.views.MaterialRippleLayout android:id="@+id/translate" android:background="@drawable/help_fragment_row_bg" android:padding="20dp" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/RippleStyle">
+                <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                        <TextView android:textSize="15sp" android:textColor="@color/colorAccent" android:paddingLeft="2dp" android:paddingRight="2dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/translation"/>
+                        <TextView android:textSize="13sp" android:textColor="@color/material_blue_500" android:paddingLeft="2dp" android:paddingRight="2dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/translate_url"/>
+                    </LinearLayout>
+                    <com.mikepenz.iconics.view.IconicsImageView android:textSize="25sp" android:textColor="#ffcc40" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:background="?attr/selectableItemBackgroundBorderless" android:paddingLeft="15dp" android:paddingRight="20dp" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/IconStyle"/>
+                </LinearLayout>
+            </com.cv.docscanner.views.MaterialRippleLayout>
+            <View android:background="@drawable/dotted" android:layout_width="match_parent" android:layout_height="3dp" android:layerType="software"/>
+            <com.cv.docscanner.views.MaterialRippleLayout android:id="@+id/website_link" android:background="@drawable/help_fragment_row_bg" android:padding="20dp" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/RippleStyle">
+                <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="14sp" android:textColor="@color/material_blue_500" android:layout_gravity="center_vertical" android:paddingLeft="2dp" android:paddingRight="2dp" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/website" android:layout_weight="1"/>
+                    <com.mikepenz.iconics.view.IconicsImageView android:textSize="25sp" android:textColor="#ffcc40" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:background="?attr/selectableItemBackgroundBorderless" android:paddingLeft="15dp" android:paddingRight="20dp" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/material_icon_chrome" style="@style/IconStyle"/>
+                </LinearLayout>
+            </com.cv.docscanner.views.MaterialRippleLayout>
+            <View android:background="@drawable/dotted" android:layout_width="match_parent" android:layout_height="3dp" android:layerType="software"/>
+            <com.cv.docscanner.views.MaterialRippleLayout android:id="@+id/facebook_link" android:background="@drawable/help_fragment_row_bg" android:padding="20dp" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/RippleStyle">
+                <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="14sp" android:textColor="@color/material_blue_500" android:layout_gravity="center_vertical" android:paddingLeft="2dp" android:paddingRight="2dp" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/facebook" android:layout_weight="1"/>
+                    <com.mikepenz.iconics.view.IconicsImageView android:textSize="25sp" android:textColor="#3a5795" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:paddingLeft="15dp" android:paddingRight="20dp" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/material_icon_facebook" style="@style/IconStyle"/>
+                </LinearLayout>
+            </com.cv.docscanner.views.MaterialRippleLayout>
+            <View android:background="@drawable/dotted" android:layout_width="match_parent" android:layout_height="3dp" android:layerType="software"/>
+            <com.cv.docscanner.views.MaterialRippleLayout android:id="@+id/policy" android:background="@drawable/help_fragment_row_bg" android:padding="20dp" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/RippleStyle">
+                <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="14sp" android:textColor="@color/material_blue_500" android:layout_gravity="center_vertical" android:paddingLeft="2dp" android:paddingRight="2dp" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/privacy_policy" android:layout_weight="1"/>
+                </LinearLayout>
+            </com.cv.docscanner.views.MaterialRippleLayout>
+            <View android:background="@drawable/dotted" android:layout_width="match_parent" android:layout_height="3dp" android:layerType="software"/>
+            <LinearLayout android:orientation="horizontal" android:background="@drawable/help_fragment_row_bg" android:padding="20dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="14sp" android:textColor="@color/material_blue_500" android:paddingLeft="2dp" android:paddingRight="2dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/version"/>
+                <TextView android:textSize="16sp" android:textColor="@color/material_blue_500" android:id="@+id/version_name" android:paddingLeft="5dp" android:paddingRight="2dp" android:layout_width="0dp" android:layout_height="wrap_content" android:text="" android:layout_weight="1"/>
+            </LinearLayout>
+        </LinearLayout>
+    </RelativeLayout>
+</ScrollView>

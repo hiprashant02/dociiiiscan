@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="assume_strong_biometrics_models">
+        <item>Pixel 4</item>
+        <item>Pixel 4 XL</item>
+    </array>
+    <array name="cloud_connections">
+        <item>@string/google_drive</item>
+        <item>@string/drop_box</item>
+        <item>@string/one_drive</item>
+        <item>@string/box_drive</item>
+    </array>
+    <array name="crypto_fingerprint_fallback_prefixes">
+    </array>
+    <array name="crypto_fingerprint_fallback_vendors">
+        <item>samsung</item>
+    </array>
+    <array name="delay_showing_prompt_models">
+        <item>Pixel 4</item>
+        <item>Pixel 4 XL</item>
+    </array>
+    <array name="feedback_support_options">
+        <item>Send Using Feedback Support</item>
+        <item>Send over mail</item>
+    </array>
+    <array name="hide_fingerprint_instantly_prefixes">
+        <item>SM-A50</item>
+        <item>SM-G973</item>
+        <item>SM-G975</item>
+        <item>SM-G977</item>
+        <item>SM-G770</item>
+        <item>SM-N970</item>
+        <item>SM-N971</item>
+        <item>SM-N975</item>
+        <item>SM-N976</item>
+        <item>SM-N770</item>
+        <item>SC-03L</item>
+        <item>SC-04L</item>
+        <item>SC-05L</item>
+        <item>SC-01M</item>
+        <item>SCV41</item>
+        <item>SCV42</item>
+        <item>SCV45</item>
+    </array>
+    <array name="language_code">
+        <item />
+        <item>en</item>
+        <item>hi</item>
+        <item>ar</item>
+        <item>de</item>
+        <item>pt</item>
+        <item>fr</item>
+        <item>ja</item>
+        <item>es</item>
+        <item>ru</item>
+        <item>it</item>
+        <item>zh</item>
+        <item>hr</item>
+        <item>hu</item>
+        <item>ko</item>
+        <item>nl</item>
+        <item>ro</item>
+        <item>sr</item>
+        <item>tr</item>
+    </array>
+    <array name="language_list">
+        <item>@string/auto_select</item>
+        <item>English(English)</item>
+        <item>हिंदी(Hindi)</item>
+        <item>عربى(Arabic)</item>
+        <item>Deutsche(German)</item>
+        <item>Português (Portugal)(Portuguese (Portugal))</item>
+        <item>français(French)</item>
+        <item>日本語(Japanese)</item>
+        <item>Español(Spanish)</item>
+        <item>русский(Russian)</item>
+        <item>italiano(Italian)</item>
+        <item>简体中文）(Chinese (Simplified))</item>
+        <item>hrvatski jezik(Croatian)</item>
+        <item>magyar(Hungarian)</item>
+        <item>한국어(Korean)</item>
+        <item>Nederlands(Dutch)</item>
+        <item>Română(Romanian)</item>
+        <item>српски језик(Serbian)</item>
+        <item>Türkçe(Turkish)</item>
+    </array>
+    <array name="material_colors">
+        <item>#00000000</item>
+        <item>#f44336</item>
+        <item>#9c27b0</item>
+        <item>#3f51b5</item>
+        <item>#03a9f4</item>
+        <item>#009688</item>
+        <item>#8bc34a</item>
+        <item>#ffeb3b</item>
+        <item>#ff9800</item>
+        <item>#795548</item>
+        <item>#607d8b</item>
+    </array>
+    <array name="ocr_engine_language_value">
+        <item>afr</item>
+        <item>amh</item>
+        <item>ara</item>
+        <item>asm</item>
+        <item>aze</item>
+        <item>aze_cyrl</item>
+        <item>bel</item>
+        <item>ben</item>
+        <item>bod</item>
+        <item>bos</item>
+        <item>bul</item>
+        <item>cat</item>
+        <item>ceb</item>
+        <item>ces</item>
+        <item>chi_sim</item>
+        <item>chi_tra</item>
+        <item>chr</item>
+        <item>cym</item>
+        <item>dzo</item>
+        <item>ell</item>
+        <item>epo</item>
+        <item>est</item>
+        <item>eus</item>
+        <item>fas</item>
+        <item>frk</item>
+        <item>gle</item>
+        <item>glg</item>
+        <item>grc</item>
+        <item>guj</item>
+        <item>hat</item>
+        <item>heb</item>
+        <item>hin</item>
+        <item>hrv</item>
+        <item>iku</item>
+        <item>ind</item>
+        <item>isl</item>
+        <item>jav</item>
+        <item>jpn</item>
+        <item>kan</item>
+        <item>kat</item>
+        <item>kat_old</item>
+        <item>kaz</item>
+        <item>khm</item>
+        <item>kir</item>
+        <item>kor</item>
+        <item>kmr</item>
+        <item>lao</item>
+        <item>lat</item>
+        <item>lav</item>
+        <item>lit</item>
+        <item>mal</item>
+        <item>mar</item>
+        <item>mkd</item>
+        <item>mlt</item>
+        <item>msa</item>
+        <item>mya</item>
+        <item>nep</item>
+        <item>ori</item>
+        <item>pan</item>
+        <item>pol</item>
+        <item>pus</item>
+        <item>rus</item>
+        <item>san</item>
+        <item>sin</item>
+        <item>slk</item>
+        <item>slv</item>
+        <item>sqi</item>
+        <item>srp</item>
+        <item>srp_latn</item>
+        <item>swa</item>
+        <item>syr</item>
+        <item>tam</item>
+        <item>tel</item>
+        <item>tgk</item>
+        <item>tgl</item>
+        <item>tha</item>
+        <item>tir</item>
+        <item>uig</item>
+        <item>ukr</item>
+        <item>urd</item>
+        <item>uzb</item>
+        <item>uzb_cyrl</item>
+        <item>vie</item>
+        <item>yid</item>
+    </array>
+    <array name="ocr_engine_lanuage">
+        <item>Afrikaans</item>
+        <item>Amharic</item>
+        <item>Arabic</item>
+        <item>Assamese</item>
+        <item>Azerbaijani</item>
+        <item>Azerbaijani-Cyrillic</item>
+        <item>Belarusian</item>
+        <item>Bengali</item>
+        <item>Tibetan</item>
+        <item>Bosnian</item>
+        <item>Bulgarian</item>
+        <item>Catalan;Valencian</item>
+        <item>Cebuano</item>
+        <item>Czech</item>
+        <item>Chinese-Simplified</item>
+        <item>Chinese-Traditional</item>
+        <item>Cherokee</item>
+        <item>Welsh</item>
+        <item>Dzongkha</item>
+        <item>Greek,Modern(1453-)</item>
+        <item>Esperanto</item>
+        <item>Estonian</item>
+        <item>Basque</item>
+        <item>Persian</item>
+        <item>Frankish</item>
+        <item>Irish</item>
+        <item>Galician</item>
+        <item>Greek,Ancient(-1453)</item>
+        <item>Gujarati</item>
+        <item>Haitian;Haitian Creole</item>
+        <item>Hebrew</item>
+        <item>Hindi</item>
+        <item>Croatian</item>
+        <item>Inuktitut</item>
+        <item>Indonesian</item>
+        <item>Icelandic</item>
+        <item>Javanese</item>
+        <item>Japanese</item>
+        <item>Kannada</item>
+        <item>Georgian</item>
+        <item>Georgian-old</item>
+        <item>Kazakh</item>
+        <item>Central Khmer</item>
+        <item>Kirghiz; Kyrgyz</item>
+        <item>Korean</item>
+        <item>Kurdish</item>
+        <item>Lao</item>
+        <item>Latin</item>
+        <item>Latvian</item>
+        <item>Lithuanian</item>
+        <item>Malayalam</item>
+        <item>Marathi</item>
+        <item>Macedonian</item>
+        <item>Maltese</item>
+        <item>Malay</item>
+        <item>Burmese</item>
+        <item>Nepali</item>
+        <item>Oriya</item>
+        <item>Panjabi;</item>
+        <item>Polish</item>
+        <item>Pushto;</item>
+        <item>Russian</item>
+        <item>Sanskrit</item>
+        <item>Sinhala; Sinhalese</item>
+        <item>Slovak</item>
+        <item>Slovenian</item>
+        <item>Albanian</item>
+        <item>Serbian</item>
+        <item>Serbian-Latin</item>
+        <item>Swahili</item>
+        <item>Syriac</item>
+        <item>Tamil</item>
+        <item>Telugu</item>
+        <item>Tajik</item>
+        <item>Tagalog</item>
+        <item>Thai</item>
+        <item>Tigrinya</item>
+        <item>Uighur;;Uyghur</item>
+        <item>Ukrainian</item>
+        <item>Urdu</item>
+        <item>Uzbek</item>
+        <item>Uzbek-Cyrillic</item>
+        <item>Vietnamese</item>
+        <item>Yiddish</item>
+    </array>
+    <array name="reply_entries">
+        <item>Reply</item>
+        <item>Reply to all</item>
+    </array>
+    <array name="reply_values">
+        <item>reply</item>
+        <item>reply_all</item>
+    </array>
+    <array name="security_questions_list">
+        <item>What Is your favorite book?</item>
+        <item>What is the name of the road you grew up on?</item>
+        <item>What is your mother’s maiden name?</item>
+        <item>What was the name of your first/current/favorite pet?</item>
+        <item>What was the first company that you worked for?</item>
+        <item>Where did you meet your spouse?</item>
+        <item>Where did you go to high school/college?</item>
+        <item>What is your favorite food?</item>
+        <item>What city were you born in?</item>
+        <item>Where is your favorite place to vacation?</item>
+    </array>
+    <array name="sortby">
+        <item>@string/creation_time</item>
+        <item>@string/document_name</item>
+    </array>
+    <array name="sync_frequency_list">
+        <item>@string/only_sync_by_tap</item>
+        <item>@string/sync_1_hour</item>
+        <item>@string/sync_12_hours</item>
+        <item>@string/daily</item>
+        <item>@string/weekly</item>
+        <item>@string/monthly</item>
+    </array>
+    <array name="sync_frequency_values_list">
+        <item>SYNC_ONLY_BY_TAP</item>
+        <item>SYNC_1_HOUR</item>
+        <item>SYNC_12_HOURS</item>
+        <item>SYNC_DAILY</item>
+        <item>SYNC_WEEKLY</item>
+        <item>SYNC_MONTHLY</item>
+    </array>
+    <array name="sync_over_network_list">
+        <item>@string/sync_wifi_only</item>
+        <item>@string/sync_wifi_or_cellular</item>
+    </array>
+    <array name="sync_over_network_values_list">
+        <item>SYNC_WIFI_ONLY</item>
+        <item>SYNC_WIFI_CELLULAR</item>
+    </array>
+    <array name="zui_avatar_view__background_color_palette">
+        <item>#b35827</item>
+        <item>#03363d</item>
+        <item>#144a75</item>
+        <item>#03363d</item>
+        <item>#68737d</item>
+    </array>
+</resources>

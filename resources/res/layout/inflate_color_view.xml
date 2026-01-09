@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/color_inflater_parent" android:layout_width="wrap_content" android:layout_height="wrap_content">
+    <com.google.android.material.card.MaterialCardView android:id="@+id/materialCardView_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="8dp" android:outlineSpotShadowColor="@color/white" app:cardCornerRadius="30dp">
+        <ImageView android:id="@+id/image" android:layout_width="60dp" android:layout_height="60dp" style="@style/ToolStyle.IconStyle"/>
+        <com.mikepenz.iconics.view.IconicsImageView android:layout_gravity="center" android:id="@+id/selected_color_icon" android:visibility="visible" android:layout_width="24dp" android:layout_height="24dp" app:iiv_color="@color/white" app:iiv_icon="cmd_check"/>
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:id="@+id/cust_native_ad_container" android:background="@color/yellow_A700" android:padding="2dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <TextView android:gravity="center" android:background="@color/grey_300" android:layout_width="match_parent" android:layout_height="250dp" android:text="@string/ad_space"/>
+</LinearLayout>

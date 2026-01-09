@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.cv.lufick.cloudsystem.CloudUserLayout android:layout="@layout/user_detail_layout" android:key="user_detail" app:iconSpaceReserved="false"/>
+    <com.cv.docscanner.views.LongSummaryPreferenceCategory android:title="@string/sync_settings" android:key="sync_settings_category" android:summary="@string/cloud_sync_info_txt" app:iconSpaceReserved="false">
+        <com.cv.lufick.common.helper.TwoLinePreference android:icon="@drawable/ic_cloud_upload" android:title="@string/enable_cloud_sync" android:key="auto_sync" android:summary="" android:defaultValue="false"/>
+        <androidx.preference.Preference android:icon="@drawable/ic_settings_backup_restore" android:title="@string/add_select_sync_account" android:key="select_default_sync_account" android:summary="@string/all_documents_will_be_upload"/>
+        <ListPreference android:entries="@array/sync_frequency_list" android:title="@string/synchronize_frequency" android:key="SYNC_FREQUENCY" android:summary="%s" android:defaultValue="SYNC_DAILY" android:entryValues="@array/sync_frequency_values_list"/>
+        <ListPreference android:entries="@array/sync_over_network_list" android:title="@string/synchronize_over_network" android:key="SYNC_OVER_NETWORK" android:summary="%s" android:defaultValue="SYNC_WIFI_CELLULAR" android:entryValues="@array/sync_over_network_values_list"/>
+        <androidx.preference.Preference android:icon="@drawable/delete_dark" android:title="@string/logout_from" android:key="delete_sync_account" android:summary="@string/remove_account"/>
+        <SwitchPreference android:title="@string/auto_cloud_sync_document" android:key="auto_add_cloud_sync"/>
+    </com.cv.docscanner.views.LongSummaryPreferenceCategory>
+    <androidx.preference.PreferenceCategory android:title="@string/auto_upload_pdf_jpeg" app:iconSpaceReserved="false">
+        <androidx.preference.Preference android:title="@string/auto_upload_document_ing_pdf_jpeg_format" android:key="open_auto_upload_setting"/>
+        <androidx.preference.Preference android:title="@string/view_cloud_upload_history" android:key="open_upload_history"/>
+    </androidx.preference.PreferenceCategory>
+    <androidx.preference.PreferenceCategory android:title="@string/Sync_now" app:iconSpaceReserved="false">
+        <androidx.preference.Preference android:title="@string/Syncronize" android:key="syncronize" android:summary="@string/cloud_sync_restore_title" android:widgetLayout="@layout/button" app:iconSpaceReserved="false"/>
+        <androidx.preference.Preference android:selectable="false" android:key="sync_status" app:iconSpaceReserved="false"/>
+    </androidx.preference.PreferenceCategory>
+    <com.cv.lufick.cloudsystem.CloudSyncProgress android:layout="@layout/progress_layout" android:key="progress_sync" app:iconSpaceReserved="false" app:isPreferenceVisible="false"/>
+    <com.cv.lufick.cloudsystem.CloudFaqPreference android:layout="@layout/cloud_faq_layout" app:iconSpaceReserved="false" app:isPreferenceVisible="true"/>
+</androidx.preference.PreferenceScreen>

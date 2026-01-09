@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="105dp">
+        <com.cv.lufick.editor.docscannereditor.ext.internal.cmp.componentview.BaseSurfaceView android:id="@+id/editorImageView" android:layout_width="match_parent" android:layout_height="match_parent"/>
+        <LinearLayout android:gravity="center" android:id="@+id/extra_tool_loading" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+            <TextView android:textSize="14sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/please_wait"/>
+        </LinearLayout>
+        <include android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" layout="@layout/pes_single_doc_component_view_menu"/>
+    </RelativeLayout>
+    <com.cv.lufick.editor.docscannereditor.ext.internal.cmp.componentview.customview.EditorMainToolbarLayout android:scrollbars="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/toolbar_height" android:layout_alignParentBottom="true" android:fadeScrollbars="true"/>
+    <TextView android:textSize="9sp" android:textColor="@color/grey_400" android:id="@+id/debug_info" android:layout_width="match_parent" android:layout_height="wrap_content" android:text=""/>
+    <View android:layout_width="match_parent" android:layout_height="1dp" style="@style/DividerStyle"/>
+    <RelativeLayout android:id="@+id/blank_screen_for_corp_rotate" android:background="?android:attr/windowBackground" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ProgressBar android:layout_width="@dimen/_50_" android:layout_height="@dimen/_50_" android:layout_centerInParent="true"/>
+    </RelativeLayout>
+</RelativeLayout>

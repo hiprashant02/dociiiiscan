@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:background="?attr/imageBackgroundColor" android:layout_width="match_parent" android:layout_height="match_parent">
+    <ScrollView android:id="@+id/sv" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@+id/fl">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:id="@+id/l1" android:background="@color/success_green" android:paddingBottom="16dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.google.android.material.card.MaterialCardView android:layout_gravity="center_horizontal" android:layout_width="80dp" android:layout_height="80dp" android:layout_marginTop="15dp" app:cardBackgroundColor="@color/light_green" app:cardCornerRadius="40dp" app:cardElevation="0dp" app:strokeColor="@color/transparent" app:strokeWidth="1dp">
+                    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                        <com.mikepenz.iconics.view.IconicsImageView android:id="@+id/icon_success" android:layout_width="60dp" android:layout_height="60dp" android:src="@drawable/done_icon_design" android:layout_centerInParent="true"/>
+                    </RelativeLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <TextView android:textSize="22sp" android:textStyle="bold" android:textColor="@color/white" android:layout_gravity="center_horizontal" android:id="@+id/success_title_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15dp" android:text="@string/save_success" android:maxLines="1"/>
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@+id/layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10dp" android:layout_marginTop="24dp" android:layout_marginRight="10dp" android:layout_marginBottom="16dp">
+                    <com.google.android.material.card.MaterialCardView android:id="@+id/main_document_card" android:clipChildren="true" android:layout_width="70dp" android:layout_height="85dp" android:layout_margin="4dp" android:layout_toLeftOf="@+id/share_save_file_info" app:cardCornerRadius="8dp" app:cardElevation="0dp" app:strokeColor="@color/green_300" app:strokeWidth="2dp">
+                        <com.google.android.material.imageview.ShapeableImageView android:layout_gravity="center" android:id="@+id/success_thumbnail" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="2dp" android:scaleType="centerCrop"/>
+                    </com.google.android.material.card.MaterialCardView>
+                    <LinearLayout android:orientation="vertical" android:id="@+id/share_save_file_info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16dp" android:layout_centerInParent="true">
+                        <TextView android:textSize="13sp" android:textColor="@color/white" android:ellipsize="end" android:id="@+id/file_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/enter_file_name" android:maxLines="2" android:fontFamily="sans-serif-medium" style="@style/success_screen_text_style"/>
+                        <LinearLayout android:gravity="center" android:orientation="horizontal" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/success_screen_text_style">
+                            <TextView android:textSize="13sp" android:textColor="@color/white" android:id="@+id/count_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Files count :  " android:maxLines="1" android:fontFamily="sans-serif-medium"/>
+                            <View android:background="@color/white" android:layout_width="2dp" android:layout_height="12dp" android:layout_marginLeft="8dp" android:layout_marginRight="8dp"/>
+                            <TextView android:textSize="13sp" android:textColor="@color/white" android:layout_gravity="center_vertical" android:id="@+id/document_size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="File size : 15 MB" android:maxLines="1" android:fontFamily="sans-serif-medium"/>
+                            <LinearLayout android:orientation="horizontal" android:id="@+id/bucket__lin_red_box" android:background="@drawable/squre_shap" android:paddingLeft="@dimen/album_title_padding" android:paddingRight="@dimen/album_title_padding" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8dp">
+                                <TextView android:textSize="11sp" android:textColor="@color/white" android:id="@+id/page_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:maxLines="1"/>
+                            </LinearLayout>
+                        </LinearLayout>
+                        <TextView android:textSize="13sp" android:textColor="@color/white" android:ellipsize="end" android:id="@+id/extra_msg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/file_path" android:maxLines="2" android:fontFamily="sans-serif-medium" style="@style/success_screen_text_style"/>
+                        <TextView android:textSize="13sp" android:textColor="@color/white" android:ellipsize="end" android:id="@+id/path" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/file_path" android:maxLines="2" android:fontFamily="sans-serif-medium" style="@style/success_screen_text_style"/>
+                        <TextView android:textSize="13sp" android:textColor="@color/white" android:id="@+id/date" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Today Date" android:maxLines="1" android:fontFamily="sans-serif-medium" style="@style/success_screen_text_style"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+            <RelativeLayout android:id="@+id/body_layout" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:id="@+id/content_sv" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:orientation="vertical" android:id="@+id/serverBannerLayoutOne" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                    <com.google.android.material.card.MaterialCardView android:id="@+id/ads_banner_card_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10dp" android:layout_marginTop="16dp" android:layout_marginRight="10dp" app:cardCornerRadius="12dp" app:cardElevation="0dp">
+                        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                            <androidx.viewpager2.widget.ViewPager2 android:orientation="horizontal" android:id="@+id/ads_banner_view_pager" android:layout_width="match_parent" android:layout_height="@dimen/success_screen_local_banner_height"/>
+                            <com.tbuonomo.viewpagerdotsindicator.DotsIndicator android:id="@+id/ads_dots_indicator" android:paddingBottom="6dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" app:dotsColor="@color/white" app:dotsCornerRadius="4dp" app:dotsSize="6dp" app:dotsSpacing="4dp" app:dotsWidthFactor="2.5" app:progressMode="true" app:selectedDotColor="#c42196f3"/>
+                        </RelativeLayout>
+                    </com.google.android.material.card.MaterialCardView>
+                    <RelativeLayout android:padding="0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="8dp" android:layout_marginRight="8dp" app:cardCornerRadius="0dp" app:cardElevation="0dp" app:contentPadding="0dp">
+                        <include android:id="@+id/banner_view_wrapper" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" layout="@layout/adaptive_ad_layout"/>
+                    </RelativeLayout>
+                    <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10dp" android:layout_marginTop="16dp" android:layout_marginRight="10dp" app:cardCornerRadius="12dp" app:cardElevation="0dp">
+                        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                            <TextView android:textSize="14sp" android:textStyle="bold" android:gravity="center_vertical" android:id="@+id/info_app" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16dp" android:layout_marginTop="12dp" android:layout_marginBottom="12dp" android:text="@string/do_more_with_doc_scanner" android:fontFamily="sans-serif-medium" android:textAlignment="center"/>
+                            <RelativeLayout android:id="@+id/card_view" android:layout_width="match_parent" android:layout_height="wrap_content">
+                                <androidx.viewpager2.widget.ViewPager2 android:orientation="horizontal" android:id="@+id/view_pager2" android:layout_width="match_parent" android:layout_height="190dp"/>
+                                <com.tbuonomo.viewpagerdotsindicator.DotsIndicator android:id="@+id/dots_indicator" android:paddingBottom="12dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="16dp" android:layout_alignParentBottom="true" android:layout_alignParentEnd="true" app:dotsColor="@color/white" app:dotsCornerRadius="4dp" app:dotsSize="8dp" app:dotsSpacing="4dp" app:dotsWidthFactor="2.5" app:progressMode="true" app:selectedDotColor="#da7c7e"/>
+                            </RelativeLayout>
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+                    <com.google.android.material.card.MaterialCardView android:id="@+id/cloud_sync_not_login_warning" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="8dp" android:layout_marginTop="16dp" android:layout_marginRight="8dp" app:cardCornerRadius="16dp" app:contentPadding="8dp" app:strokeColor="@color/red_500" app:strokeWidth="2dp">
+                        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                            <com.mikepenz.iconics.view.IconicsImageView android:id="@+id/gallery_icon" android:layout_width="32dp" android:layout_height="32dp" android:layout_marginLeft="4dp" android:layout_marginRight="8dp" app:iiv_color="@color/red_500" app:iiv_icon="cmd_alert"/>
+                            <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_margin="8dp" android:layout_weight="1">
+                                <TextView android:textSize="14sp" android:textColor="@color/red_500" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Protect your documents from accidental loss" android:fontFamily="sans-serif-medium"/>
+                                <TextView android:textSize="12sp" android:textColor="@color/red_500" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="@string/backup_your_document_to_the_cloud_so_that_your_document_remains_safe" android:fontFamily="sans-serif-medium"/>
+                                <com.google.android.material.card.MaterialCardView android:layout_gravity="end" android:id="@+id/click_to_cloud_login" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" app:cardCornerRadius="16dp" app:contentPadding="8dp" app:strokeColor="@color/red_500" app:strokeWidth="1dp">
+                                    <TextView android:textSize="11sp" android:textColor="@color/red_500" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/click_to_login" android:textAllCaps="true" android:fontFamily="sans-serif-medium"/>
+                                </com.google.android.material.card.MaterialCardView>
+                            </LinearLayout>
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+                    <LinearLayout android:orientation="vertical" android:id="@+id/serverBannerLayoutTwo" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </LinearLayout>
+                <at.grabner.circleprogress.CircleProgressView android:id="@+id/progress_view_ring" android:visibility="gone" android:layout_width="50dp" android:layout_height="50dp" android:layout_margin="24dp" android:layout_centerHorizontal="true" app:cpv_barWidth="5dp" app:cpv_maxValue="100" app:cpv_rimWidth="5dp" app:cpv_value="50"/>
+            </RelativeLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="110dp"/>
+        </LinearLayout>
+    </ScrollView>
+    <com.google.android.material.card.MaterialCardView android:layout_gravity="center_horizontal" android:id="@+id/fl" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" app:cardCornerRadius="0dp">
+        <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:elevation="0dp">
+            <View android:layout_width="match_parent" android:layout_height="3dp" style="@style/SuccessScreenDividerStyle"/>
+            <com.google.android.material.button.MaterialButton android:layout_gravity="center_horizontal" android:id="@+id/new_done_bt" android:layout_width="120dp" android:layout_height="50dp" android:layout_marginTop="8dp" android:layout_marginBottom="8dp" android:text="@string/done_button" android:textAlignment="center" app:backgroundTint="@color/success_green" app:cornerRadius="20dp"/>
+            <View android:layout_width="match_parent" android:layout_height="1dp" style="@style/DividerStyle"/>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</RelativeLayout>

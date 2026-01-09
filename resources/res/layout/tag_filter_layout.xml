@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/tag_filter_card" android:layout_width="wrap_content" android:layout_height="match_parent">
+    <com.google.android.material.card.MaterialCardView android:id="@+id/recent_item_indicator" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="-6dp" android:layout_above="@+id/tag_card" android:layout_marginStart="-22dp" android:layout_toEndOf="@+id/tag_card" app:cardBackgroundColor="@color/red_900" app:cardCornerRadius="6dp" app:cardElevation="5dp">
+        <TextView android:textSize="8sp" android:textColor="@color/white" android:gravity="center" android:id="@+id/indicator_text_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="8" android:paddingStart="4dp" android:paddingEnd="4dp"/>
+    </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.card.MaterialCardView android:id="@+id/tag_card" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8dp" android:layout_marginRight="8dp" android:layout_marginBottom="12dp" android:layout_centerInParent="true" app:cardBackgroundColor="?attr/colorAccent" app:cardCornerRadius="11dp" app:strokeColor="?attr/primaryDividerColor">
+        <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:background="?attr/selectableItemBackground" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:background="@color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6dp" android:layout_marginEnd="6dp">
+                <LinearLayout android:layout_gravity="center" android:id="@+id/recent_tag_image_layout" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <com.mikepenz.iconics.view.IconicsImageView android:layout_gravity="center" android:id="@+id/recent_filter_tag_icon" android:layout_width="16sp" android:layout_height="16sp"/>
+                </LinearLayout>
+                <TextView android:textSize="10sp" android:ellipsize="end" android:gravity="center" android:id="@+id/filter_tag_name" android:padding="3dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="2dp" android:text="@string/tags" android:lines="1" android:layout_centerInParent="true"/>
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:id="@+id/filter_doctype_layout" android:background="@color/black_30" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginStart="-4dp" android:layout_alignParentEnd="true">
+                <View android:id="@+id/tag_divider" android:background="@color/white" android:layout_width="1dp" android:layout_height="match_parent"/>
+                <com.mikepenz.iconics.view.IconicsImageView android:layout_gravity="center" android:id="@+id/filter_doctype_icon" android:layout_width="24sp" android:layout_height="match_parent" android:foreground="?attr/selectableItemBackground"/>
+            </LinearLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</RelativeLayout>

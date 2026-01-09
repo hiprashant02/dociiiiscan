@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <SwitchPreference android:title="@string/pdf_page_margin" android:key="pdf_margin" android:summary="@string/add_margin_pdf"/>
+    <com.cv.docscanner.CvUtility.ListPreferenceCompat android:title="@string/title_pdf_page_size" android:key="pdf_page_size" android:summary="%s" android:defaultValue="@string/a4"/>
+    <Preference android:title="@string/pdf_page_orientation" android:key="pdf_orientation_key"/>
+    <SwitchPreference android:title="@string/pdf_search_text" android:key="pdf_searchable_text_key" android:summary="@string/show_pdf_text_on_search_time"/>
+    <SwitchPreference android:title="@string/watermark" android:key="pdf_global_watermark_key" android:summary="@string/add_anti_counterfeit_on_pdf" app:defaultValue="@bool/pdf_watermark_visibility_dv"/>
+    <Preference android:title="@string/pdf_header_footer_setting" android:key="pdf_hf_setting" android:summary="@string/customize_pdf_header_and_footer"/>
+    <Preference android:enabled="false" android:layout="@layout/dummy_bottom_spacing" android:selectable="false" android:key="dummy_bottom_space"/>
+</androidx.preference.PreferenceScreen>

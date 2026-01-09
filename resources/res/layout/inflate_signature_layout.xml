@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/sign_inflater_parent" android:layout_width="match_parent" android:layout_height="match_parent" android:animateLayoutChanges="true">
+    <RelativeLayout android:id="@+id/signature_empty_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:textSize="50dp" android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/sign_not_found" android:layout_centerInParent="true"/>
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:id="@+id/signature_view_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@+id/signature_list">
+        <RelativeLayout android:id="@+id/canvas_layout" android:background="@color/md_grey_500" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1">
+            <com.google.android.material.card.MaterialCardView android:id="@+id/canvas_card" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="10dp" android:layout_centerVertical="true" app:cardBackgroundColor="@color/white" app:strokeColor="@color/md_grey_500" app:strokeWidth="4dp">
+                <com.cv.lufick.editor.signature.SignatureView android:id="@+id/signature_view" android:layout_width="match_parent" android:layout_height="200dp"/>
+            </com.google.android.material.card.MaterialCardView>
+            <View android:background="@color/md_grey_300" android:layout_width="match_parent" android:layout_height="match_parent"/>
+        </RelativeLayout>
+        <LinearLayout android:orientation="vertical" android:id="@+id/canvas_option_layout" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="3">
+            <LinearLayout android:layout_gravity="right" android:id="@+id/clear_layout" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <com.google.android.material.button.MaterialButton android:id="@+id/clear_canvas_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="10dp" android:text="@string/action_clear"/>
+            </LinearLayout>
+            <TextView android:textStyle="bold" android:textColor="?attr/colorOnBackground" android:gravity="center" android:id="@+id/signature_hint" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/write_your_signature_inside_box"/>
+            <androidx.appcompat.widget.AppCompatSeekBar android:id="@+id/signature_seekbar" android:layout_width="match_parent" android:layout_height="40dp" android:layout_margin="10dp"/>
+        </LinearLayout>
+    </LinearLayout>
+    <RelativeLayout android:gravity="center" android:id="@+id/capture_view" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@+id/signature_list">
+        <ScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="60dp" android:layout_centerInParent="true">
+            <RelativeLayout android:id="@+id/capture_layout" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.google.android.material.card.MaterialCardView android:id="@+id/import_youtube_layout" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="30dp" android:layout_centerHorizontal="true" android:elevation="8dp" app:cardCornerRadius="10dp">
+                    <RelativeLayout android:layout_width="300dp" android:layout_height="150dp">
+                        <ImageView android:id="@+id/import_thumbnail_iv" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop"/>
+                        <com.mikepenz.iconics.view.IconicsImageView android:id="@+id/import_youtube_play_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true"/>
+                    </RelativeLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="60dp" android:layout_below="@+id/import_youtube_layout" android:layout_centerInParent="true" android:layout_centerHorizontal="true">
+                    <include layout="@layout/import_from_gallery_and_camera"/>
+                </LinearLayout>
+            </RelativeLayout>
+        </ScrollView>
+    </RelativeLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/sign_style_rec_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@+id/text_to_sign_layout"/>
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/existing_sign_rv" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@+id/text_to_sign_layout"/>
+    <LinearLayout android:orientation="vertical" android:id="@+id/text_to_sign_layout" android:background="?attr/bottomToolbarBGColor" android:visibility="gone" android:layout_width="match_parent" android:layout_height="80dp" android:layout_above="@+id/signature_list">
+        <View android:layout_width="match_parent" android:layout_height="1dp" style="@style/DividerStyle"/>
+        <com.google.android.material.textfield.TextInputLayout android:textColorHint="@color/blue" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="5dp" android:layout_marginTop="1dp" android:hint="@string/enter_sing" style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+            <com.google.android.material.textfield.TextInputEditText android:textColor="@color/blue" android:id="@+id/text_to_sign_edittext" android:layout_width="match_parent" android:layout_height="match_parent" android:singleLine="true" android:imeOptions="actionDone"/>
+        </com.google.android.material.textfield.TextInputLayout>
+    </LinearLayout>
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_above="@+id/signature_list" style="@style/DividerStyle"/>
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/signature_list" android:background="?attr/bottomToolbarBGColor" android:layout_width="match_parent" android:layout_height="60dp" android:layout_above="@+id/bottom_view"/>
+    <View android:id="@+id/bottom_view" android:layout_width="match_parent" android:layout_height="1dp" android:layout_alignParentBottom="true" style="@style/DividerStyle"/>
+</RelativeLayout>

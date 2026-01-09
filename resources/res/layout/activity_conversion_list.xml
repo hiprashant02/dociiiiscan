@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+    <com.google.android.material.appbar.AppBarLayout android:id="@+id/app_bar_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:elevation="6dp">
+        <androidx.appcompat.widget.Toolbar android:theme="@style/AppToolbarStyle" android:id="@+id/toolbar" android:layout_width="match_parent" android:layout_height="?attr/actionBarSize"/>
+    </com.google.android.material.appbar.AppBarLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/recycler_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/not_found_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="8dp">
+        <ImageView android:layout_width="100dp" android:layout_height="100dp" android:layout_margin="4dp" android:src="@drawable/document_scanning" app:tint="@color/md_grey_500"/>
+        <TextView android:textSize="18sp" android:gravity="center" android:layout_gravity="center" android:padding="4dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/no_converted_files_found"/>
+        <TextView android:textSize="18sp" android:gravity="center" android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/go_to_pdf_tools_to_convert_a_file_to_desired_format"/>
+    </LinearLayout>
+</LinearLayout>

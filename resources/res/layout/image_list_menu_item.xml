@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/root_layout" android:background="?attr/selectableItemBackgroundBorderless" android:layout_width="68dp" android:layout_height="match_parent" android:layout_marginLeft="0.5dp" android:layout_marginRight="0.5dp">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/contentHolder" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerInParent="true">
+        <ImageView android:id="@+id/image" android:layout_width="@dimen/imageview_width" android:layout_height="@dimen/imageview_height" style="@style/ToolStyle.IconStyle"/>
+        <TextView android:id="@+id/label" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/orientation" style="@style/ToolStyle.LabelStyle"/>
+    </LinearLayout>
+    <ImageView android:id="@+id/premium_icon" android:visibility="gone" android:layout_width="14dp" android:layout_height="14dp" android:layout_marginBottom="8dp" android:src="@drawable/crown_yellow_icon" android:layout_centerVertical="true"/>
+</RelativeLayout>

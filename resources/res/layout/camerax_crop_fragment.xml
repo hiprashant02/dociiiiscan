@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/crop_view" android:background="@color/black" android:layout_width="match_parent" android:layout_height="match_parent">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="8dp" android:layout_above="@+id/bottom_layout">
+        <FrameLayout android:layout_gravity="center" android:id="@+id/source_parent_frame" android:layout_width="match_parent" android:layout_height="match_parent">
+            <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@+id/sourceImageView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/scanPadding" android:adjustViewBounds="true"/>
+            <com.cv.lufick.editor.docscannereditor.view.PolygonView android:layout_gravity="center" android:id="@+id/polygonView" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layoutDirection="ltr"/>
+        </FrameLayout>
+        <com.cv.lufick.common.helper.ImageMagnifier android:id="@+id/imageMagnifier" android:layout_width="match_parent" android:layout_height="match_parent"/>
+        <ProgressBar android:id="@+id/edge_loading_view" android:layout_width="32dp" android:layout_height="32dp" android:layout_marginLeft="32dp" android:layout_centerInParent="true" android:layout_marginStart="32dp"/>
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:id="@+id/bottom_layout" android:background="@color/black" android:padding="8dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="4dp" android:layout_marginStart="8dp" android:layout_marginEnd="8dp">
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.mikepenz.iconics.view.IconicsImageView android:layout_gravity="center" android:layout_width="16dp" android:layout_height="16dp" app:iiv_color="@color/white" app:iiv_icon="cmd_information_variant" app:iiv_size="24dp"/>
+                <TextView android:textSize="12sp" android:textColor="@color/white" android:ellipsize="end" android:gravity="center_vertical" android:layout_gravity="center" android:id="@+id/heading_txt" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="4dp" android:text="@string/drag_the_view_to_adjust_the_borders_small_msg" android:maxLines="2" android:lines="2" android:lineSpacingExtra="4dp" android:layout_marginStart="8dp"/>
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="4dp" android:layout_marginStart="4dp" android:layout_marginEnd="8dp">
+                <TextView android:textSize="12sp" android:textColor="@color/white" android:gravity="center" android:id="@+id/filter_txt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/current_filter" android:textAllCaps="true"/>
+                <com.google.android.material.button.MaterialButton android:textSize="12sp" android:textColor="@color/white" android:id="@+id/preview_filter_img" android:layout_width="wrap_content" android:layout_height="40dp" android:text="@string/change_filter" android:layout_marginStart="8dp" android:layout_marginEnd="8dp" app:icon="@drawable/filter_down" app:iconGravity="end" app:rippleColor="@color/white" app:strokeColor="@color/white_50" app:strokeWidth="1dp" style="@style/Widget.MaterialComponents.Button.OutlinedButton.Icon"/>
+            </LinearLayout>
+        </LinearLayout>
+        <HorizontalScrollView android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RadioGroup android:orientation="horizontal" android:id="@+id/filter_radio_group" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <RadioButton android:textSize="13sp" android:textColor="@color/white" android:id="@+id/original_radiobutton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4dp" android:layout_marginRight="4dp"/>
+                <RadioButton android:textSize="13sp" android:textColor="@color/white" android:id="@+id/color1_radiobutton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4dp" android:layout_marginRight="4dp"/>
+                <RadioButton android:textSize="13sp" android:textColor="@color/white" android:id="@+id/color2_radiobutton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4dp" android:layout_marginRight="4dp"/>
+                <RadioButton android:textSize="13sp" android:textColor="@color/white" android:id="@+id/black_and_white2_radiobutton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4dp" android:layout_marginRight="4dp"/>
+                <RadioButton android:textSize="13sp" android:textColor="@color/white" android:id="@+id/black_and_white1_radiobutton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4dp" android:layout_marginRight="4dp"/>
+            </RadioGroup>
+        </HorizontalScrollView>
+        <com.mikepenz.iconics.view.IconicsImageView android:layout_gravity="center" android:background="?attr/selectableItemBackgroundBorderless" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="32dp" android:layout_height="32dp" android:layout_marginLeft="4dp" android:layout_marginRight="4dp" app:iiv_color="@color/white" app:iiv_icon="cmd_filter" app:iiv_padding="8dp" app:iiv_size="24dp"/>
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/rotate_layout" android:background="?attr/selectableItemBackgroundBorderless" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="24dp" android:layout_alignParentStart="true">
+                <com.mikepenz.iconics.view.IconicsImageView android:layout_gravity="center" android:id="@+id/rotate_left_img" android:layout_width="28dp" android:layout_height="28dp" android:layout_marginLeft="16dp" android:layout_marginRight="16dp" app:iiv_color="@color/white" app:iiv_icon="cmd_rotate_left" app:iiv_padding="8dp" app:iiv_size="28dp"/>
+                <TextView android:textSize="12sp" android:textColor="@color/white" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/rotate"/>
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/crop_layout" android:background="?attr/selectableItemBackgroundBorderless" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                <com.mikepenz.iconics.view.IconicsImageView android:layout_gravity="center" android:id="@+id/full_crop_img" android:layout_width="28dp" android:layout_height="28dp" android:layout_marginLeft="16dp" android:layout_marginRight="16dp" app:iiv_color="@color/white" app:iiv_icon="cmd_rename_box" app:iiv_padding="8dp" app:iiv_size="28dp"/>
+                <TextView android:textSize="12sp" android:textColor="@color/white" android:layout_gravity="center" android:id="@+id/crop_txt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/crop"/>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@+id/rename_img_layout" android:background="?attr/selectableItemBackgroundBorderless" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="24dp" android:layout_alignParentEnd="true">
+                <com.mikepenz.iconics.view.IconicsImageView android:layout_gravity="center" android:id="@+id/rename_img" android:layout_width="28dp" android:layout_height="28dp" android:layout_marginLeft="16dp" android:layout_marginRight="16dp" app:iiv_color="@color/white" app:iiv_icon="cmd_rename_box" app:iiv_padding="6dp" app:iiv_size="28dp"/>
+                <TextView android:textSize="12sp" android:textColor="@color/white" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/doc_name"/>
+            </LinearLayout>
+        </RelativeLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="8dp">
+            <com.mikepenz.iconics.view.IconicsImageView android:layout_gravity="center" android:layout_width="16dp" android:layout_height="16dp" android:layout_marginStart="4dp" app:iiv_color="?attr/colorSecondary" app:iiv_icon="cmd_cog_outline"/>
+            <TextView android:textSize="14sp" android:textColor="?attr/colorSecondary" android:id="@+id/show_dialog_txt" android:background="?attr/selectableItemBackground" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8dp" android:layout_marginTop="8dp" android:layout_marginBottom="8dp" android:text="@string/crop_setting" android:layout_marginStart="8dp"/>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/bottom_button_layout" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="right" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.google.android.material.button.MaterialButton android:textSize="12sp" android:textColor="?attr/colorSecondary" android:layout_gravity="center" android:id="@+id/retake_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4dp" android:layout_marginRight="4dp" android:text="@string/retake" app:strokeColor="@color/white_50" style="@style/Widget.MaterialComponents.Button.OutlinedButton"/>
+                <com.google.android.material.button.MaterialButton android:textSize="12sp" android:layout_gravity="center" android:id="@+id/continue_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4dp" android:layout_marginRight="4dp" android:text="@string/continu" style="@style/Widget.MaterialComponents.Button"/>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

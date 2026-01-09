@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:title="@string/security_setting">
+        <SwitchPreference android:title="@string/protect_document" android:key="enable_disable_protection" android:summary="@string/protect_document_summary"/>
+        <Preference android:title="@string/change_password" android:key="update_doc_password" android:summary="@string/change_password_info"/>
+        <SwitchPreference android:title="@string/enable_biometric" android:key="enable_biometric_protection" android:summary="@string/enable_biometric_info"/>
+    </PreferenceCategory>
+</PreferenceScreen>

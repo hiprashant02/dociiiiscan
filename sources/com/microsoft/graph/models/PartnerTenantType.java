@@ -1,0 +1,12 @@
+package com.microsoft.graph.models;
+/* loaded from: classes4.dex */
+public enum PartnerTenantType {
+    MICROSOFT_SUPPORT,
+    SYNDICATE_PARTNER,
+    BREADTH_PARTNER,
+    BREADTH_PARTNER_DELEGATED_ADMIN,
+    RESELLER_PARTNER_DELEGATED_ADMIN,
+    VALUE_ADDED_RESELLER_PARTNER_DELEGATED_ADMIN,
+    UNKNOWN_FUTURE_VALUE,
+    UNEXPECTED_VALUE
+}

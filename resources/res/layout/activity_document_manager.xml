@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent">
+    <com.google.android.material.appbar.AppBarLayout android:id="@+id/app_bar_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:elevation="6dp">
+        <androidx.appcompat.widget.Toolbar android:theme="@style/AppToolbarStyle" android:id="@+id/toolbar" android:layout_width="match_parent" android:layout_height="?attr/actionBarSize"/>
+    </com.google.android.material.appbar.AppBarLayout>
+    <FrameLayout android:id="@+id/dm_progress_bar_container" android:layout_width="match_parent" android:layout_height="4dp" android:layout_below="@+id/app_bar_layout">
+        <ProgressBar android:layout_gravity="center" android:id="@+id/dm_progress_infinite" android:visibility="visible" android:layout_width="match_parent" android:layout_height="32dp" android:indeterminate="true" style="@style/Base.Widget.AppCompat.ProgressBar.Horizontal"/>
+    </FrameLayout>
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@+id/dm_progress_bar_container" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <RelativeLayout android:id="@+id/breadcrumb_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="32dp" android:layout_below="@+id/tab_divider">
+            <androidx.recyclerview.widget.RecyclerView android:id="@+id/dm_breadcrumb_recyclerview" android:paddingLeft="8dp" android:paddingRight="8dp" android:layout_width="match_parent" android:layout_height="match_parent"/>
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_alignParentBottom="true" style="@style/DividerStyle"/>
+        </RelativeLayout>
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/recycler_view" android:scrollbars="vertical" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@+id/breadcrumb_container"/>
+        <LinearLayout android:id="@+id/dm_empty_view_scrollbar" android:visibility="gone" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@+id/breadcrumb_container">
+            <include android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/dm_empty_view_layout"/>
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/search_not_found_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerInParent="true">
+            <ImageView android:layout_width="300dp" android:layout_height="230dp" android:layout_margin="4dp" android:src="@drawable/empty_state_search"/>
+            <TextView android:textSize="18sp" android:textColor="@color/md_grey_500" android:gravity="center" android:layout_gravity="center" android:padding="4dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/search_not_found" android:maxLines="1" android:layout_centerInParent="true"/>
+        </LinearLayout>
+        <include android:visibility="visible" android:layout_width="60dp" android:layout_height="60dp" android:layout_marginRight="16dp" android:layout_marginBottom="32dp" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" android:layout_marginEnd="16dp" android:layout_alignParentEnd="true" layout="@layout/material_fab_for_pdf_management"/>
+    </RelativeLayout>
+</RelativeLayout>

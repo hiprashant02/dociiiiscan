@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:title="@string/ocr_setting">
+        <Preference android:title="@string/ocr_language" android:key="ocr_language_key" android:summary="@string/current_ocr_language"/>
+        <Preference android:title="@string/ocr_choice" android:key="ocr_choice" android:summary="@string/click_here_to_remove_last_choice"/>
+        <SwitchPreference android:title="@string/auto_recognize" android:key="fast_ocr_key" android:summary="@string/auto_recognizing_text_desc" android:defaultValue="@bool/auto_ocr_recognize_text_visibility_dv"/>
+    </PreferenceCategory>
+</PreferenceScreen>

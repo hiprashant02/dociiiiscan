@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:fab="http://schemas.android.com/apk/res-auto" android:background="?android:attr/colorBackground" android:layout_width="match_parent" android:layout_height="match_parent">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"/>
+    <include layout="@layout/foldercontent_main"/>
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@+id/empty_view" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:layout_width="120dp" android:layout_height="120dp" android:src="@drawable/document_scanning" android:tint="@color/md_grey_500"/>
+        <TextView android:textSize="18sp" android:textColor="@color/md_grey_500" android:gravity="center" android:layout_gravity="center" android:padding="10dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/no_documents" android:maxLines="1"/>
+        <TextView android:textSize="18sp" android:textColor="@color/md_grey_500" android:gravity="center" android:layout_gravity="center" android:padding="10dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/scan_suggestion"/>
+    </LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

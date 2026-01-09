@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:title="@string/auto_backup_settings">
+        <Preference android:title="@string/backup_and_restore" android:key="dlp_backup_internal_option" android:summary="@string/backup_to_internal_desc"/>
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/app_ui_and_display_setting">
+        <Preference android:title="@string/theme" android:key="custom_theme" android:summary="@string/theme_summary"/>
+        <Preference android:title="@string/date_and_time" android:key="date_and_time_setting" android:summary="@string/date_time_setting_description"/>
+        <SwitchPreference android:title="@string/tools_shortcut" android:key="tool_shortcut_key" android:summary="@string/show_tools_shortcut" android:defaultValue="@bool/tool_shortcut_visibility_dv"/>
+        <SwitchPreference android:title="@string/tags" android:key="tag_item_key" android:summary="@string/show_tags_summary" android:defaultValue="@bool/tab_visibility_dv"/>
+        <SwitchPreference android:title="@string/fav_documents" android:key="favourite_item_key" android:summary="@string/fav_documents_summary" android:defaultValue="@bool/favourite_document_visibility_dv"/>
+        <SwitchPreference android:title="@string/recent_documents" android:key="recent_item_key" android:summary="@string/show_recent_documents_summary" android:defaultValue="@bool/quick_access_visibility_dv"/>
+        <Preference android:title="@string/set_number_of_recent_items" android:key="recent_number" android:summary="@string/set_number_of_recent_items_summary"/>
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/pdf">
+        <Preference android:title="@string/pdf_settings" android:key="pdf_setting_pref_key"/>
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/document_caps">
+        <Preference android:enabled="false" android:title="@string/document_storage_location" android:key="document_storage_location" android:summary="@string/document_storage_location_info" app:isPreferenceVisible="false"/>
+        <Preference android:title="@string/document_import_and_export" android:key="import_export_option" android:summary="@string/import_and_export_desc"/>
+        <Preference android:title="@string/document_name_template" android:key="create_filename" android:summary="@string/name_template_desc"/>
+        <Preference android:title="@string/title_pdf_page_quality" android:key="pdf_quality" android:summary="@string/title_pdf_page_quality_summary"/>
+        <Preference android:title="@string/select_default_filter" android:key="change_filter"/>
+        <Preference android:title="@string/cloud_sync_restore_title" android:key="cloud_storage" android:summary="@string/upload_document_to_cloud_storage"/>
+        <Preference android:title="@string/protect_document" android:key="protect_document" android:summary="@string/document_security_summary"/>
+        <SwitchPreference android:title="@string/auto_save_into_gallery" android:key="auto_save_gallery" android:summary="@string/save_the_document_into_gallery_automatically"/>
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/ocr_title">
+        <Preference android:title="@string/ocr_setting" android:key="ocr_setting_key" android:summary="@string/change_the_ocr_other_settings"/>
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/app_caps">
+        <Preference android:title="@string/language_settings" android:key="language_settings"/>
+        <SwitchPreference android:title="@string/analytics_setting" android:key="analytics_setting" android:summary="@string/disable_or_enable_firebase_analytics"/>
+        <Preference android:title="@string/send_me" android:key="send_to_me" android:summary="@string/add_or_delete_email_address"/>
+        <SwitchPreference android:title="@string/enable_system_gallery" android:key="start_gallery_screen" android:summary="@string/set_default_gallery"/>
+        <SwitchPreference android:title="@string/start_with_camera_as_home_screen" android:key="start_screen" android:summary="@string/select_start_screen"/>
+        <SwitchPreference android:title="@string/use_system_camera" android:key="camera_option" android:summary="@string/only_single_document_can_be_captured" android:defaultValue="@bool/system_camera_visibility_dv"/>
+        <SwitchPreference android:title="@string/camera_sound_effect" android:key="camera_sound" android:summary="@string/camera_sound_effect_summary" android:defaultValue="@bool/camera_sound_visibility_dv"/>
+        <SwitchPreference android:title="@string/volume_button_capture" android:key="CAMERAX_VOLUME_BUTTONS_CAPTURE" android:summary="@string/volume_button_capture_info" android:defaultValue="@bool/volume_button_capture_visibility_dv"/>
+        <SwitchPreference android:title="@string/enable_breadcrumb" android:key="show_breadcrumb" android:summary="@string/set_breadcrumb_as_home_screen"/>
+        <Preference android:title="@string/reset_setting" android:key="reset_setting" android:summary="@string/reset_all_save_settings_from_app"/>
+    </PreferenceCategory>
+    <Preference android:title="@string/support_development" android:key="support_development_setting_link_key"/>
+    <Preference android:title="@string/feedback_via_email" android:key="feedback_via_email"/>
+    <Preference android:title="@string/privacy_policy" android:key="privacy_policy"/>
+    <Preference android:title="Privacy Settings" android:key="privacy_settings" app:isPreferenceVisible="false"/>
+    <com.cv.docscanner.helper.VersionNameLayout android:layout="@layout/version_layout_name" android:key="version_name"/>
+    <Preference android:enabled="false" android:layout="@layout/dummy_bottom_spacing" android:selectable="false" android:key="dummy_bottom_space"/>
+</PreferenceScreen>

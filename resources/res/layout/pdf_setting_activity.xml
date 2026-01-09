@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent">
+    <com.google.android.material.appbar.AppBarLayout android:id="@+id/app_bar_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:elevation="0dp">
+        <androidx.appcompat.widget.Toolbar android:theme="@style/AppToolbarStyle" android:id="@+id/toolbar" android:layout_width="match_parent" android:layout_height="?attr/actionBarSize"/>
+    </com.google.android.material.appbar.AppBarLayout>
+    <com.google.android.material.card.MaterialCardView android:id="@+id/global_setting_warning" android:layout_width="match_parent" android:layout_height="60dp" android:layout_margin="16dp" android:layout_below="@+id/app_bar_layout" app:strokeColor="?attr/primaryDividerColor" app:strokeWidth="1dp">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.mikepenz.iconics.view.IconicsImageView android:id="@+id/info_icon" android:layout_width="32dp" android:layout_height="32dp" android:layout_margin="8dp" android:layout_centerVertical="true" app:iiv_color="@color/orange_500" app:iiv_icon="cmd_information_outline" app:iiv_padding="4dp"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/global_pdf_setting_info" android:layout_toRightOf="@+id/info_icon" android:layout_centerVertical="true" android:layout_toEndOf="@+id/info_icon"/>
+        </RelativeLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <FrameLayout android:id="@+id/content_auto_setting_frame" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="4dp" android:layout_above="@+id/banner_view_wrapper" android:layout_below="@+id/global_setting_warning"/>
+    <View android:id="@+id/ad_bar_divider" android:layout_width="match_parent" android:layout_height="@dimen/ad_divider_thickness" android:layout_above="@+id/banner_view_wrapper" style="@style/AdDividerStyle"/>
+    <include android:id="@+id/banner_view_wrapper" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" layout="@layout/adaptive_ad_layout"/>
+</RelativeLayout>

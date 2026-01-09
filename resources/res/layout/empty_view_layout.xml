@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@+id/bucket_empty_view" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="3">
+    <ImageView android:id="@+id/empty_image_view" android:layout_width="190dp" android:layout_height="160dp" android:layout_marginTop="4dp" android:src="@drawable/empty_folder_doc3" android:scaleType="fitXY" android:layout_weight="0" android:layout_marginStart="24dp" android:layout_marginEnd="24dp"/>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="3">
+        <ScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:paddingBottom="8dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="18sp" android:gravity="center" android:layout_gravity="center" android:id="@+id/empty_state_title" android:padding="4dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/no_documents" android:maxLines="1"/>
+                <TextView android:textSize="14sp" android:gravity="center" android:layout_gravity="center" android:padding="4dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/scan_suggestion_image"/>
+                <Button android:id="@+id/demo_button" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/try_a_demo_document" style="@style/Widget.AppCompat.Button.Colored"/>
+                <TextView android:textSize="14sp" android:gravity="start" android:layout_gravity="center" android:id="@+id/empty_state_description" android:paddingTop="8dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/import_document_intro_dialog_description" android:paddingStart="18dp" android:paddingEnd="16dp"/>
+                <LinearLayout android:layout_gravity="start" android:orientation="horizontal" android:id="@+id/empty_state_link_layout" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="18dp" android:paddingEnd="16dp">
+                    <TextView android:textSize="14sp" android:id="@+id/empty_state_link_left_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/tap_to_know_more"/>
+                    <TextView android:textSize="14sp" android:textColor="@color/blue_600" android:autoLink="web" android:layout_gravity="center" android:id="@+id/empty_state_link_right_text" android:background="?android:attr/selectableItemBackground" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/how_to_manage_tags" android:layout_marginStart="4dp"/>
+                </LinearLayout>
+                <TextView android:textSize="14sp" android:gravity="start" android:layout_gravity="center" android:id="@+id/empty_state_space_view" android:paddingTop="8dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="\10\10\10\10\10" android:paddingStart="18dp" android:paddingEnd="16dp"/>
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+</LinearLayout>

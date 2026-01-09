@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/app_pro" android:visible="false" android:orderInCategory="100" android:title="@string/get_doc_pro" app:ico_color="@color/accent" app:ico_icon="cmd_crown" app:ico_padding="3dp" app:ico_size="24dp" app:showAsAction="ifRoom"/>
+    <item android:id="@+id/search_section" android:visible="true" android:orderInCategory="101" android:title="@string/search" app:actionViewClass="androidx.appcompat.widget.SearchView" app:ico_color="?attr/iconColorSecondary" app:ico_icon="cmd_magnify" app:ico_padding="3dp" app:ico_size="24dp" app:showAsAction="collapseActionView|always"/>
+    <item android:id="@+id/empty" android:orderInCategory="103" android:title="@string/more" app:ico_color="?attr/iconColorSecondary" app:ico_icon="cmd_dots_vertical" app:ico_padding="3dp" app:ico_size="24dp" app:showAsAction="always">
+        <menu>
+            <item android:id="@+id/pdf_jpeg" android:title="@string/pdf_jpeg" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cds_document_file_pdf1" app:ico_padding="3dp" app:ico_size="24dp" app:showAsAction="withText|ifRoom"/>
+            <item android:id="@+id/more_section" android:title="@string/import_menu" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_import" app:ico_padding="4dp" app:ico_size="24dp" app:showAsAction="withText|always">
+                <menu>
+                    <item android:id="@+id/import_document" android:title="@string/document_types" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_file_document" app:ico_padding="3dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+                    <item android:id="@+id/import_pdf" android:title="@string/pdf_as_image_old" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cds_picture_as_pdf" app:ico_padding="3dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+                    <item android:id="@+id/import_from_gallary" android:title="@string/from_gallery" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_folder_image" app:ico_padding="4dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+                    <item android:id="@+id/passport_photo" android:title="@string/passport_photo_menu" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_badge_account_horizontal_outline" app:ico_padding="3dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+                    <item android:id="@+id/photo_id_photo" android:title="@string/photo_id_card" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_card_text_outline" app:ico_padding="3dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+                </menu>
+            </item>
+            <item android:id="@+id/pdf_options" android:title="@string/pdf_tools" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_tools" app:ico_padding="4dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+            <item android:id="@+id/sort_by_section" android:title="@string/sort_by" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_import" app:ico_padding="4dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+            <item android:id="@+id/group_by" android:title="@string/group_by" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_calendar_blank" app:ico_padding="4dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+            <item android:id="@+id/multi_select" android:title="@string/multi_select" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_checkbox_marked_outline" app:ico_padding="4dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+            <item android:id="@+id/create_folder" android:title="@string/create_folder" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_folder_plus" app:ico_padding="3dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+            <item android:id="@+id/sync_now" android:title="@string/Sync_now" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_cloud_sync" app:ico_padding="3dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+            <item android:id="@+id/view_mode_new" android:title="@string/view_mode" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_eye" app:ico_padding="3dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+        </menu>
+    </item>
+</menu>

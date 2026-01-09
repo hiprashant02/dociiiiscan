@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+    <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="48dp" android:layout_margin="16dp" app:strokeColor="?attr/primaryDividerColor" app:strokeWidth="1dp">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.mikepenz.iconics.view.IconicsImageView android:gravity="center" android:id="@+id/close_page" android:background="?attr/selectableItemBackgroundBorderless" android:clickable="true" android:layout_width="32dp" android:layout_height="32dp" android:layout_margin="8dp" app:iiv_color="@color/colorPrimaryDark" app:iiv_icon="cmd_close" app:iiv_padding="8dp"/>
+            <View android:background="@color/grey_400" android:layout_width="1dp" android:layout_height="match_parent"/>
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.mikepenz.iconics.view.IconicsImageView android:textColor="@color/material_grey_700" android:gravity="center" android:id="@+id/hint_icon" android:layout_width="30dp" android:layout_height="30dp"/>
+                <TextView android:textColor="@color/material_grey_700" android:id="@+id/text" android:padding="5dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/drag_drop_help" android:layout_toRightOf="@+id/hint_icon"/>
+            </RelativeLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/recycle_movable" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="8dp" android:layout_marginRight="8dp"/>
+</LinearLayout>

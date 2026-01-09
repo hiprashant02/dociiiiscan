@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:padding="16dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <com.google.android.material.card.MaterialCardView android:id="@+id/list_card" android:layout_width="match_parent" android:layout_height="wrap_content" app:cardBackgroundColor="@color/transparent" app:cardElevation="0dp" app:strokeColor="?attr/colorSecondary" app:strokeWidth="4dp">
+        <LinearLayout android:orientation="horizontal" android:id="@+id/list_item" android:background="?attr/selectableItemBackground" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="10">
+            <com.mikepenz.iconics.view.IconicsImageView android:layout_gravity="center" android:id="@+id/list_image" android:padding="4dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="18dp" android:layout_marginEnd="4dp"/>
+            <TextView android:textSize="14sp" android:id="@+id/list_text_view" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/list" android:layout_weight="10"/>
+            <RadioButton android:id="@+id/list_btn" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <LinearLayout android:background="?attr/primaryDividerColor" android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="4dp" android:layout_marginBottom="4dp"/>
+    <com.google.android.material.card.MaterialCardView android:id="@+id/grid_card" android:layout_width="match_parent" android:layout_height="wrap_content" app:cardBackgroundColor="@color/transparent" app:cardElevation="0dp" app:strokeColor="?attr/colorSecondary">
+        <LinearLayout android:orientation="horizontal" android:id="@+id/grid_item" android:background="?attr/selectableItemBackground" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="10">
+            <com.mikepenz.iconics.view.IconicsImageView android:layout_gravity="center" android:id="@+id/grid_image" android:padding="4dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="18dp" android:layout_marginEnd="4dp"/>
+            <TextView android:textSize="14sp" android:id="@+id/grid_text_view" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/grid" android:layout_weight="10"/>
+            <RadioButton android:id="@+id/grid_btn" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp">
+        <com.mikepenz.iconics.view.IconicsImageView android:layout_gravity="center" android:id="@+id/compact_grid_image" android:padding="4dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <Switch android:id="@+id/compact_item" android:padding="8dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:foreground="?android:attr/selectableItemBackground" android:text="Compact"/>
+    </LinearLayout>
+</LinearLayout>

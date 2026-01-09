@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent">
+    <TextView android:textColor="@color/white" android:id="@+id/view_pager_ocr_code" android:padding="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="@string/detected_text" android:layout_centerHorizontal="true"/>
+    <View android:background="@color/white" android:layout_width="match_parent" android:layout_height="1dp" android:layout_below="@+id/view_pager_ocr_code" android:alpha="0.2"/>
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="8dp" android:layout_below="@+id/view_pager_ocr_code">
+        <TextView android:textColor="@color/white" android:id="@+id/view_pager_ocr_text" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    </ScrollView>
+</RelativeLayout>

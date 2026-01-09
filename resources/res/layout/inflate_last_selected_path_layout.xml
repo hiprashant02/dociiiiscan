@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:id="@+id/parent_layout" android:background="?attr/selectableItemBackground" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <LinearLayout android:orientation="horizontal" android:padding="8dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.mikepenz.iconics.view.IconicsImageView android:layout_gravity="center" android:layout_width="32dp" android:layout_height="32dp" android:layout_marginStart="4dp" android:layout_marginEnd="4dp" app:iiv_color="?attr/iconColorPrimary" app:iiv_icon="cmd_folder" app:iiv_padding="8dp" app:iiv_size="32dp"/>
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="16sp" android:layout_gravity="center" android:id="@+id/folder_name_txt" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/application_name" android:layout_marginStart="4dp" android:layout_marginEnd="4dp"/>
+            <TextView android:textSize="13sp" android:layout_gravity="center" android:id="@+id/path_txt" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="@string/application_name" android:layout_marginStart="4dp" android:layout_marginEnd="4dp"/>
+        </LinearLayout>
+    </LinearLayout>
+    <View android:layout_gravity="bottom" android:layout_width="match_parent" android:layout_height="1dp" style="@style/DividerStyle"/>
+</LinearLayout>

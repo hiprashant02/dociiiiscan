@@ -1,0 +1,55 @@
+package gl;
+/* compiled from: PrimitiveArraysSerializers.kt */
+/* loaded from: classes5.dex */
+public final class z extends v1<Double, double[], y> {
+
+    /* renamed from: c  reason: collision with root package name */
+    public static final z f43992c = new z();
+
+    private z() {
+        super(dl.a.w(kotlin.jvm.internal.k.f48061a));
+    }
+
+    /* JADX INFO: Access modifiers changed from: protected */
+    @Override // gl.a
+    /* renamed from: v */
+    public int e(double[] dArr) {
+        kotlin.jvm.internal.r.g(dArr, "<this>");
+        return dArr.length;
+    }
+
+    /* JADX INFO: Access modifiers changed from: protected */
+    @Override // gl.v1
+    /* renamed from: w */
+    public double[] r() {
+        return new double[0];
+    }
+
+    /* JADX INFO: Access modifiers changed from: protected */
+    @Override // gl.u, gl.a
+    /* renamed from: x */
+    public void h(fl.c decoder, int i10, y builder, boolean z10) {
+        kotlin.jvm.internal.r.g(decoder, "decoder");
+        kotlin.jvm.internal.r.g(builder, "builder");
+        builder.e(decoder.t(getDescriptor(), i10));
+    }
+
+    /* JADX INFO: Access modifiers changed from: protected */
+    @Override // gl.a
+    /* renamed from: y */
+    public y k(double[] dArr) {
+        kotlin.jvm.internal.r.g(dArr, "<this>");
+        return new y(dArr);
+    }
+
+    /* JADX INFO: Access modifiers changed from: protected */
+    @Override // gl.v1
+    /* renamed from: z */
+    public void u(fl.d encoder, double[] content, int i10) {
+        kotlin.jvm.internal.r.g(encoder, "encoder");
+        kotlin.jvm.internal.r.g(content, "content");
+        for (int i11 = 0; i11 < i10; i11++) {
+            encoder.E(getDescriptor(), i11, content[i11]);
+        }
+    }
+}

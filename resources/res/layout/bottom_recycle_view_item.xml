@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@+id/parent_layout" android:background="?attr/selectableItemBackgroundBorderless" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="5dp">
+    <com.mikepenz.iconics.view.IconicsImageView android:id="@+id/icon_image" android:layout_width="@dimen/imageview_width" android:layout_height="@dimen/imageview_height" app:iiv_icon="?attr/iconColorPrimary" style="@style/ToolStyle.IconStyle"/>
+    <TextView android:id="@+id/icon_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/application_name" style="@style/ToolStyle.LabelStyle"/>
+</LinearLayout>

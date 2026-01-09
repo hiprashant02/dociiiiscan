@@ -1,0 +1,37 @@
+package com.google.android.gms.internal.ads;
+
+import android.content.Context;
+import java.util.ArrayList;
+/* compiled from: com.google.android.gms:play-services-ads@@24.2.0 */
+/* loaded from: classes3.dex */
+final class zzcua implements zzcwq, zzcvx {
+    private final zzfau zza;
+
+    public zzcua(Context context, zzfau zzfauVar, zzbtd zzbtdVar) {
+        this.zza = zzfauVar;
+    }
+
+    @Override // com.google.android.gms.internal.ads.zzcwq
+    public final void zzt() {
+        zzbte zzbteVar = this.zza.zzad;
+        if (zzbteVar != null && zzbteVar.zza) {
+            ArrayList arrayList = new ArrayList();
+            String str = zzbteVar.zzb;
+            if (!str.isEmpty()) {
+                arrayList.add(str);
+            }
+        }
+    }
+
+    @Override // com.google.android.gms.internal.ads.zzcvx
+    public final void zzdh(Context context) {
+    }
+
+    @Override // com.google.android.gms.internal.ads.zzcvx
+    public final void zzdj(Context context) {
+    }
+
+    @Override // com.google.android.gms.internal.ads.zzcvx
+    public final void zzdk(Context context) {
+    }
+}

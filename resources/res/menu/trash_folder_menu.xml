@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/search_section" android:visible="true" android:orderInCategory="101" android:title="@string/search" app:actionViewClass="androidx.appcompat.widget.SearchView" app:ico_color="?attr/iconColorSecondary" app:ico_icon="cmd_magnify" app:ico_padding="3dp" app:ico_size="24dp" app:showAsAction="collapseActionView|always"/>
+    <item android:id="@+id/more_option" android:orderInCategory="103" android:title="@string/more" app:ico_color="?attr/iconColorSecondary" app:ico_icon="cmd_dots_vertical" app:ico_padding="3dp" app:ico_size="24dp" app:showAsAction="always">
+        <menu>
+            <item android:id="@+id/menu_trash_delete" android:title="@string/delete_all" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_delete" app:ico_padding="3dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+            <item android:id="@+id/menu_trash_trash" android:title="@string/restore_all" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_reload" app:ico_padding="3dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+        </menu>
+    </item>
+</menu>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:background="@drawable/custom_popup_background" android:paddingLeft="16dp" android:paddingTop="16dp" android:paddingBottom="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:paddingEnd="16dp">
+    <ScrollView android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <CheckBox android:id="@+id/menu_all" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="All Docs"/>
+            <CheckBox android:id="@+id/menu_image" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Image Docs"/>
+            <CheckBox android:id="@+id/menu_pdf" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="PDF"/>
+            <CheckBox android:id="@+id/menu_doc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="DOC/DOCX"/>
+            <CheckBox android:id="@+id/menu_xls" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="XLS/XLSX"/>
+            <CheckBox android:id="@+id/menu_txt" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="TXT"/>
+            <CheckBox android:id="@+id/menu_ppt" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="PPT/PPTX"/>
+            <CheckBox android:id="@+id/menu_odt" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="ODT"/>
+            <Button android:id="@+id/btn_ok" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp" android:text="@string/ok"/>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

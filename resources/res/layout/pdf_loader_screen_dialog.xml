@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:background="@color/white" android:descendantFocusability="afterDescendants" android:layout_width="match_parent" android:layout_height="match_parent">
+    <com.facebook.shimmer.ShimmerFrameLayout android:id="@+id/shimmer_view_container" android:layout_width="match_parent" android:layout_height="match_parent" app:shimmer_auto_start="true">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <View android:id="@+id/toolbar" android:background="@android:color/darker_gray" android:layout_width="match_parent" android:layout_height="?attr/actionBarSize" style="@style/FullScreenDialogToolbar"/>
+            <LinearLayout android:orientation="vertical" android:paddingLeft="8dp" android:paddingRight="8dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="8dp">
+                <View android:background="@android:color/darker_gray" android:layout_width="match_parent" android:layout_height="64dp" android:layout_marginLeft="8dp" android:layout_marginTop="16dp" android:layout_marginRight="8dp" android:layout_marginBottom="16dp" android:layout_marginHorizontal="8dp" android:layout_marginVertical="16dp"/>
+                <LinearLayout android:orientation="horizontal" android:paddingLeft="8dp" android:paddingRight="8dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="8dp">
+                    <View android:background="@android:color/darker_gray" android:layout_width="64dp" android:layout_height="12dp"/>
+                    <View android:layout_width="0dp" android:layout_height="12dp" android:layout_weight="1"/>
+                    <View android:background="@android:color/darker_gray" android:layout_width="64dp" android:layout_height="12dp"/>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:layout_marginBottom="16dp" android:layout_marginVertical="16dp">
+                    <View android:background="@android:color/darker_gray" android:layout_width="0dp" android:layout_height="160dp" android:layout_marginLeft="8dp" android:layout_marginRight="8dp" android:layout_weight="1" android:layout_marginHorizontal="8dp"/>
+                    <View android:background="@android:color/darker_gray" android:layout_width="0dp" android:layout_height="160dp" android:layout_marginLeft="8dp" android:layout_marginRight="8dp" android:layout_weight="1" android:layout_marginHorizontal="8dp"/>
+                    <View android:background="@android:color/darker_gray" android:layout_width="0dp" android:layout_height="160dp" android:layout_marginLeft="8dp" android:layout_marginRight="8dp" android:layout_weight="1" android:layout_marginHorizontal="8dp"/>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:paddingLeft="8dp" android:paddingRight="8dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="8dp">
+                    <View android:background="@android:color/darker_gray" android:layout_width="64dp" android:layout_height="12dp"/>
+                    <View android:layout_width="0dp" android:layout_height="12dp" android:layout_weight="1"/>
+                    <View android:background="@android:color/darker_gray" android:layout_width="64dp" android:layout_height="12dp"/>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:layout_marginBottom="16dp" android:layout_marginVertical="16dp">
+                    <View android:background="@android:color/darker_gray" android:layout_width="0dp" android:layout_height="160dp" android:layout_marginLeft="8dp" android:layout_marginRight="8dp" android:layout_weight="1" android:layout_marginHorizontal="8dp"/>
+                    <View android:background="@android:color/darker_gray" android:layout_width="0dp" android:layout_height="160dp" android:layout_marginLeft="8dp" android:layout_marginRight="8dp" android:layout_weight="1" android:layout_marginHorizontal="8dp"/>
+                    <View android:background="@android:color/darker_gray" android:layout_width="0dp" android:layout_height="160dp" android:layout_marginLeft="8dp" android:layout_marginRight="8dp" android:layout_weight="1" android:layout_marginHorizontal="8dp"/>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:paddingLeft="8dp" android:paddingRight="8dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="8dp">
+                    <View android:background="@android:color/darker_gray" android:layout_width="64dp" android:layout_height="12dp"/>
+                    <View android:layout_width="0dp" android:layout_height="12dp" android:layout_weight="1"/>
+                    <View android:background="@android:color/darker_gray" android:layout_width="64dp" android:layout_height="12dp"/>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:layout_marginBottom="16dp" android:layout_marginVertical="16dp">
+                    <View android:background="@android:color/darker_gray" android:layout_width="0dp" android:layout_height="160dp" android:layout_marginLeft="8dp" android:layout_marginRight="8dp" android:layout_weight="1" android:layout_marginHorizontal="8dp"/>
+                    <View android:background="@android:color/darker_gray" android:layout_width="0dp" android:layout_height="160dp" android:layout_marginLeft="8dp" android:layout_marginRight="8dp" android:layout_weight="1" android:layout_marginHorizontal="8dp"/>
+                    <View android:background="@android:color/darker_gray" android:layout_width="0dp" android:layout_height="160dp" android:layout_marginLeft="8dp" android:layout_marginRight="8dp" android:layout_weight="1" android:layout_marginHorizontal="8dp"/>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:paddingLeft="8dp" android:paddingRight="8dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="8dp">
+                    <View android:background="@android:color/darker_gray" android:layout_width="64dp" android:layout_height="12dp"/>
+                    <View android:layout_width="0dp" android:layout_height="12dp" android:layout_weight="1"/>
+                    <View android:background="@android:color/darker_gray" android:layout_width="64dp" android:layout_height="12dp"/>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:layout_marginBottom="16dp" android:layout_marginVertical="16dp">
+                    <View android:background="@android:color/darker_gray" android:layout_width="0dp" android:layout_height="160dp" android:layout_marginLeft="8dp" android:layout_marginRight="8dp" android:layout_weight="1" android:layout_marginHorizontal="8dp"/>
+                    <View android:background="@android:color/darker_gray" android:layout_width="0dp" android:layout_height="160dp" android:layout_marginLeft="8dp" android:layout_marginRight="8dp" android:layout_weight="1" android:layout_marginHorizontal="8dp"/>
+                    <View android:background="@android:color/darker_gray" android:layout_width="0dp" android:layout_height="160dp" android:layout_marginLeft="8dp" android:layout_marginRight="8dp" android:layout_weight="1" android:layout_marginHorizontal="8dp"/>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </com.facebook.shimmer.ShimmerFrameLayout>
+</RelativeLayout>

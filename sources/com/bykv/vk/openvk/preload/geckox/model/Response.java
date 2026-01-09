@@ -1,0 +1,10 @@
+package com.bykv.vk.openvk.preload.geckox.model;
+
+import com.bykv.vk.openvk.preload.a.a.b;
+/* loaded from: classes.dex */
+public class Response<T> {
+    @b(a = "data")
+    public T data;
+    @b(a = "status")
+    public int status;
+}

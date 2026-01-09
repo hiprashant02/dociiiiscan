@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent">
+    <com.google.android.material.appbar.AppBarLayout android:id="@+id/app_bar_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:elevation="6dp">
+        <androidx.appcompat.widget.Toolbar android:theme="@style/AppToolbarStyle" android:id="@+id/toolbar" android:layout_width="match_parent" android:layout_height="?attr/actionBarSize"/>
+    </com.google.android.material.appbar.AppBarLayout>
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@+id/move_bucket_bottom_layout" android:layout_below="@+id/app_bar_layout">
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/folder_recycler_view" android:layout_width="match_parent" android:layout_height="match_parent"/>
+        <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@+id/empty_view" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@+id/folder_recycler_view" android:layout_centerInParent="true">
+            <ImageView android:layout_width="100dp" android:layout_height="100dp" android:layout_margin="4dp" android:src="@drawable/document_scanning" app:tint="@color/md_grey_500"/>
+            <TextView android:textSize="18sp" android:textColor="@color/md_grey_500" android:gravity="center" android:layout_gravity="center" android:padding="4dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/no_documents" android:maxLines="1"/>
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/search_not_found_txt" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerInParent="true">
+            <ImageView android:layout_width="300dp" android:layout_height="230dp" android:layout_margin="4dp" android:src="@drawable/empty_state_search"/>
+            <TextView android:textSize="18sp" android:textColor="@color/md_grey_500" android:gravity="center" android:layout_gravity="center" android:padding="4dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/search_not_found" android:maxLines="1" android:layout_centerInParent="true"/>
+        </LinearLayout>
+    </RelativeLayout>
+    <com.google.android.material.card.MaterialCardView android:id="@+id/move_bucket_bottom_layout" android:layout_width="match_parent" android:layout_height="60dp" android:layout_alignParentBottom="true" app:cardCornerRadius="0dp" app:strokeColor="@color/green_500" app:strokeWidth="2dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@+id/create_folder" android:background="?attr/selectableItemBackgroundBorderless" android:focusable="true" android:clickable="true" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1">
+                <com.mikepenz.iconics.view.IconicsImageView android:layout_width="@dimen/imageview_width" android:layout_height="@dimen/imageview_height" android:layout_margin="6dp" app:iiv_color="?attr/iconColorPrimary" app:iiv_icon="cmd_folder_plus" app:iiv_padding="4dp" style="@style/ToolStyle.IconStyle"/>
+                <TextView android:textSize="13sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/create_folder" style="@style/ToolStyle.LabelStyle"/>
+            </LinearLayout>
+            <View android:background="?attr/primaryDividerColor" android:paddingTop="12dp" android:paddingBottom="12dp" android:layout_width="2dp" android:layout_height="match_parent" android:layout_marginTop="12dp" android:layout_marginBottom="12dp"/>
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@+id/move_here" android:background="?attr/selectableItemBackgroundBorderless" android:focusable="true" android:clickable="true" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1">
+                <com.mikepenz.iconics.view.IconicsImageView android:layout_width="@dimen/imageview_width" android:layout_height="@dimen/imageview_height" android:layout_margin="6dp" app:iiv_color="?attr/iconColorPrimary" app:iiv_icon="cmd_download" app:iiv_padding="5dp" style="@style/ToolStyle.IconStyle"/>
+                <TextView android:textSize="13sp" android:id="@+id/move_here_text_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/move_here" style="@style/ToolStyle.LabelStyle"/>
+            </LinearLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</RelativeLayout>

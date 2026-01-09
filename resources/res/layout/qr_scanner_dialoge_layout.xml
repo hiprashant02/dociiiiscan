@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:id="@+id/qr_text_container" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:id="@+id/qr_message" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="24dp"/>
+    </LinearLayout>
+    <LinearLayout android:gravity="right" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@+id/qr_text_container" android:layout_alignParentRight="true">
+        <com.google.android.material.button.MaterialButton android:textColor="?attr/colorSecondary" android:id="@+id/qr_ok_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ok" style="@style/Widget.MaterialComponents.Button.TextButton"/>
+        <com.google.android.material.button.MaterialButton android:textColor="?attr/colorSecondary" android:id="@+id/qr_copy_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/copy_text" style="@style/Widget.MaterialComponents.Button.TextButton"/>
+        <RelativeLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.google.android.material.button.MaterialButton android:textColor="?attr/colorSecondary" android:id="@+id/qr_close_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/close" android:layout_alignParentLeft="true" style="@style/Widget.MaterialComponents.Button.TextButton"/>
+            <com.google.android.material.button.MaterialButton android:textColor="?attr/colorSecondary" android:id="@+id/qr_share" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/share" android:layout_centerInParent="true" style="@style/Widget.MaterialComponents.Button.TextButton"/>
+            <com.google.android.material.button.MaterialButton android:textColor="?attr/colorSecondary" android:id="@+id/qr_action" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Action" android:layout_alignParentRight="true" style="@style/Widget.MaterialComponents.Button.TextButton"/>
+        </RelativeLayout>
+    </LinearLayout>
+</RelativeLayout>

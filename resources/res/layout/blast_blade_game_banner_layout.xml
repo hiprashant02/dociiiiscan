@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/game_parent_layout" android:layout_width="match_parent" android:layout_height="match_parent">
+    <com.google.android.material.card.MaterialCardView android:id="@+id/banner_card_view" android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="4dp">
+        <RelativeLayout android:id="@+id/banner_content" android:background="@color/grey_300" android:layout_width="match_parent" android:layout_height="match_parent">
+            <ImageView android:id="@+id/card_background_images" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop"/>
+            <ProgressBar android:id="@+id/loading_bar_center" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true"/>
+            <LinearLayout android:orientation="vertical" android:id="@+id/errorImg" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                <com.mikepenz.iconics.view.IconicsImageView android:layout_gravity="center_horizontal" android:layout_width="32dp" android:layout_height="32dp" app:iiv_color="@color/black_50" app:iiv_icon="cmd_image_size_select_actual"/>
+                <TextView android:gravity="center_horizontal" android:padding="4dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Tap to reload"/>
+            </LinearLayout>
+        </RelativeLayout>
+        <RelativeLayout android:layout_gravity="bottom" android:id="@+id/bg_transparent_img" android:background="@drawable/transparent_gradient_bg" android:paddingLeft="10dp" android:paddingRight="10dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="10dp">
+            <TextView android:textSize="12sp" android:textStyle="bold" android:textColor="@color/red_A400" android:ellipsize="end" android:id="@+id/feature_title_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_above="@+id/app_feature_info_txt" android:fontFamily="@font/goldman_regular" android:layout_alignParentEnd="true"/>
+            <TextView android:textSize="11sp" android:textColor="@color/white_50" android:ellipsize="end" android:id="@+id/app_feature_info_txt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_alignParentBottom="true" android:fontFamily="@font/goldman_regular" android:layout_alignParentEnd="true"/>
+        </RelativeLayout>
+    </com.google.android.material.card.MaterialCardView>
+</RelativeLayout>

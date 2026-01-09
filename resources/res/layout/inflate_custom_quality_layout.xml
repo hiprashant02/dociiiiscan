@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:padding="16dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="4dp">
+    <TextView android:textSize="16sp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="24dp" android:text="@string/set_max_resolution_and_compress_quality_for_scan" android:fontFamily="sans-serif-medium"/>
+    <com.google.android.material.textfield.TextInputLayout android:id="@+id/textInputLayout" android:layout_width="match_parent" android:layout_height="wrap_content" app:helperTextEnabled="true" style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <com.google.android.material.textfield.TextInputEditText android:id="@+id/max_resolution_edit_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/max_resolution_of_scan_image" android:inputType="number"/>
+    </com.google.android.material.textfield.TextInputLayout>
+    <TextView android:textSize="12sp" android:id="@+id/size_hint" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Between 10 to 5000"/>
+    <LinearLayout android:orientation="vertical" android:paddingBottom="8dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="14sp" android:paddingTop="24dp" android:paddingBottom="8dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/compression_quality"/>
+        <com.xw.repo.BubbleSeekBar android:id="@+id/bubbleSeekBar" android:visibility="visible" android:layout_width="match_parent" android:layout_height="60dp"/>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto" android:background="?attr/imageBackgroundColor" android:layout_width="match_parent" android:layout_height="match_parent">
+    <com.theartofdev.edmodo.cropper.CropImageView android:id="@+id/crop_ImageView" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@+id/divider_view" custom:cropBorderCornerColor="?attr/colorSecondary" custom:cropBorderCornerOffset="0dp" custom:cropBorderCornerThickness="3dp" custom:cropBorderLineColor="?attr/colorSecondary" custom:cropBorderLineThickness="1dp" custom:cropGuidelines="off"/>
+    <View android:id="@+id/divider_view" android:layout_width="match_parent" android:layout_height="1dp" android:layout_above="@+id/save_cancel_button_layout" style="@style/DividerStyle"/>
+    <LinearLayout android:gravity="center" android:id="@+id/save_cancel_button_layout" android:background="?attr/bottomToolbarBGColor" android:layout_width="match_parent" android:layout_height="64dp" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/crop_actions_recyclerView" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    </LinearLayout>
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_below="@+id/save_cancel_button_layout" style="@style/DividerStyle"/>
+</RelativeLayout>

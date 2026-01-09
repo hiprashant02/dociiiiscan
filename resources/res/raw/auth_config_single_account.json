@@ -1,0 +1,16 @@
+{
+  "client_id" : "38b42b93-5c9b-44c5-8ecc-77680b111c23",
+  "authorization_user_agent" : "DEFAULT",
+  "redirect_uri" : "msauth://com.cv.docscanner/g%2FsUV1Z1A4wxG9cICeaJm%2F118l0%3D",
+  "broker_redirect_uri_registered": true,
+  "account_mode" : "SINGLE",
+  "authorities" : [
+    {
+      "type": "AAD",
+      "audience": {
+        "type": "AzureADandPersonalMicrosoftAccount",
+        "tenant_id": "common"
+      }
+    }
+  ]
+}

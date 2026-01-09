@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/signature_import_root_layout" android:layout_width="match_parent" android:layout_height="match_parent" android:animateLayoutChanges="true">
+    <include android:id="@+id/signature_modes_layout" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@+id/mbutton_layout" layout="@layout/inflate_signature_layout"/>
+    <RelativeLayout android:id="@+id/mbutton_layout" android:padding="8dp" android:layout_width="match_parent" android:layout_height="50dp" android:layout_alignParentBottom="true" android:layout_centerVertical="true">
+        <RelativeLayout android:layout_gravity="center" android:id="@+id/close_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20dp" android:layout_centerVertical="true" android:layout_alignParentStart="true">
+            <com.mikepenz.iconics.view.IconicsImageView android:gravity="center" android:id="@+id/close_icon" android:layout_width="16dp" android:layout_height="16dp" android:layout_alignParentLeft="true"/>
+        </RelativeLayout>
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+            <TextView android:textSize="18sp" android:textColor="?attr/colorOnBackground" android:id="@+id/signature_textview" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/signature"/>
+            <com.facebook.shimmer.ShimmerFrameLayout android:id="@+id/help_icon_container" android:focusable="true" android:visibility="visible" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8dp" android:layout_marginStart="4dp" app:shimmer_base_color="?attr/iconColorPrimary" app:shimmer_colored="true" app:shimmer_duration="3000" app:shimmer_highlight_color="?attr/colorSecondary" app:shimmer_tilt="40">
+                <com.mikepenz.iconics.view.IconicsImageView android:id="@+id/signature_help_icon" android:layout_width="24dp" android:layout_height="24dp" android:layout_marginLeft="4dp" app:iiv_color="?attr/colorSecondary" app:iiv_icon="cmd_help_circle"/>
+            </com.facebook.shimmer.ShimmerFrameLayout>
+        </LinearLayout>
+        <RelativeLayout android:layout_gravity="center" android:id="@+id/next_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20dp" android:layout_centerVertical="true" android:layout_alignParentEnd="true">
+            <com.mikepenz.iconics.view.IconicsImageView android:gravity="center" android:id="@+id/save_icon" android:layout_width="16dp" android:layout_height="18dp" android:scaleType="fitCenter"/>
+        </RelativeLayout>
+    </RelativeLayout>
+</RelativeLayout>

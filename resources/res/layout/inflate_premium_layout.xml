@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <ScrollView android:id="@+id/content_scroller" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fadeScrollbars="false">
+        <RelativeLayout android:id="@+id/content_container" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <RelativeLayout android:id="@+id/header_layout" android:background="@drawable/premium_header_bg" android:layout_width="match_parent" android:layout_height="200dp">
+                <com.mikepenz.iconics.view.IconicsImageView android:id="@+id/close_img" android:background="?attr/selectableItemBackgroundBorderless" android:padding="8dp" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="4dp" android:layout_alignParentEnd="true" app:iiv_color="@color/white" app:iiv_icon="cmd_close_circle" app:iiv_size="24dp"/>
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                    <com.google.android.material.card.MaterialCardView android:id="@+id/header_icon_card" android:layout_width="60dp" android:layout_height="60dp" app:cardBackgroundColor="@color/white" app:cardCornerRadius="30dp">
+                        <com.mikepenz.iconics.view.IconicsImageView android:layout_gravity="center" android:id="@+id/main_icon" android:layout_width="42dp" android:layout_height="42dp" app:iiv_color="@color/prem_orange_new" app:iiv_icon="cmd_crown" app:iiv_padding="5dp" app:iiv_size="42dp"/>
+                    </com.google.android.material.card.MaterialCardView>
+                    <TextView android:textSize="20sp" android:textColor="@color/white_90" android:gravity="center" android:id="@+id/header_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="@string/upgrade_to_premium" android:fontFamily="sans-serif-medium"/>
+                    <TextView android:textSize="14sp" android:textColor="@color/white_85" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="@string/unlock_full_features_and_go_ad_free" android:fontFamily="sans-serif-medium"/>
+                </LinearLayout>
+            </RelativeLayout>
+            <androidx.recyclerview.widget.RecyclerView android:id="@+id/premium_dialog_recycler_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:layout_marginBottom="12dp" android:layout_below="@+id/header_layout"/>
+            <com.cv.docscanner.helper.CircularIndicatorHelper android:id="@+id/indicator" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:layout_marginBottom="8dp" android:layout_below="@+id/premium_dialog_recycler_view" android:layout_centerHorizontal="true" app:spi_dotSelectedColor="@color/prem_orange_new"/>
+        </RelativeLayout>
+    </ScrollView>
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginLeft="16dp" android:layout_marginRight="16dp" style="@style/DividerStyle"/>
+    <TextView android:textColor="@color/white" android:gravity="center" android:layout_gravity="center" android:id="@+id/premium_btn" android:background="@drawable/premium_dialog_gradient_btn" android:padding="12dp" android:clickable="true" android:layout_width="200dp" android:layout_height="50dp" android:layout_marginTop="12dp" android:layout_marginBottom="12dp" android:foreground="?attr/selectableItemBackgroundBorderless" android:text="@string/go_premium" android:fontFamily="sans-serif-medium"/>
+</LinearLayout>

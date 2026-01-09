@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:background="?attr/colorSurface" android:layout_width="match_parent" android:layout_height="match_parent">
+    <com.google.android.material.card.MaterialCardView android:id="@+id/info_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="8dp" style="@style/CardRowStyle">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.mikepenz.iconics.view.IconicsImageView android:layout_gravity="center" android:id="@+id/close_icon" android:background="?attr/selectableItemBackground" android:focusable="true" android:clickable="true" android:layout_width="28dp" android:layout_height="28dp" android:layout_margin="4dp" app:iiv_color="?attr/iconColorPrimary" app:iiv_icon="cmd_close" app:iiv_padding="8dp" app:iiv_size="28dp"/>
+            <View android:id="@+id/bottom_vertical_view" android:layout_width="1dp" android:layout_height="match_parent" android:layout_marginStart="2dp" android:layout_marginEnd="2dp" style="@style/DividerStyle"/>
+            <TextView android:textSize="13sp" android:textColor="?attr/colorSecondary" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="16dp" android:text="@string/drag_drop_help_new"/>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/recycler_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@+id/info_view"/>
+</RelativeLayout>

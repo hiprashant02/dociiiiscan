@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:gravity="right" android:id="@+id/single_doc_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="10dp" android:layout_alignParentRight="true" android:layout_marginEnd="10dp" android:layout_alignParentEnd="true">
+    <LinearLayout android:gravity="center" android:id="@+id/save_layout" android:background="@drawable/circle_shape_white" android:layout_width="40dp" android:layout_height="40dp" android:layout_marginRight="10dp" android:layout_marginEnd="10dp">
+        <ImageView android:id="@+id/save_pdf_icon" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:id="@+id/share_layout" android:background="@drawable/circle_shape_white" android:layout_width="40dp" android:layout_height="40dp" android:layout_marginRight="10dp" android:layout_marginEnd="10dp">
+        <ImageView android:id="@+id/share_pdf_icon" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    </LinearLayout>
+</LinearLayout>

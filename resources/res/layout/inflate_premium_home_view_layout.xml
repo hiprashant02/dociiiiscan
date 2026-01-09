@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/parent_premium_home_layout" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@+id/linearLayout" android:background="@color/prem_orange" android:paddingTop="16dp" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="0">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:layout_width="62dp" android:layout_height="62dp" android:src="@drawable/doc_scanner_new_icon1" android:contentDescription="@string/app_name"/>
+            <TextView android:textSize="18sp" android:textStyle="bold" android:textColor="@color/white" android:padding="4dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/doc_scanner_premium" android:textAllCaps="true"/>
+        </LinearLayout>
+        <TextView android:textSize="15sp" android:textColor="@color/white" android:gravity="center" android:paddingLeft="12dp" android:paddingRight="12dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/get_access_to_doc_scanner_premium_features_at_very_affordable_cost"/>
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@+id/tilted_layout" android:background="@drawable/tilted_bg" android:layout_width="match_parent" android:layout_height="40dp" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@+id/linearLayout"/>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@+id/body_layout" android:paddingLeft="12dp" android:paddingTop="8dp" android:paddingRight="12dp" android:paddingBottom="8dp" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@+id/tilted_layout">
+        <androidx.appcompat.widget.LinearLayoutCompat android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.mikepenz.iconics.view.IconicsImageView android:padding="4dp" android:layout_width="wrap_content" android:layout_height="wrap_content" app:iiv_color="@color/green_500" app:iiv_icon="cmd_check" app:iiv_size="18dp"/>
+                <TextView android:textSize="14sp" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Premium Features" android:layout_marginStart="12dp"/>
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.mikepenz.iconics.view.IconicsImageView android:padding="4dp" android:layout_width="wrap_content" android:layout_height="wrap_content" app:iiv_color="@color/green_500" app:iiv_icon="cmd_check" app:iiv_size="18dp"/>
+                <TextView android:textSize="14sp" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Remove Ads" android:layout_marginStart="12dp"/>
+            </LinearLayout>
+        </androidx.appcompat.widget.LinearLayoutCompat>
+        <androidx.appcompat.widget.LinearLayoutCompat android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8dp" android:layout_marginRight="8dp">
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.mikepenz.iconics.view.IconicsImageView android:padding="4dp" android:layout_width="wrap_content" android:layout_height="wrap_content" app:iiv_color="@color/green_500" app:iiv_icon="cmd_check" app:iiv_size="18dp"/>
+                <TextView android:textSize="14sp" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Premium Themes" android:layout_marginStart="12dp"/>
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.mikepenz.iconics.view.IconicsImageView android:padding="4dp" android:layout_width="wrap_content" android:layout_height="wrap_content" app:iiv_color="@color/green_500" app:iiv_icon="cmd_check" app:iiv_size="18dp"/>
+                <TextView android:textSize="14sp" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="VIP Support" android:layout_marginStart="12dp"/>
+            </LinearLayout>
+        </androidx.appcompat.widget.LinearLayoutCompat>
+    </LinearLayout>
+    <com.lufick.globalappsmodule.view.PurchaseScreenMsgViewBox android:id="@+id/offer_msg_box_one" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toBottomOf="@+id/body_layout"/>
+    <com.facebook.shimmer.ShimmerFrameLayout android:id="@+id/subscription_msg" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toBottomOf="@+id/offer_msg_box_one" app:shimmer_auto_start="true" app:shimmer_base_alpha="1" app:shimmer_base_color="@color/green_500" app:shimmer_colored="true" app:shimmer_duration="2500" app:shimmer_highlight_alpha="1" app:shimmer_highlight_color="@color/purple_500" app:shimmer_repeat_delay="0">
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16dp" android:layout_marginTop="8dp" android:layout_marginRight="16dp" android:layout_marginBottom="8dp" android:layout_marginHorizontal="16dp" android:layout_marginVertical="8dp" app:cardBackgroundColor="@color/transparent" app:cardCornerRadius="4dp" app:cardElevation="0dp" app:strokeColor="@color/green_500" app:strokeWidth="2dp">
+            <LinearLayout android:orientation="horizontal" android:padding="8dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.mikepenz.iconics.view.IconicsImageView android:layout_gravity="center" android:layout_width="24dp" android:layout_height="24dp" android:layout_marginEnd="8dp" app:iiv_color="@color/green_500" app:iiv_icon="cmd_check_decagram"/>
+                <TextView android:textColor="@color/green_500" android:layout_gravity="center_vertical" android:id="@+id/subscription_type_msg" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </com.facebook.shimmer.ShimmerFrameLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@+id/premium_missing_layout_one" android:padding="6dp" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toBottomOf="@+id/subscription_msg">
+        <include layout="@layout/premium_missing_xml"/>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@+id/bottom_btn_layout" android:padding="8dp" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@+id/premium_missing_layout_one">
+        <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="0dp" android:layout_marginBottom="4dp" style="@style/DividerStyle"/>
+        <androidx.appcompat.widget.LinearLayoutCompat android:gravity="center_horizontal" android:orientation="horizontal" android:id="@+id/subscription_header" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="15sp" android:textStyle="bold" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/subscription_plan" android:fontFamily="sans-serif"/>
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="12sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4dp" android:layout_marginRight="4dp" android:text="@string/recurring_payment_cancel_anytime" android:fontFamily="sans-serif"/>
+        </androidx.appcompat.widget.LinearLayoutCompat>
+        <com.google.android.material.card.MaterialCardView android:id="@+id/quarterly_btn" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="4dp" android:layout_marginTop="8dp" android:layout_marginRight="4dp" android:foreground="?android:attr/selectableItemBackground" app:cardBackgroundColor="@color/blue_500" app:cardCornerRadius="16dp" app:cardElevation="4dp" app:strokeColor="?attr/primaryDividerColor" app:strokeWidth="1dp">
+            <RelativeLayout android:gravity="center" android:layout_gravity="center" android:id="@+id/loading_layout_monthly" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textAppearance="?attr/textAppearanceHeadline6" android:textColor="@color/white" android:id="@+id/loading_text_monthly" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/loading"/>
+            </RelativeLayout>
+            <RelativeLayout android:id="@+id/btn_content_layout_monthly" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:layout_marginBottom="4dp">
+                <LinearLayout android:orientation="vertical" android:padding="4dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16dp" android:layout_toLeftOf="@+id/arrow_btn" android:layout_marginStart="16dp" android:layout_toStartOf="@+id/arrow_btn">
+                    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="4dp">
+                            <TextView android:id="@+id/monthly_amount_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Rs. 249 / 3 Months" style="@style/PremiumTitleStyle"/>
+                            <TextView android:textSize="11sp" android:id="@+id/main_price_helper_monthly" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/PremiumSubtitleStyle"/>
+                        </LinearLayout>
+                        <TextView android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/three_month_plan" style="@style/PremiumSubtitleStyle"/>
+                        <com.google.android.material.card.MaterialCardView android:id="@+id/quarterly_offer_tag" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" app:cardBackgroundColor="@color/purple_500">
+                            <LinearLayout android:gravity="center" android:orientation="horizontal" android:paddingLeft="4dp" android:paddingRight="4dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                                <com.mikepenz.iconics.view.IconicsImageView android:id="@+id/quarterly_offer_icon" android:layout_width="12dp" android:layout_height="12dp" android:layout_margin="4dp" app:iiv_color="@color/white" app:iiv_icon="cmd_check_decagram"/>
+                                <TextView android:textSize="11sp" android:textColor="@color/white" android:ellipsize="end" android:id="@+id/monthly_offer_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/subscribed" android:maxLines="1" android:textAllCaps="true"/>
+                            </LinearLayout>
+                        </com.google.android.material.card.MaterialCardView>
+                    </LinearLayout>
+                    <TextView android:id="@+id/quarterly_desc" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/PremiumSubtitleStyle"/>
+                    <TextView android:textColor="@color/white" android:layout_gravity="center_vertical" android:id="@+id/monthly_free_trail" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/free_trial_not_available" style="@style/PremiumSubtitleStyle"/>
+                    <TextView android:textColor="@color/white" android:layout_gravity="center_vertical" android:id="@+id/monthly_footer_text" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/PremiumSubtitleStyle"/>
+                    <LinearLayout android:orientation="horizontal" android:id="@+id/subscribed_monthly_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp">
+                        <com.mikepenz.iconics.view.IconicsImageView android:layout_gravity="center_vertical" android:layout_width="16dp" android:layout_height="16dp" android:layout_marginEnd="4dp" app:iiv_color="@color/pink_A200" app:iiv_icon="cmd_check_decagram"/>
+                        <TextView android:textSize="14sp" android:textStyle="italic" android:textColor="@color/white" android:layout_gravity="center_vertical" android:id="@+id/monthly_subscribed" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/subscribed" android:textAllCaps="true" style="@style/PremiumTitleStyle"/>
+                    </LinearLayout>
+                </LinearLayout>
+                <com.mikepenz.iconics.view.IconicsImageView android:id="@+id/arrow_btn" android:layout_width="32dp" android:layout_height="32dp" android:layout_marginLeft="8dp" android:layout_marginRight="8dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true" android:layout_marginHorizontal="8dp" app:iiv_color="@color/white" app:iiv_icon="cmd_chevron_right" app:iiv_padding="6dp"/>
+            </RelativeLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.card.MaterialCardView android:id="@+id/yearly_btn" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="4dp" android:layout_marginTop="8dp" android:layout_marginRight="4dp" android:foreground="?android:attr/selectableItemBackground" app:cardBackgroundColor="@color/green_500" app:cardCornerRadius="16dp" app:cardElevation="4dp" app:strokeColor="?attr/primaryDividerColor" app:strokeWidth="1dp">
+            <RelativeLayout android:gravity="center" android:layout_gravity="center" android:id="@+id/loading_layout_yearly" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textAppearance="?attr/textAppearanceHeadline6" android:textColor="@color/white" android:id="@+id/loading_text_yearly" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/loading"/>
+            </RelativeLayout>
+            <RelativeLayout android:id="@+id/btn_content_layout_yearly" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:layout_marginBottom="4dp">
+                <LinearLayout android:orientation="vertical" android:padding="4dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16dp" android:layout_toLeftOf="@+id/arrow_btn1" android:layout_marginStart="16dp" android:layout_toStartOf="@+id/arrow_btn1">
+                    <LinearLayout android:orientation="horizontal" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/one_year_plan" style="@style/PremiumSubtitleStyle"/>
+                    </LinearLayout>
+                    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                            <TextView android:id="@+id/yearly_amount_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Rs. 749 / Year" style="@style/PremiumTitleStyle"/>
+                            <TextView android:textSize="11sp" android:id="@+id/main_price_helper_yearly" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/PremiumSubtitleStyle"/>
+                        </LinearLayout>
+                        <com.google.android.material.card.MaterialCardView android:id="@+id/yearly_offer_tag" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16dp" android:layout_marginStart="16dp" app:cardBackgroundColor="@color/purple_500" app:strokeColor="@color/amber_A400" app:strokeWidth="0dp">
+                            <LinearLayout android:gravity="center" android:orientation="horizontal" android:paddingLeft="4dp" android:paddingRight="4dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                                <com.mikepenz.iconics.view.IconicsImageView android:id="@+id/yearly_offer_icon" android:layout_width="12dp" android:layout_height="12dp" android:layout_margin="4dp" app:iiv_color="@color/white" app:iiv_icon="cmd_check_decagram"/>
+                                <TextView android:textSize="11sp" android:textColor="@color/white" android:ellipsize="end" android:id="@+id/yearly_offer_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/subscribed" android:maxLines="1" android:textAllCaps="true"/>
+                            </LinearLayout>
+                        </com.google.android.material.card.MaterialCardView>
+                        <com.google.android.material.card.MaterialCardView android:id="@+id/yearly_discount_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8dp" android:layout_marginStart="8dp" app:cardBackgroundColor="@color/amber_800" app:strokeColor="@color/amber_A400" app:strokeWidth="0dp">
+                            <LinearLayout android:gravity="center" android:orientation="horizontal" android:paddingLeft="6dp" android:paddingTop="1dp" android:paddingRight="6dp" android:paddingBottom="1dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                                <TextView android:textSize="12sp" android:textColor="@color/white" android:id="@+id/yearly_discount" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="19dp" android:text="@string/percent_25_off"/>
+                                <TextView android:textSize="10sp" android:textColor="@color/white" android:gravity="center" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8dp" android:layout_marginTop="2dp" android:layout_marginRight="8dp" android:text="*"/>
+                                <TextView android:textSize="12sp" android:textColor="@color/white" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/best_choice" android:textAllCaps="true" style="@style/PremiumSubtitleStyle"/>
+                            </LinearLayout>
+                        </com.google.android.material.card.MaterialCardView>
+                    </LinearLayout>
+                    <TextView android:id="@+id/yearly_desc" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/PremiumSubtitleStyle"/>
+                    <TextView android:textColor="@color/white" android:layout_gravity="center_vertical" android:id="@+id/yearly_free_trail" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/free_trial_not_available" style="@style/PremiumSubtitleStyle"/>
+                    <TextView android:textColor="@color/white" android:layout_gravity="center_vertical" android:id="@+id/yearly_footer_text" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/PremiumSubtitleStyle"/>
+                    <LinearLayout android:orientation="horizontal" android:id="@+id/subscribed_yearly_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp">
+                        <com.mikepenz.iconics.view.IconicsImageView android:layout_gravity="center_vertical" android:layout_width="16dp" android:layout_height="16dp" android:layout_marginEnd="4dp" app:iiv_color="@color/pink_A200" app:iiv_icon="cmd_check_decagram"/>
+                        <TextView android:textSize="14sp" android:textStyle="italic" android:textColor="@color/white" android:layout_gravity="center_vertical" android:id="@+id/yearly_subscribed" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/subscribed" android:textAllCaps="true" style="@style/PremiumTitleStyle"/>
+                    </LinearLayout>
+                    <TextView android:textSize="12sp" android:textStyle="bold" android:textColor="@color/grey_300" android:id="@+id/click_to_upgrade_text" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/click_to_upgrade" style="@style/PremiumSubtitleStyle"/>
+                </LinearLayout>
+                <com.mikepenz.iconics.view.IconicsImageView android:id="@+id/arrow_btn1" android:layout_width="32dp" android:layout_height="32dp" android:layout_marginLeft="8dp" android:layout_marginRight="8dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true" android:layout_marginHorizontal="8dp" app:iiv_color="@color/white" app:iiv_icon="cmd_chevron_right" app:iiv_padding="6dp"/>
+            </RelativeLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="12dp" android:layout_marginBottom="4dp" style="@style/DividerStyle"/>
+        <androidx.appcompat.widget.LinearLayoutCompat android:gravity="center_horizontal" android:orientation="horizontal" android:id="@+id/onetime_plan_header" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="8dp" android:layout_marginRight="8dp">
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="15sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lifetime_plan" android:fontFamily="sans-serif"/>
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="12sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4dp" android:layout_marginRight="4dp" android:text="@string/pay_once_use_forever" android:fontFamily="sans-serif"/>
+        </androidx.appcompat.widget.LinearLayoutCompat>
+        <com.google.android.material.card.MaterialCardView android:id="@+id/lifetime_purchase_btn" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="4dp" android:layout_marginTop="8dp" android:layout_marginRight="4dp" android:foreground="?android:attr/selectableItemBackground" app:cardBackgroundColor="@color/orange_500" app:cardCornerRadius="16dp" app:cardElevation="4dp" app:strokeColor="?attr/primaryDividerColor" app:strokeWidth="1dp">
+            <RelativeLayout android:gravity="center" android:layout_gravity="center" android:id="@+id/loading_layout_permantly" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textAppearance="?attr/textAppearanceHeadline6" android:textColor="@color/white" android:id="@+id/loading_text_permantly" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/loading"/>
+            </RelativeLayout>
+            <RelativeLayout android:id="@+id/btn_content_layout_permantly" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:layout_marginBottom="4dp">
+                <LinearLayout android:orientation="vertical" android:padding="4dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="16dp" android:layout_toStartOf="@+id/arrow_btn2">
+                    <LinearLayout android:gravity="left" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:id="@+id/lifetime_amount_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Rs. 249 / Lifetime" style="@style/PremiumTitleStyle"/>
+                        <com.google.android.material.card.MaterialCardView android:id="@+id/lifetime_access_purchased" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8dp" android:layout_marginStart="8dp" app:cardBackgroundColor="@color/pink_500">
+                            <LinearLayout android:gravity="center" android:orientation="horizontal" android:paddingLeft="4dp" android:paddingRight="4dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                                <com.mikepenz.iconics.view.IconicsImageView android:id="@+id/lifetime_purchase_extra_info_icon" android:layout_width="12dp" android:layout_height="12dp" android:layout_marginTop="4dp" android:layout_marginRight="4dp" android:layout_marginBottom="4dp" app:iiv_color="@color/white" app:iiv_icon="cmd_check_decagram"/>
+                                <TextView android:textSize="11sp" android:textColor="@color/white" android:ellipsize="end" android:gravity="center" android:id="@+id/lifetime_purchase_extra_info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/purchased" android:maxLines="1" android:textAllCaps="true"/>
+                            </LinearLayout>
+                        </com.google.android.material.card.MaterialCardView>
+                    </LinearLayout>
+                    <TextView android:id="@+id/lifetime_desc" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/PremiumSubtitleStyle"/>
+                    <TextView android:id="@+id/lifetime_free_trail" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="@string/life_time_premium_access" style="@style/PremiumSubtitleStyle"/>
+                    <LinearLayout android:orientation="horizontal" android:id="@+id/subscribed_lifetime_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp">
+                        <com.mikepenz.iconics.view.IconicsImageView android:layout_gravity="center_vertical" android:layout_width="16dp" android:layout_height="16dp" android:layout_marginEnd="4dp" app:iiv_color="@color/pink_A200" app:iiv_icon="cmd_check_decagram"/>
+                        <TextView android:textSize="14sp" android:textStyle="italic" android:textColor="@color/white" android:layout_gravity="center_vertical" android:id="@+id/lifetime_subscribed" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/subscribed" android:textAllCaps="true" style="@style/PremiumTitleStyle"/>
+                    </LinearLayout>
+                </LinearLayout>
+                <com.mikepenz.iconics.view.IconicsImageView android:id="@+id/arrow_btn2" android:layout_width="32dp" android:layout_height="32dp" android:layout_margin="8dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true" app:iiv_color="@color/white" app:iiv_icon="cmd_chevron_right" app:iiv_padding="6dp"/>
+            </RelativeLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <View android:visibility="visible" android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="8dp" android:layout_marginBottom="4dp" style="@style/DividerStyle"/>
+        <androidx.appcompat.widget.LinearLayoutCompat android:orientation="vertical" android:id="@+id/terms_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="8dp" android:layout_marginRight="8dp">
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="13sp" android:id="@+id/terms_condition_for_sub_plan" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/subscription_plan_terms" android:fontFamily="sans-serif"/>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:layout_marginBottom="4dp">
+                <androidx.appcompat.widget.AppCompatTextView android:textSize="13sp" android:textColor="@color/blue_A400" android:id="@+id/manage_subscription_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/manage_subscription" android:fontFamily="sans-serif"/>
+                <View android:background="@color/grey_500" android:layout_width="2dp" android:layout_height="12dp" android:layout_marginLeft="12dp" android:layout_marginRight="12dp"/>
+                <androidx.appcompat.widget.AppCompatTextView android:textSize="13sp" android:textColor="@color/blue_A400" android:id="@+id/terms_condition_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/terms_and_privacy_policy" android:fontFamily="sans-serif"/>
+            </LinearLayout>
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="13sp" android:id="@+id/terms_condition_for_lifetime_plan" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lifetime_plan_terms" android:fontFamily="sans-serif"/>
+            <com.lufick.globalappsmodule.view.PurchaseScreenMsgViewBox android:id="@+id/offer_msg_box_two" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        </androidx.appcompat.widget.LinearLayoutCompat>
+        <LinearLayout android:orientation="horizontal" android:id="@+id/premium_missing_layout_two" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <include layout="@layout/premium_missing_xml"/>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/read_more_layout" android:background="?attr/selectableItemBackgroundBorderless" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="4dp" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@+id/bottom_btn_layout">
+        <TextView android:textSize="18sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/read_more"/>
+        <com.mikepenz.iconics.view.IconicsImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" app:iiv_color="?attr/iconColorPrimary" app:iiv_icon="cmd_chevron_down_circle_outline" app:iiv_padding="4dp" app:iiv_size="32dp"/>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

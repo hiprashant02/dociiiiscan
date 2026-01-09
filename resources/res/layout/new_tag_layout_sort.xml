@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/new_in_file_layout_sort" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toRightOf="@+id/favourite_star" android:layout_toEndOf="@+id/favourite_star" app:cardElevation="5dp" app:contentPadding="0dp" app:strokeColor="@color/red_800" app:strokeWidth="1dp">
+    <TextView android:textSize="@dimen/text_list_second_line_two" android:gravity="center" android:id="@+id/new_in_file_count" android:paddingLeft="4dp" android:paddingTop="0dp" android:paddingRight="4dp" android:paddingBottom="1dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="N" android:maxLines="1"/>
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:background="?android:attr/selectableItemBackground" android:focusable="true" android:clickable="true" android:layout_width="80dp" android:layout_height="wrap_content" android:layout_marginTop="5dp">
+    <RelativeLayout android:gravity="center" android:id="@+id/relativeframe" android:layout_width="80dp" android:layout_height="80dp">
+        <ImageView android:id="@+id/gallery_frame" android:background="@drawable/photo" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" android:layout_centerInParent="true"/>
+        <ImageView android:id="@+id/imageBucket" android:layout_width="60dp" android:layout_height="60dp" android:scaleType="centerCrop" android:layout_centerInParent="true"/>
+    </RelativeLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="16dp" android:layout_below="@+id/relativeframe">
+        <TextView android:textSize="12sp" android:textStyle="bold" android:gravity="center" android:layout_gravity="center" android:id="@+id/textBucket" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/download"/>
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:id="@+id/parent_layout" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <androidx.viewpager2.widget.ViewPager2 android:orientation="horizontal" android:id="@+id/editor_view_pager" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@+id/bottom_view_cv" android:nestedScrollingEnabled="true"/>
+    <com.google.android.material.card.MaterialCardView android:id="@+id/bottom_view_cv" android:layout_width="match_parent" android:layout_height="50dp" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" app:cardBackgroundColor="#263238" app:cardCornerRadius="0dp" app:cardElevation="12dp">
+        <androidx.recyclerview.widget.RecyclerView android:layout_gravity="center" android:id="@+id/editor_recyclerview" android:layout_width="wrap_content" android:layout_height="30dp" android:layout_centerHorizontal="true"/>
+    </com.google.android.material.card.MaterialCardView>
+</RelativeLayout>

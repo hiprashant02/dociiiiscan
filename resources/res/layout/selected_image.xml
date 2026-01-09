@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:focusable="true" android:clickable="true" android:layout_width="100dp" android:layout_height="match_parent">
+    <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="8dp" android:foreground="?android:attr/selectableItemBackground" app:strokeColor="?attr/primaryDividerColor" app:strokeWidth="1dp">
+        <ImageView android:layout_gravity="center" android:id="@+id/selectedimage" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop"/>
+        <ImageView android:layout_gravity="end" android:id="@+id/remove_selected_imag" android:background="@drawable/delete" android:layout_width="18dp" android:layout_height="18dp"/>
+    </com.google.android.material.card.MaterialCardView>
+</RelativeLayout>

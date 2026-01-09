@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="@dimen/layout_width" android:layout_height="wrap_content" android:layout_marginLeft="0.5dp" android:layout_marginRight="0.5dp">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/contentHolder" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <ImageView android:id="@+id/share_icon" android:layout_width="32dp" android:layout_height="32dp" style="@style/ToolStyle.IconStyle"/>
+        <TextView android:id="@+id/share_text" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/ToolStyle.LabelStyle"/>
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:padding="16dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <ImageView android:id="@+id/main_info_image_view" android:layout_width="match_parent" android:layout_height="250dp" app:srcCompat="@drawable/ic_holding_phone2_svg"/>
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textAppearance="?attr/textAppearanceHeadline6" android:gravity="center" android:id="@+id/info_text_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/hold_photo_steady_info"/>
+    </LinearLayout>
+</LinearLayout>

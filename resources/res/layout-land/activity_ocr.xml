@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.google.android.material.card.MaterialCardView android:layout_gravity="top" android:id="@+id/left_side_list" android:layout_width="72dp" android:layout_height="match_parent" app:strokeColor="@color/grey_400" app:strokeWidth="0.5dp">
+            <LinearLayout android:orientation="vertical" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent">
+                <com.mikepenz.iconics.view.IconicsImageView android:layout_gravity="top|center_horizontal" android:id="@+id/back_icon" android:background="?attr/selectableItemBackgroundBorderless" android:focusable="true" android:clickable="true" android:layout_width="40dp" android:layout_height="40dp" android:layout_margin="8dp"/>
+                <View android:background="@color/grey_400" android:layout_width="match_parent" android:layout_height="0.5dp"/>
+                <androidx.recyclerview.widget.RecyclerView android:layout_gravity="bottom" android:id="@+id/recycleview" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <FrameLayout android:id="@+id/sourceFrame" android:background="?attr/imageBackgroundColor" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="10dp" android:layout_marginBottom="60dp" android:layout_toRightOf="@+id/left_side_list" android:layout_toEndOf="@+id/left_side_list">
+            <com.cv.docscanner.newocr.OCRImageView android:layout_gravity="center" android:id="@+id/image" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="fitCenter" android:adjustViewBounds="true"/>
+        </FrameLayout>
+    </RelativeLayout>
+    <include android:id="@+id/crop_ocr" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/ocr_crop_fragment"/>
+    <include layout="@layout/bottom_sheet_ocr"/>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

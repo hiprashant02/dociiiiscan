@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <ScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="16sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="24dp" android:layout_marginTop="8dp" android:layout_marginRight="8dp" android:layout_marginBottom="8dp" android:text="Size Unit"/>
+                <Spinner android:id="@+id/unit_spinner" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="8dp"/>
+            </LinearLayout>
+            <com.google.android.material.textfield.TextInputLayout android:id="@+id/width_text_input_layout" android:layout_width="match_parent" android:layout_height="60dp" android:layout_margin="8dp" android:hint="@string/width" style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/width_edit_text" android:layout_width="match_parent" android:layout_height="match_parent" android:maxLength="6" android:inputType="numberSigned"/>
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout android:id="@+id/height_text_input_layout" android:layout_width="match_parent" android:layout_height="60dp" android:layout_margin="8dp" android:hint="@string/height" style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/height_edit_text" android:layout_width="match_parent" android:layout_height="match_parent" android:maxLength="6" android:inputType="numberSigned"/>
+            </com.google.android.material.textfield.TextInputLayout>
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="8dp">
+                <TextView android:textSize="16sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:layout_marginBottom="8dp" android:text="Maintain aspect ratio"/>
+                <CheckBox android:id="@+id/aspect_ratio_check_box" android:layout_width="24dp" android:layout_height="20dp" android:layout_marginTop="8dp" android:layout_marginBottom="8dp" android:checked="true" android:layout_alignParentRight="true"/>
+            </RelativeLayout>
+            <com.google.android.material.textfield.TextInputLayout android:id="@+id/dpi_text_layout" android:visibility="visible" android:layout_width="match_parent" android:layout_height="60dp" android:layout_margin="8dp" android:hint="DPI" style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/dpi_edit_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="300" android:maxLength="6" android:inputType="number"/>
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textview.MaterialTextView android:textSize="12sp" android:textStyle="bold" android:textColor="@color/red_A700" android:id="@+id/dpi_alert" android:padding="4dp" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="8dp" android:text="@string/dpi_information" android:layout_marginStart="8dp"/>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

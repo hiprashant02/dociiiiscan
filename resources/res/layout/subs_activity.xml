@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent">
+    <include android:id="@+id/top_header_layout" android:layout_width="match_parent" android:layout_height="40dp" android:layout_alignParentTop="true" layout="@layout/subs_header_layout"/>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/details_reviews_tab_container" android:layout_width="match_parent" android:layout_height="38dp" android:layout_below="@+id/top_header_layout">
+        <com.google.android.material.tabs.TabLayout android:id="@+id/details_reviews_tab" android:layout_width="match_parent" android:layout_height="match_parent" app:tabSelectedTextColor="?attr/colorSecondary" app:tabTextAppearance="@style/PremiumTabTheme">
+            <com.google.android.material.tabs.TabItem android:id="@+id/plans_tab" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Plans"/>
+            <com.google.android.material.tabs.TabItem android:id="@+id/details_tab" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Details"/>
+            <com.google.android.material.tabs.TabItem android:id="@+id/reviews_tab" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Reviews"/>
+            <com.google.android.material.tabs.TabItem android:id="@+id/faq_tab" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="FAQ"/>
+        </com.google.android.material.tabs.TabLayout>
+        <View android:background="?attr/primaryDividerColor" android:visibility="visible" android:layout_width="match_parent" android:layout_height="2dp"/>
+    </LinearLayout>
+    <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@+id/details_reviews_tab_container" app:cardCornerRadius="0dp" app:cardElevation="0dp" app:strokeColor="?attr/primaryDividerColor" app:strokeWidth="0dp">
+        <androidx.recyclerview.widget.RecyclerView android:scrollbarSize="8dp" android:id="@+id/features_list_view" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:fadeScrollbars="false"/>
+    </com.google.android.material.card.MaterialCardView>
+    <RelativeLayout android:id="@+id/scroll_more_btn" android:background="@drawable/circular_bg_black_global" android:clickable="true" android:layout_width="32dp" android:layout_height="32dp" android:layout_marginLeft="24dp" android:layout_marginRight="24dp" android:layout_marginBottom="24dp" android:foreground="?android:attr/selectableItemBackground" android:layout_alignParentBottom="true" android:animateLayoutChanges="true" android:layout_alignParentEnd="true" android:elevation="10dp">
+        <com.mikepenz.iconics.view.IconicsImageView android:padding="4dp" android:layout_width="24dp" android:layout_height="24dp" android:layout_centerInParent="true" app:iiv_color="@color/white" app:iiv_icon="cmd_chevron_down" app:iiv_size="24dp"/>
+    </RelativeLayout>
+</RelativeLayout>

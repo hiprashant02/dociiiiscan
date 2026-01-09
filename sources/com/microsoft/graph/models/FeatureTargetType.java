@@ -1,0 +1,9 @@
+package com.microsoft.graph.models;
+/* loaded from: classes4.dex */
+public enum FeatureTargetType {
+    GROUP,
+    ADMINISTRATIVE_UNIT,
+    ROLE,
+    UNKNOWN_FUTURE_VALUE,
+    UNEXPECTED_VALUE
+}

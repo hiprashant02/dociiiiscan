@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:focusable="true" android:focusableInTouchMode="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent">
+    <com.google.android.material.appbar.AppBarLayout android:id="@+id/qr_edit_toolbar_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:elevation="6dp">
+        <androidx.appcompat.widget.Toolbar android:theme="@style/AppToolbarStyle" android:id="@+id/qr_edit_toolbar" android:layout_width="match_parent" android:layout_height="?attr/actionBarSize"/>
+    </com.google.android.material.appbar.AppBarLayout>
+    <LinearLayout android:orientation="vertical" android:id="@+id/edit_qr_root_layout" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <LinearLayout android:gravity="center" android:id="@+id/edit_qr_image_layout" android:background="@drawable/home_background" android:focusable="true" android:focusableInTouchMode="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:id="@+id/edit_qr_image" android:layout_width="250dp" android:layout_height="250dp" android:layout_margin="16dp"/>
+        </LinearLayout>
+        <LinearLayout android:layout_gravity="end" android:orientation="vertical" android:id="@+id/edit_option_root" android:layout_width="match_parent" android:layout_height="match_parent">
+            <FrameLayout android:id="@+id/edit_qr_options" android:background="@drawable/home_background" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:layout_gravity="bottom|center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:backgroundTint="?attr/primaryCardBGColor">
+        <View android:background="@android:color/darker_gray" android:layout_width="match_parent" android:layout_height="1dp"/>
+        <com.google.android.material.tabs.TabLayout android:layout_gravity="bottom|center_horizontal" android:id="@+id/edit_qr_tab" android:layout_width="match_parent" android:layout_height="?attr/actionBarSize" android:backgroundTint="?attr/primaryCardBGColor" app:tabGravity="center" app:tabIndicatorGravity="top" app:tabMode="scrollable"/>
+    </LinearLayout>
+</LinearLayout>

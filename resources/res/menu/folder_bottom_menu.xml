@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:title="grid">
+        <menu>
+            <item android:id="@+id/save_pdf" android:title="@string/save_as_pdf" android:numericShortcut="1" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cds_document_file_pdf1" app:ico_padding="1dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+            <item android:id="@+id/share" android:title="@string/share" android:numericShortcut="1" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_share_variant" app:ico_padding="1dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+            <item android:id="@+id/share_pdf_with_password" android:title="@string/share_pdf_with_password" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_shield_lock" app:ico_padding="1dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+        </menu>
+    </item>
+    <item android:id="@+id/bottom_menu_title" android:title="">
+        <menu>
+            <item android:id="@+id/save_to_cloud" android:title="@string/save_to_cloud" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_cloud_upload_outline" app:ico_padding="1dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+            <item android:id="@+id/resize_compress" android:title="@string/compress" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_arrow_collapse" app:ico_padding="1dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+            <item android:id="@+id/send_to_myself" android:title="@string/send_me" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_email" app:ico_padding="1dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+        </menu>
+    </item>
+    <item android:title="">
+        <menu>
+            <item android:id="@+id/collage" android:title="@string/multi_side_document" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_collage" app:ico_padding="1dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+            <item android:id="@+id/save_to_gallery" android:title="@string/save_to_gallery" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_content_save" app:ico_padding="1dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+            <item android:id="@+id/favorite" android:title="@string/favourite" app:ico_icon="cmd_heart" app:ico_padding="1dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+            <item android:id="@+id/ocr_text" android:title="@string/ocr_text" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_format_text" app:ico_padding="1dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+            <item android:id="@+id/document_editing" android:title="@string/batch_edit" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_square_edit_outline" app:ico_padding="1dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+            <item android:id="@+id/manual_edit" android:title="@string/manual_edit" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_checkbox_multiple_marked_circle_outline" app:ico_padding="1dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+            <item android:id="@+id/add_tag_to_folder" android:title="@string/tags" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_tag_plus" app:ico_padding="2dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+            <item android:id="@+id/lock_menu" android:title="@string/lock" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_lock" app:ico_padding="1dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+            <item android:id="@+id/file_shortcut" android:title="@string/add_desktop_shortcut" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_file_undo" app:ico_padding="2dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+        </menu>
+    </item>
+    <item android:title="">
+        <menu>
+            <item android:id="@+id/move_to_bucket" android:title="@string/move" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_exit_to_app" app:ico_padding="1dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+            <item android:id="@+id/copy_files" android:title="@string/copy_text" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_content_copy" app:ico_padding="1dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+            <item android:id="@+id/rename" android:title="@string/rename" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_rename_box" app:ico_padding="1dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+            <item android:id="@+id/delete" android:title="@string/delete" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_delete" app:ico_padding="1dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+        </menu>
+    </item>
+</menu>

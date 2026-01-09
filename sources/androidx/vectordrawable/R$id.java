@@ -1,0 +1,74 @@
+package androidx.vectordrawable;
+/* loaded from: classes.dex */
+public final class R$id {
+    public static final int accessibility_action_clickable_span = 2131361895;
+    public static final int accessibility_custom_action_0 = 2131361896;
+    public static final int accessibility_custom_action_1 = 2131361897;
+    public static final int accessibility_custom_action_10 = 2131361898;
+    public static final int accessibility_custom_action_11 = 2131361899;
+    public static final int accessibility_custom_action_12 = 2131361900;
+    public static final int accessibility_custom_action_13 = 2131361901;
+    public static final int accessibility_custom_action_14 = 2131361902;
+    public static final int accessibility_custom_action_15 = 2131361903;
+    public static final int accessibility_custom_action_16 = 2131361904;
+    public static final int accessibility_custom_action_17 = 2131361905;
+    public static final int accessibility_custom_action_18 = 2131361906;
+    public static final int accessibility_custom_action_19 = 2131361907;
+    public static final int accessibility_custom_action_2 = 2131361908;
+    public static final int accessibility_custom_action_20 = 2131361909;
+    public static final int accessibility_custom_action_21 = 2131361910;
+    public static final int accessibility_custom_action_22 = 2131361911;
+    public static final int accessibility_custom_action_23 = 2131361912;
+    public static final int accessibility_custom_action_24 = 2131361913;
+    public static final int accessibility_custom_action_25 = 2131361914;
+    public static final int accessibility_custom_action_26 = 2131361915;
+    public static final int accessibility_custom_action_27 = 2131361916;
+    public static final int accessibility_custom_action_28 = 2131361917;
+    public static final int accessibility_custom_action_29 = 2131361918;
+    public static final int accessibility_custom_action_3 = 2131361919;
+    public static final int accessibility_custom_action_30 = 2131361920;
+    public static final int accessibility_custom_action_31 = 2131361921;
+    public static final int accessibility_custom_action_4 = 2131361922;
+    public static final int accessibility_custom_action_5 = 2131361923;
+    public static final int accessibility_custom_action_6 = 2131361924;
+    public static final int accessibility_custom_action_7 = 2131361925;
+    public static final int accessibility_custom_action_8 = 2131361926;
+    public static final int accessibility_custom_action_9 = 2131361927;
+    public static final int action_container = 2131361940;
+    public static final int action_divider = 2131361943;
+    public static final int action_image = 2131361944;
+    public static final int action_text = 2131361954;
+    public static final int actions = 2131361956;
+    public static final int async = 2131362037;
+    public static final int blocking = 2131362116;
+    public static final int chronometer = 2131362301;
+    public static final int dialog_button = 2131362525;
+    public static final int forever = 2131362843;
+    public static final int icon = 2131362955;
+    public static final int icon_group = 2131362959;
+    public static final int info = 2131363031;
+    public static final int italic = 2131363073;
+    public static final int line1 = 2131363128;
+    public static final int line3 = 2131363129;
+    public static final int normal = 2131363483;
+    public static final int notification_background = 2131363493;
+    public static final int notification_main_column = 2131363494;
+    public static final int notification_main_column_container = 2131363495;
+    public static final int right_icon = 2131363966;
+    public static final int right_side = 2131363969;
+    public static final int tag_accessibility_actions = 2131364319;
+    public static final int tag_accessibility_clickable_spans = 2131364320;
+    public static final int tag_accessibility_heading = 2131364321;
+    public static final int tag_accessibility_pane_title = 2131364322;
+    public static final int tag_screen_reader_focusable = 2131364346;
+    public static final int tag_transition_group = 2131364353;
+    public static final int tag_unhandled_key_event_manager = 2131364354;
+    public static final int tag_unhandled_key_listeners = 2131364355;
+    public static final int text = 2131364368;
+    public static final int text2 = 2131364369;
+    public static final int time = 2131364426;
+    public static final int title = 2131364427;
+
+    private R$id() {
+    }
+}

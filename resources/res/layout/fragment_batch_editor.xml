@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent">
+    <androidx.viewpager2.widget.ViewPager2 android:id="@+id/pager" android:background="?attr/imageBackgroundColor" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@+id/bottom_layout" android:elevation="0dp"/>
+    <com.google.android.material.card.MaterialCardView android:layout_width="24dp" android:layout_height="24dp" android:layout_marginTop="20dp" android:layout_alignParentTop="true" android:layout_marginStart="20dp" android:layout_alignParentStart="true" app:cardCornerRadius="12dp" app:cardElevation="2dp" app:strokeColor="@color/gnt_gray" app:strokeWidth="1dp">
+        <com.mikepenz.iconics.view.IconicsImageView android:id="@+id/view_mode_icon" android:focusable="true" android:clickable="true" android:layout_width="24dp" android:layout_height="24dp"/>
+    </com.google.android.material.card.MaterialCardView>
+    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:layout_above="@+id/bottom_layout" android:layout_centerHorizontal="true">
+        <com.google.android.material.chip.Chip android:textColor="@color/white" android:id="@+id/document_count" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0/0" app:chipBackgroundColor="@color/black_25" app:chipSurfaceColor="@color/black_25"/>
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/bottom_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+        <View android:layout_width="match_parent" android:layout_height="1dp" style="@style/DividerStyle"/>
+        <com.cv.lufick.editor.docscannereditor.ext.internal.cmp.componentview.customview.SPEHRecycler android:layout_gravity="center" android:id="@+id/bottom_item_menu" android:scrollbars="horizontal" android:layout_width="wrap_content" android:layout_height="@dimen/toolbar_height"/>
+        <View android:layout_width="match_parent" android:layout_height="1dp" style="@style/DividerStyle"/>
+    </LinearLayout>
+</RelativeLayout>

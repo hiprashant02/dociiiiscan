@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/new_buket_list_parent" android:background="?android:attr/selectableItemBackground" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <View android:background="?attr/primaryDividerColor" android:layout_width="match_parent" android:layout_height="1dp" android:layout_alignParentBottom="true"/>
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="8dp">
+        <com.google.android.material.card.MaterialCardView android:id="@+id/image_cardview" android:layout_width="wrap_content" android:layout_height="wrap_content" app:cardCornerRadius="8dp" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0" app:layout_constraintVertical_bias="0.5" app:strokeColor="?attr/primaryDividerColor" app:strokeWidth="1dp">
+            <ImageView android:id="@+id/image_bucket" android:layout_width="80dp" android:layout_height="80dp" android:src="@drawable/gallery_icon" android:scaleType="centerCrop" android:layout_centerInParent="true"/>
+        </com.google.android.material.card.MaterialCardView>
+        <LinearLayout android:orientation="vertical" android:padding="8dp" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="8dp" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toStartOf="@+id/selection_bucket_cv" app:layout_constraintStart_toEndOf="@+id/image_cardview" app:layout_constraintTop_toTopOf="0" app:layout_constraintVertical_bias="0.5">
+            <TextView android:textSize="16sp" android:id="@+id/bucket_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1"/>
+            <TextView android:textSize="12sp" android:id="@+id/bucket_items" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1"/>
+        </LinearLayout>
+        <com.google.android.material.card.MaterialCardView android:id="@+id/selection_bucket_cv" android:layout_width="26dp" android:layout_height="26dp" android:layout_margin="5dp" app:cardCornerRadius="12dp" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintTop_toTopOf="0" app:layout_constraintVertical_bias="0.5" app:strokeWidth="1dp">
+            <ImageView android:layout_gravity="center" android:id="@+id/unselected_bucket" android:background="@drawable/circle_shape_unselected" android:layout_width="26dp" android:layout_height="26dp" android:scaleType="centerInside"/>
+            <ImageView android:layout_gravity="center" android:id="@+id/selected_bucket" android:padding="2dp" android:layout_width="26dp" android:layout_height="26dp" android:scaleType="centerInside"/>
+        </com.google.android.material.card.MaterialCardView>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</RelativeLayout>

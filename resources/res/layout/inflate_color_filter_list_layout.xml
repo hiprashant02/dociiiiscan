@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/imageCard" android:focusable="true" android:clickable="true" android:layout_width="80dp" android:layout_height="80dp" android:layout_margin="8dp" android:foreground="?android:attr/selectableItemBackground" app:cardBackgroundColor="?attr/colorSurface">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.google.android.material.card.MaterialCardView android:layout_gravity="center" android:layout_width="80dp" android:layout_height="60dp" app:strokeWidth="2dp">
+            <ImageView android:id="@+id/thumbnail" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/default_image"/>
+        </com.google.android.material.card.MaterialCardView>
+        <TextView android:textSize="12sp" android:gravity="center" android:layout_gravity="top" android:id="@+id/pdfImageName" android:padding="2dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/color_filter"/>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

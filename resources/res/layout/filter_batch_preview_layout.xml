@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/filter_preview_card" android:background="?attr/selectableItemBackground" android:layout_width="82dp" android:layout_height="82dp" android:layout_marginTop="4dp" android:layout_marginBottom="4dp" android:layout_marginStart="6dp" android:layout_marginEnd="6dp" app:strokeColor="?attr/colorAccent" app:strokeWidth="1dp">
+    <ImageView android:id="@+id/filter_preview_image_view" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop"/>
+    <ProgressBar android:layout_gravity="center" android:id="@+id/progress_bar" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:gravity="center" android:id="@+id/seekbar_layout" android:background="@color/black_50" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@+id/filter_name_layout">
+            <com.google.android.material.card.MaterialCardView android:layout_width="26dp" android:layout_height="26dp" android:layout_marginTop="2dp" app:cardBackgroundColor="?attr/colorSecondary" app:cardCornerRadius="13dp">
+                <com.mikepenz.iconics.view.IconicsImageView android:layout_gravity="center" android:id="@+id/seekbar_icon" android:layout_width="18dp" android:layout_height="18dp" app:iiv_color="@color/white" app:iiv_icon="cmd_tune" app:iiv_padding="2dp" app:iiv_size="18dp"/>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@+id/filter_name_layout" android:background="@color/black_transparent_53" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+            <TextView android:textSize="11sp" android:textColor="@color/white" android:ellipsize="marquee" android:layout_gravity="center" android:id="@+id/filter_name" android:padding="2dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/original" android:singleLine="true"/>
+        </LinearLayout>
+    </RelativeLayout>
+</com.google.android.material.card.MaterialCardView>

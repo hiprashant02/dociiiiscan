@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto" android:background="?attr/imageBackgroundColor" android:layout_width="match_parent" android:layout_height="match_parent">
+    <com.theartofdev.edmodo.cropper.CropImageView android:id="@+id/crop_ImageView" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@+id/divider_view" custom:cropBorderCornerColor="?attr/colorSecondary" custom:cropBorderCornerOffset="0dp" custom:cropBorderCornerThickness="3dp" custom:cropBorderLineColor="?attr/colorSecondary" custom:cropBorderLineThickness="1dp" custom:cropGuidelines="off"/>
+    <View android:id="@+id/divider_view" android:layout_width="match_parent" android:layout_height="1dp" android:layout_above="@+id/button_layout" style="@style/DividerStyle"/>
+    <LinearLayout android:gravity="center" android:id="@+id/button_layout" android:background="?attr/bottomToolbarBGColor" android:layout_width="match_parent" android:layout_height="64dp" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/cancel_button" android:background="?attr/selectableItemBackground" android:padding="3dp" android:focusable="true" android:clickable="true" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1">
+            <ImageView android:id="@+id/back_icon" android:layout_width="30dp" android:layout_height="30dp"/>
+            <TextView android:textSize="13sp" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cancel" android:maxLines="1"/>
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/retake_button" android:background="?attr/selectableItemBackground" android:padding="3dp" android:focusable="true" android:clickable="true" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1">
+            <ImageView android:id="@+id/retake_icon" android:layout_width="30dp" android:layout_height="30dp"/>
+            <TextView android:textSize="13sp" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/retake" android:maxLines="1"/>
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/rotate_button" android:background="?attr/selectableItemBackground" android:padding="3dp" android:focusable="true" android:clickable="true" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1">
+            <ImageView android:id="@+id/rotate_icon" android:layout_width="30dp" android:layout_height="30dp"/>
+            <TextView android:textSize="13sp" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/rotate" android:maxLines="1"/>
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/recognize_button" android:background="?attr/selectableItemBackground" android:padding="3dp" android:focusable="true" android:clickable="true" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1">
+            <ImageView android:id="@+id/recognize_icon" android:layout_width="30dp" android:layout_height="30dp"/>
+            <TextView android:textSize="13sp" android:gravity="center" android:id="@+id/confirm_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/recognize" android:maxLines="1"/>
+        </LinearLayout>
+    </LinearLayout>
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_below="@+id/button_layout" style="@style/DividerStyle"/>
+</RelativeLayout>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/folder_grid_compact_id" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="145dp" android:layout_marginLeft="12dp" android:layout_marginTop="8dp" android:layout_marginRight="12dp" android:layout_marginBottom="8dp" app:cardElevation="3dp" app:strokeColor="?attr/primaryDividerColor" app:strokeWidth="0.5dp">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:layout_gravity="center" android:id="@+id/unlock_image_view" android:visibility="gone" android:layout_width="18dp" android:layout_height="18dp" android:layout_marginTop="6dp" android:layout_marginStart="4dp" android:layout_alignParentStart="true" android:elevation="2dp"/>
+        <LinearLayout android:gravity="center" android:layout_gravity="center" android:id="@+id/property_container" android:background="@drawable/circle_shape_more_bg" android:layout_width="22dp" android:layout_height="22dp" android:layout_margin="4dp" android:layout_alignParentEnd="true" android:elevation="5dp">
+            <com.mikepenz.iconics.view.IconicsImageView android:gravity="center" android:id="@+id/properties" android:background="?attr/selectableItemBackgroundBorderless" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"/>
+        </LinearLayout>
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="-4dp" android:layout_above="@+id/header_parent" app:cardCornerRadius="3dp" app:cardElevation="0dp" app:strokeColor="?attr/primaryDividerColor" app:strokeWidth="0.5dp">
+            <ImageView android:id="@+id/thumbnail" android:background="?attr/selectableItemBackgroundBorderless" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/default_image" android:scaleType="centerCrop"/>
+            <ImageView android:layout_gravity="center" android:id="@+id/lock_image_view" android:visibility="gone" android:layout_width="28dp" android:layout_height="28dp" android:layout_centerInParent="true"/>
+        </com.google.android.material.card.MaterialCardView>
+        <View android:id="@+id/divider_view" android:layout_width="match_parent" android:layout_height="1dp" android:layout_above="@+id/header_parent" style="DividerStyle"/>
+        <LinearLayout android:background="@color/colorSheetDivider" android:layout_width="match_parent" android:layout_height="1dp" android:layout_above="@+id/header_parent"/>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@+id/center_item" android:background="@drawable/info_shape_bg" android:padding="4dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="-9dp" android:layout_above="@+id/header_parent" android:layout_alignParentEnd="true" android:elevation="4dp">
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="4dp"/>
+            <LinearLayout android:id="@+id/second_text_lin" android:background="@drawable/squre_shap_filled" android:paddingLeft="@dimen/album_title_padding" android:paddingRight="@dimen/album_title_padding" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true" android:layout_marginEnd="4dp">
+                <TextView android:textSize="8sp" android:ellipsize="end" android:id="@+id/text_second_line_two" android:paddingBottom="1dp" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="0" android:maxLines="1"/>
+            </LinearLayout>
+            <include android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="4dp" layout="@layout/new_tag_grid_compact"/>
+            <com.mikepenz.iconics.view.IconicsImageView android:id="@+id/document_type_image" android:visibility="visible" android:layout_width="12dp" android:layout_height="12dp" android:src="@drawable/favourite_star" android:layout_marginEnd="4dp"/>
+            <com.mikepenz.iconics.view.IconicsImageView android:id="@+id/sync_icon" android:visibility="visible" android:layout_width="12dp" android:layout_height="12dp" android:src="@drawable/favourite_star" android:layout_marginEnd="4dp"/>
+            <com.mikepenz.iconics.view.IconicsImageView android:id="@+id/favourite_star" android:visibility="visible" android:layout_width="12dp" android:layout_height="12dp" android:src="@drawable/favourite_star" android:layout_marginEnd="4dp"/>
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@+id/header_parent" android:background="?attr/colorSurface" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+            <LinearLayout android:orientation="vertical" android:id="@+id/header" android:background="?attr/colorSurface" android:padding="6dp" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="-2dp" android:layout_marginBottom="-2dp">
+                <RelativeLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp">
+                    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerVertical="true">
+                        <TextView android:textSize="13sp" android:ellipsize="end" android:id="@+id/text_first_line" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/first_line" android:maxLines="1"/>
+                        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:layout_marginBottom="2dp">
+                            <TextView android:textSize="11sp" android:ellipsize="end" android:gravity="center" android:layout_gravity="center" android:id="@+id/text_second_line_one" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/second_line_1" android:maxLines="1" android:layout_marginEnd="4dp"/>
+                        </LinearLayout>
+                    </LinearLayout>
+                </RelativeLayout>
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/multi_selection_row_layout" android:background="?attr/colorControlHighlight" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:weightSum="6" android:elevation="4dp">
+            <ImageView android:layout_width="40dp" android:layout_height="0dp" android:src="@drawable/check_mark" android:layout_weight="4" android:contentDescription="@string/folder_favt_image_icon"/>
+            <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="2"/>
+        </LinearLayout>
+    </RelativeLayout>
+    <RelativeLayout android:id="@+id/disabled_view" android:background="@color/white_40" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent"/>
+</com.google.android.material.card.MaterialCardView>

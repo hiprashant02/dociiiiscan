@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/imageCard" android:clickable="true" android:layout_width="match_parent" android:layout_height="70dp" android:layout_margin="8dp" android:foreground="?android:attr/selectableItemBackground" app:cardBackgroundColor="?attr/colorSurface">
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.cardview.widget.CardView android:layout_width="60dp" android:layout_height="match_parent" app:cardCornerRadius="4dp">
+            <ImageView android:id="@+id/thumbnail" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/default_image" android:scaleType="centerCrop"/>
+        </androidx.cardview.widget.CardView>
+        <RelativeLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="10dp" android:layout_marginStart="10dp">
+            <TextView android:textSize="16sp" android:layout_gravity="top" android:id="@+id/pdfImageName" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_toLeftOf="@+id/checkBox" android:layout_centerVertical="true" android:layout_toStartOf="@+id/checkBox"/>
+            <CheckBox android:gravity="center" android:id="@+id/checkBox" android:clickable="false" android:layout_width="48dp" android:layout_height="48dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true"/>
+        </RelativeLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

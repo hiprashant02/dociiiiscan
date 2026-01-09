@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:padding="24dp" android:layout_width="match_parent" android:layout_height="match_parent">
+    <RadioGroup android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="10">
+        <RadioButton android:gravity="center" android:id="@+id/header_btn" android:layout_width="match_parent" android:layout_height="wrap_content" android:checked="true" android:text="@string/pdf_header" android:layout_weight="5"/>
+        <RadioButton android:gravity="center" android:id="@+id/footer_btn" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/pdf_footer" android:layout_weight="5"/>
+    </RadioGroup>
+    <View android:layout_width="match_parent" android:layout_height="0.5dp" style="@style/DividerStyle"/>
+    <ScrollView android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:layout_marginBottom="8dp" style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/text_ed" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/link_title" android:inputType="text"/>
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:layout_marginBottom="8dp" style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/link_ed" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/sample_link" android:inputType="text"/>
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:layout_marginBottom="8dp" style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/font_size_ed" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/font_size" android:inputType="number"/>
+            </com.google.android.material.textfield.TextInputLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:layout_marginBottom="8dp">
+                <TextView android:textSize="16sp" android:padding="8dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/url_position"/>
+                <RadioGroup android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <RadioButton android:gravity="center" android:id="@+id/left_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="@string/left"/>
+                    <RadioButton android:gravity="center" android:id="@+id/center_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/center"/>
+                    <RadioButton android:gravity="center" android:id="@+id/right_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/right"/>
+                </RadioGroup>
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:padding="8dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:layout_marginBottom="8dp" android:weightSum="10">
+                <TextView android:textSize="16sp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/font_family" android:layout_weight="6"/>
+                <Spinner android:id="@+id/font_spinner" android:layout_width="match_parent" android:layout_height="wrap_content" android:popupBackground="?attr/colorSurface" android:layout_weight="4" android:spinnerMode="dropdown"/>
+            </LinearLayout>
+            <RelativeLayout android:id="@+id/text_color_layout" android:padding="8dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:layout_marginBottom="8dp">
+                <TextView android:textSize="16sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/title_color" android:layout_alignParentLeft="true" android:layout_centerInParent="true"/>
+                <com.mikepenz.iconics.view.IconicsImageView android:id="@+id/text_color_img" android:padding="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerInParent="true" app:iiv_icon="cmd_circle" app:iiv_size="24dp"/>
+            </RelativeLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

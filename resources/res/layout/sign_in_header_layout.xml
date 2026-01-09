@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="220dp" android:layout_marginBottom="8dp">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="?attr/colorPrimary" android:paddingLeft="16dp" android:paddingTop="24dp" android:paddingRight="16dp" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@+id/include_premium_layout">
+            <com.google.android.material.card.MaterialCardView android:id="@+id/profile_icon_card" android:focusable="true" android:clickable="true" android:layout_width="54dp" android:layout_height="54dp" android:foreground="?attr/selectableItemBackground" app:cardCornerRadius="30dp" app:strokeColor="@color/white" app:strokeWidth="2dp">
+                <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/user_profile_portrait" android:scaleType="centerCrop"/>
+            </com.google.android.material.card.MaterialCardView>
+            <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@+id/profile_text_container" android:background="?attr/selectableItemBackground" android:padding="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textSize="16sp" android:textStyle="bold" android:textColor="@color/white" android:ellipsize="end" android:padding="4dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sign_in_cloud" android:maxLines="1"/>
+                <TextView android:textColor="@color/white" android:ellipsize="end" android:padding="4dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sign_in_to_sync_documents" android:maxLines="1"/>
+            </LinearLayout>
+        </LinearLayout>
+        <include android:id="@+id/include_premium_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp" android:layout_alignParentBottom="true" layout="@layout/premium_row_layout"/>
+    </RelativeLayout>
+</FrameLayout>

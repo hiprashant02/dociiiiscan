@@ -1,0 +1,17 @@
+package com.microsoft.graph.models;
+/* loaded from: classes4.dex */
+public enum DeviceEnrollmentFailureReason {
+    UNKNOWN,
+    AUTHENTICATION,
+    AUTHORIZATION,
+    ACCOUNT_VALIDATION,
+    USER_VALIDATION,
+    DEVICE_NOT_SUPPORTED,
+    IN_MAINTENANCE,
+    BAD_REQUEST,
+    FEATURE_NOT_SUPPORTED,
+    ENROLLMENT_RESTRICTIONS_ENFORCED,
+    CLIENT_DISCONNECTED,
+    USER_ABANDONMENT,
+    UNEXPECTED_VALUE
+}

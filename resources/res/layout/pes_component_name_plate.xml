@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:background="?attr/bottomToolbarBGColor" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.cv.lufick.editor.docscannereditor.ext.internal.cmp.componentview.customview.btn.CloseBtn android:background="?attr/selectableItemBackgroundBorderless" android:focusable="true" android:clickable="true" android:scaleType="center" style="@style/HeaderToolbarButtonStyle"/>
+        <RelativeLayout android:textSize="14sp" android:background="?attr/selectableItemBackgroundBorderless" android:focusable="true" android:clickable="true" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1">
+            <Button android:textSize="10sp" android:textColor="?attr/colorOnSurface" android:gravity="center" android:id="@+id/reset_button" android:paddingLeft="4dp" android:paddingRight="4dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/reset_text" android:paddingEnd="4dp" style="@style/Widget.AppCompat.Button.Borderless.Colored"/>
+            <TextSwitcher android:textSize="14sp" android:id="@+id/textSwitcher" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/document_editor" android:layout_centerInParent="true"/>
+            <com.facebook.shimmer.ShimmerFrameLayout android:id="@+id/shimmer_view_container" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8dp" android:layout_toRightOf="@+id/textSwitcher" android:layout_centerVertical="true" android:layout_marginStart="8dp" android:layout_toEndOf="@+id/textSwitcher" app:shimmer_base_color="?attr/iconColorPrimary" app:shimmer_colored="true" app:shimmer_duration="3000" app:shimmer_highlight_color="?attr/colorSecondary" app:shimmer_tilt="40">
+                <ImageView android:id="@+id/component_help_button" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="center" style="@style/HeaderToolbarButtonStyle"/>
+            </com.facebook.shimmer.ShimmerFrameLayout>
+            <TextView android:textSize="12sp" android:gravity="center" android:id="@+id/item_count" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginRight="5dp" android:text="1/10" android:layout_alignParentRight="true" android:layout_alignParentEnd="true"/>
+        </RelativeLayout>
+        <com.cv.lufick.editor.docscannereditor.ext.internal.cmp.componentview.customview.btn.OkBtn android:id="@+id/component_okbutton" android:background="?attr/selectableItemBackgroundBorderless" android:focusable="true" android:clickable="true" android:scaleType="center" style="@style/HeaderToolbarButtonStyle"/>
+    </LinearLayout>
+    <View android:layout_width="match_parent" android:layout_height="1dp" style="@style/DividerStyle"/>
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_alignParentBottom="true" style="@style/DividerStyle"/>
+</RelativeLayout>

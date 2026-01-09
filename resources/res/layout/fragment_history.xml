@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:background="@drawable/home_background" android:layout_width="match_parent" android:layout_height="match_parent">
+    <androidx.appcompat.widget.Toolbar android:theme="@style/AppToolbarStyle" android:id="@+id/history_toolbar" android:layout_width="match_parent" android:layout_height="?attr/actionBarSize">
+        <TextView android:textSize="20sp" android:textColor="?attr/mainToolbarTextColor" android:layout_gravity="center" android:id="@+id/toolbar_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/qr_code_history" style="@style/TextAppearance.AppCompat.Widget.ActionBar.Title"/>
+    </androidx.appcompat.widget.Toolbar>
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/saved_qr_recycler_view" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@+id/history_toolbar" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"/>
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@+id/empty_qr_list" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@+id/history_toolbar">
+        <com.mikepenz.iconics.view.IconicsImageView android:id="@+id/inside_imageview" android:layout_width="100dp" android:layout_height="100dp" android:layout_margin="8dp" app:iiv_color="@color/md_grey_500" app:iiv_icon="cmd_qrcode_remove" app:iiv_padding="8dp"/>
+        <TextView android:textSize="20sp" android:textStyle="bold" android:textColor="@color/md_grey_500" android:gravity="center" android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/no_qr_found" android:maxLines="1"/>
+    </LinearLayout>
+</RelativeLayout>

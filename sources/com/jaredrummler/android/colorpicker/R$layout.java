@@ -1,0 +1,70 @@
+package com.jaredrummler.android.colorpicker;
+/* loaded from: classes4.dex */
+public final class R$layout {
+    public static final int abc_action_bar_title_item = 2131558400;
+    public static final int abc_action_bar_up_container = 2131558401;
+    public static final int abc_action_menu_item_layout = 2131558402;
+    public static final int abc_action_menu_layout = 2131558403;
+    public static final int abc_action_mode_bar = 2131558404;
+    public static final int abc_action_mode_close_item_material = 2131558405;
+    public static final int abc_activity_chooser_view = 2131558406;
+    public static final int abc_activity_chooser_view_list_item = 2131558407;
+    public static final int abc_alert_dialog_button_bar_material = 2131558408;
+    public static final int abc_alert_dialog_material = 2131558409;
+    public static final int abc_alert_dialog_title_material = 2131558410;
+    public static final int abc_cascading_menu_item_layout = 2131558411;
+    public static final int abc_dialog_title_material = 2131558412;
+    public static final int abc_expanded_menu_layout = 2131558413;
+    public static final int abc_list_menu_item_checkbox = 2131558414;
+    public static final int abc_list_menu_item_icon = 2131558415;
+    public static final int abc_list_menu_item_layout = 2131558416;
+    public static final int abc_list_menu_item_radio = 2131558417;
+    public static final int abc_popup_menu_header_item_layout = 2131558418;
+    public static final int abc_popup_menu_item_layout = 2131558419;
+    public static final int abc_screen_content_include = 2131558420;
+    public static final int abc_screen_simple = 2131558421;
+    public static final int abc_screen_simple_overlay_action_mode = 2131558422;
+    public static final int abc_screen_toolbar = 2131558423;
+    public static final int abc_search_dropdown_item_icons_2line = 2131558424;
+    public static final int abc_search_view = 2131558425;
+    public static final int abc_select_dialog_material = 2131558426;
+    public static final int abc_tooltip = 2131558427;
+    public static final int cpv_color_item_circle = 2131558601;
+    public static final int cpv_color_item_square = 2131558602;
+    public static final int cpv_dialog_color_picker = 2131558603;
+    public static final int cpv_dialog_presets = 2131558604;
+    public static final int cpv_preference_circle = 2131558605;
+    public static final int cpv_preference_circle_large = 2131558606;
+    public static final int cpv_preference_square = 2131558607;
+    public static final int cpv_preference_square_large = 2131558608;
+    public static final int expand_button = 2131558686;
+    public static final int notification_action = 2131558972;
+    public static final int notification_action_tombstone = 2131558973;
+    public static final int notification_template_custom_big = 2131558980;
+    public static final int notification_template_icon_group = 2131558981;
+    public static final int notification_template_part_chronometer = 2131558985;
+    public static final int notification_template_part_time = 2131558986;
+    public static final int preference = 2131559071;
+    public static final int preference_category = 2131559072;
+    public static final int preference_category_material = 2131559073;
+    public static final int preference_dialog_edittext = 2131559074;
+    public static final int preference_dropdown = 2131559075;
+    public static final int preference_dropdown_material = 2131559076;
+    public static final int preference_information = 2131559077;
+    public static final int preference_information_material = 2131559078;
+    public static final int preference_list_fragment = 2131559079;
+    public static final int preference_material = 2131559080;
+    public static final int preference_recyclerview = 2131559081;
+    public static final int preference_widget_checkbox = 2131559082;
+    public static final int preference_widget_seekbar = 2131559083;
+    public static final int preference_widget_seekbar_material = 2131559084;
+    public static final int preference_widget_switch = 2131559085;
+    public static final int preference_widget_switch_compat = 2131559086;
+    public static final int select_dialog_item_material = 2131559110;
+    public static final int select_dialog_multichoice_material = 2131559111;
+    public static final int select_dialog_singlechoice_material = 2131559112;
+    public static final int support_simple_spinner_dropdown_item = 2131559141;
+
+    private R$layout() {
+    }
+}

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <RelativeLayout android:id="@+id/upgrade_to_layout" android:background="@drawable/gradient_bg_color" android:visibility="gone" android:layout_width="match_parent" android:layout_height="54dp">
+        <View android:background="@color/amber_700" android:layout_width="match_parent" android:layout_height="1.5dp"/>
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:background="?android:attr/selectableItemBackground" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.mikepenz.iconics.view.IconicsImageView android:layout_width="32dp" android:layout_height="32dp" android:layout_marginLeft="4dp" android:layout_marginRight="4dp" app:iiv_color="@color/amber_700" app:iiv_icon="cmd_seal" app:iiv_padding="4dp" style="@style/ToolStyle.IconStyle"/>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1">
+                <TextView android:textAppearance="@style/TextAppearance.MaterialComponents.Headline6" android:textSize="16sp" android:textColor="@color/white" android:id="@+id/up_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="2dp" android:text="@string/upgrade_to_premium"/>
+                <TextView android:textAppearance="@style/TextAppearance.MaterialComponents.Body2" android:textSize="12sp" android:textColor="@color/white" android:ellipsize="end" android:id="@+id/up_subtitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/unlock_full_features_and_go_ad_free" android:maxLines="1"/>
+            </LinearLayout>
+            <com.mikepenz.iconics.view.IconicsImageView android:layout_width="32dp" android:layout_height="32dp" android:layout_marginLeft="4dp" android:layout_marginRight="4dp" app:iiv_color="@color/amber_700" app:iiv_icon="cmd_chevron_right" app:iiv_padding="7dp" style="@style/ToolStyle.IconStyle"/>
+        </LinearLayout>
+        <View android:background="@color/amber_700" android:layout_width="match_parent" android:layout_height="1.5dp" android:layout_alignParentBottom="true"/>
+    </RelativeLayout>
+    <RelativeLayout android:id="@+id/upgraded_layout" android:background="@color/green_700" android:layout_width="match_parent" android:layout_height="48dp">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:background="?android:attr/selectableItemBackground" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.mikepenz.iconics.view.IconicsImageView android:layout_width="32dp" android:layout_height="32dp" android:layout_marginLeft="8dp" android:layout_marginRight="8dp" app:iiv_color="@color/white" app:iiv_icon="cmd_seal" app:iiv_padding="4dp" style="@style/ToolStyle.IconStyle"/>
+            <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1">
+                <TextView android:textAppearance="@style/TextAppearance.MaterialComponents.Headline6" android:textSize="14sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="2dp" android:text="@string/full_version_activated"/>
+                <TextView android:textAppearance="@style/TextAppearance.MaterialComponents.Body2" android:textSize="12sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/manage_subscription" android:maxLines="1"/>
+            </LinearLayout>
+            <com.mikepenz.iconics.view.IconicsImageView android:layout_width="32dp" android:layout_height="32dp" android:layout_marginLeft="8dp" android:layout_marginRight="8dp" app:iiv_color="@color/white" app:iiv_icon="cmd_chevron_right" app:iiv_padding="7dp" style="@style/ToolStyle.IconStyle"/>
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>

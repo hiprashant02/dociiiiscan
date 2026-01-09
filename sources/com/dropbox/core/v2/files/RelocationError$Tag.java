@@ -1,0 +1,18 @@
+package com.dropbox.core.v2.files;
+/* loaded from: classes2.dex */
+public enum RelocationError$Tag {
+    FROM_LOOKUP,
+    FROM_WRITE,
+    TO,
+    CANT_COPY_SHARED_FOLDER,
+    CANT_NEST_SHARED_FOLDER,
+    CANT_MOVE_FOLDER_INTO_ITSELF,
+    TOO_MANY_FILES,
+    DUPLICATED_OR_NESTED_PATHS,
+    CANT_TRANSFER_OWNERSHIP,
+    INSUFFICIENT_QUOTA,
+    INTERNAL_ERROR,
+    CANT_MOVE_SHARED_FOLDER,
+    CANT_MOVE_INTO_VAULT,
+    OTHER
+}

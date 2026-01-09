@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:gravity="center" android:orientation="horizontal" android:id="@+id/circular_color_container_new" android:layout_width="wrap_content" android:layout_height="wrap_content">
+    <com.google.android.material.card.MaterialCardView android:id="@+id/color_card" android:focusable="false" android:clickable="false" android:layout_width="40dp" android:layout_height="40dp" android:layout_margin="5dp" app:cardBackgroundColor="@color/yellow_500" app:cardCornerRadius="20dp">
+        <ImageView android:layout_gravity="center" android:id="@+id/picker_icon" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

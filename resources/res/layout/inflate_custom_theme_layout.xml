@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_gravity="center" android:id="@+id/parent" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="100dp" android:layout_margin="4dp" android:foreground="?attr/selectableItemBackground" app:cardCornerRadius="0dp" app:cardElevation="4dp" app:strokeWidth="0.5dp">
+    <RelativeLayout android:id="@+id/relative_layout" android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:id="@+id/template_toolbar" android:layout_width="match_parent" android:layout_height="30dp" android:elevation="6dp">
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_alignParentBottom="true" style="@style/DividerStyle"/>
+        </RelativeLayout>
+        <com.google.android.material.card.MaterialCardView android:id="@+id/list_Card" android:visibility="visible" android:layout_width="match_parent" android:layout_height="20dp" android:layout_margin="8dp" android:layout_below="@+id/template_toolbar" app:cardElevation="6dp" app:strokeColor="@color/white" app:strokeWidth="0.5dp"/>
+        <TextView android:textSize="13sp" android:id="@+id/template_name" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="4dp" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true"/>
+        <com.mikepenz.iconics.view.IconicsImageView android:gravity="center" android:id="@+id/paid_theme_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" android:layout_alignParentEnd="true" app:iiv_size="32dp"/>
+    </RelativeLayout>
+</com.google.android.material.card.MaterialCardView>

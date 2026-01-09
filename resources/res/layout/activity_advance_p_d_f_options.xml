@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:animateLayoutChanges="true">
+        <com.google.android.material.appbar.AppBarLayout android:id="@+id/app_bar_layout" android:layout_width="match_parent" android:layout_height="?attr/actionBarSize" android:elevation="6dp" app:elevation="0dp">
+            <androidx.appcompat.widget.Toolbar android:theme="@style/AppToolbarStyle" android:id="@+id/pdf_toolbar" android:layout_width="match_parent" android:layout_height="?attr/actionBarSize" android:elevation="0dp" app:titleTextAppearance="@style/ToolbarText"/>
+            <include android:gravity="center" android:orientation="horizontal" android:id="@+id/search_layout" android:paddingLeft="16dp" android:paddingRight="16dp" android:visibility="gone" layout="@layout/inflate_search_layout"/>
+        </com.google.android.material.appbar.AppBarLayout>
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/multiple_pdf_list_view" android:background="@color/black" android:paddingLeft="8dp" android:paddingRight="8dp" android:layout_width="match_parent" android:layout_height="64dp"/>
+        <View android:id="@+id/multi_doc_divider_view" android:background="@color/grey_700" android:layout_width="match_parent" android:layout_height="0.8dp"/>
+        <RelativeLayout android:background="@color/black" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+            <com.github.barteksc.pdfviewer.PDFView android:id="@+id/pdfView" android:background="@color/grey_300" android:layout_width="match_parent" android:layout_height="match_parent"/>
+            <com.github.barteksc.pdfviewer.PDocSelection android:id="@+id/pdf_selection" android:layout_width="match_parent" android:layout_height="match_parent"/>
+            <Button android:id="@+id/pdf_open_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/open_pdf" android:layout_centerInParent="true"/>
+            <RelativeLayout android:id="@+id/pdf_loader" android:background="#b3fafafa" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerInParent="true">
+                <ProgressBar android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true"/>
+            </RelativeLayout>
+        </RelativeLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/main_tool_container" android:background="?attr/bottomToolbarBGColor" android:layout_width="match_parent" android:layout_height="@dimen/toolbar_height">
+            <View android:layout_width="match_parent" android:layout_height="1dp" style="@style/DividerStyle"/>
+            <com.cv.lufick.common.helper.HorizontalRecyclerView android:scrollbarSize="2dp" android:scrollbarAlwaysDrawHorizontalTrack="true" android:layout_gravity="center" android:id="@+id/main_tools_list" android:scrollbars="horizontal" android:layout_width="wrap_content" android:layout_height="match_parent" android:fadeScrollbars="true"/>
+            <View android:layout_width="match_parent" android:layout_height="1dp" style="@style/DividerStyle"/>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/tools_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/toolbar_height" android:layout_alignParentBottom="true" android:animateLayoutChanges="true">
+        <LinearLayout android:orientation="vertical" android:background="@color/black_transparent_75" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:id="@+id/compress_text_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="16dp" android:paddingEnd="16dp">
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true">
+                    <androidx.appcompat.widget.SwitchCompat android:textColor="@color/white" android:id="@+id/quality_switch_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/high_compression" app:switchPadding="8dp" app:trackTint="@color/track_selector"/>
+                    <TextView android:textSize="13sp" android:textColor="@color/white" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/high_compression"/>
+                </LinearLayout>
+                <TextView android:textSize="14sp" android:textColor="@color/white" android:id="@+id/size_txt" android:paddingTop="8dp" android:paddingBottom="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/application_name" android:layout_centerInParent="true" android:layout_alignParentEnd="true" android:paddingVertical="8dp"/>
+            </RelativeLayout>
+            <LinearLayout android:orientation="horizontal" android:id="@+id/tool_seekbar_layout" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.xw.repo.BubbleSeekBar android:layout_gravity="center_vertical" android:id="@+id/tool_seekbar" android:background="@color/transparent" android:visibility="visible" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_margin="8dp" android:layout_weight="1"/>
+                <com.mikepenz.iconics.view.IconicsImageView android:layout_gravity="center_vertical" android:id="@+id/reset_tool_seekbar" android:background="?attr/selectableItemBackgroundBorderless" android:padding="4dp" android:visibility="gone" android:layout_width="32dp" android:layout_height="32dp" android:layout_marginEnd="8dp" app:iiv_color="@color/white" app:iiv_icon="cmd_history" app:iiv_size="32dp"/>
+            </LinearLayout>
+            <com.xw.repo.BubbleSeekBar android:id="@+id/snap_rotation_tool_seekbar" android:background="@color/transparent" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="8dp"/>
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:background="?attr/bottomToolbarBGColor" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.cv.lufick.common.helper.HorizontalRecyclerView android:scrollbarAlwaysDrawHorizontalTrack="true" android:layout_gravity="center" android:id="@+id/tool_sub_option_list" android:scrollbars="none" android:layout_width="wrap_content" android:layout_height="60dp" android:fadeScrollbars="false"/>
+            <View android:layout_width="match_parent" android:layout_height="0.25dp" style="@style/DividerStyle"/>
+            <com.cv.lufick.common.helper.HorizontalRecyclerView android:scrollbarAlwaysDrawHorizontalTrack="true" android:layout_gravity="center" android:id="@+id/tool_options_list" android:scrollbars="none" android:layout_width="wrap_content" android:layout_height="60dp" android:fadeScrollbars="false"/>
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

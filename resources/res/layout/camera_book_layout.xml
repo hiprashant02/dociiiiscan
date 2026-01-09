@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/book_layout" android:background="@drawable/book_shape" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+    <ImageView android:background="@drawable/horizontal_dash_line" android:layout_width="match_parent" android:layout_height="15dp" android:layout_marginLeft="55dp" android:layout_centerInParent="true" android:layerType="software" android:layout_marginStart="55dp"/>
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:weightSum="10">
+        <TextView android:textSize="90sp" android:textColor="#4a000000" android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/book_page_a" android:layout_weight="5" android:rotation="90"/>
+        <TextView android:textSize="90sp" android:textColor="#4a000000" android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/book_page_b" android:layout_weight="5" android:rotation="90"/>
+    </LinearLayout>
+    <RelativeLayout android:id="@+id/info_book_relative_layout" android:background="@drawable/corner_shadow" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true">
+        <com.mikepenz.iconics.view.IconicsImageView android:id="@+id/warning_img" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentLeft="true" android:layout_centerInParent="true" android:layout_alignParentStart="true" app:iiv_color="?attr/colorSecondary" app:iiv_icon="cmd_alert" app:iiv_padding="8dp" app:iiv_size="40dp"/>
+        <TextView android:textSize="13sp" android:textStyle="bold" android:textColor="@color/white" android:padding="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/please_hold_the_device_horizontally" android:layout_toRightOf="@+id/warning_img" android:layout_toEndOf="@+id/warning_img"/>
+    </RelativeLayout>
+</RelativeLayout>

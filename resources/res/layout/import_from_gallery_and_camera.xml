@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.google.android.material.card.MaterialCardView android:id="@+id/signature_pro_warning" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16dp" android:layout_marginRight="16dp" android:layout_marginBottom="24dp" app:strokeColor="@color/amber_500" app:strokeWidth="4dp">
+            <TextView android:textAppearance="?attr/textAppearanceSubtitle2" android:gravity="center" android:padding="16dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/you_need_to_buy_premium_version_signature_info"/>
+        </com.google.android.material.card.MaterialCardView>
+        <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@+id/main_content_layout" android:padding="16dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.google.android.material.card.MaterialCardView android:id="@+id/camera_layout" android:focusable="true" android:clickable="true" android:layout_width="300dp" android:layout_height="100dp" android:layout_marginBottom="32dp" android:foreground="?android:attr/selectableItemBackground" app:cardBackgroundColor="?attr/colorPrimary" app:rippleColor="@color/white">
+                <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="16dp">
+                    <com.mikepenz.iconics.view.IconicsImageView android:layout_width="40dp" android:layout_height="40dp" android:scaleType="centerCrop" app:iiv_color="@color/white" app:iiv_icon="cmd_camera" app:iiv_padding="4dp" app:iiv_size="40dp"/>
+                    <TextView android:textSize="18sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16dp" android:text="@string/capture_signature" android:layout_marginStart="16dp"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <View android:background="?attr/colorSecondary" android:layout_width="match_parent" android:layout_height="1dp"/>
+            <com.google.android.material.card.MaterialCardView android:id="@+id/gallery_layout" android:clickable="true" android:layout_width="300dp" android:layout_height="100dp" android:layout_marginTop="32dp" android:foreground="?android:attr/selectableItemBackground" app:cardBackgroundColor="?attr/colorPrimary" app:rippleColor="@color/white">
+                <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="16dp">
+                    <com.mikepenz.iconics.view.IconicsImageView android:layout_width="40dp" android:layout_height="40dp" android:scaleType="centerCrop" app:iiv_color="@color/white" app:iiv_icon="cmd_image_size_select_actual" app:iiv_padding="4dp" app:iiv_size="40dp"/>
+                    <TextView android:textSize="18sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16dp" android:text="@string/import_from_gallery" android:layout_marginStart="16dp"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

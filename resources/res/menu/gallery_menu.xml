@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/empty" android:orderInCategory="103" android:title="@string/more" app:ico_color="?attr/iconColorSecondary" app:ico_icon="cmd_dots_vertical" app:ico_size="18dp" app:showAsAction="always">
+        <menu>
+            <item android:id="@+id/system_gallery" android:orderInCategory="100" android:title="@string/system_gallery" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_folder_multiple_image" app:ico_size="20dp" app:showAsAction="withText|always"/>
+        </menu>
+    </item>
+</menu>

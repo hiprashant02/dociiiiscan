@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="80dp" app:cardBackgroundColor="@color/green_800" app:cardCornerRadius="0dp">
+        <TextView android:textSize="18sp" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/imported_successfully" android:fontFamily="sans-serif"/>
+    </com.google.android.material.card.MaterialCardView>
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="16dp">
+        <TextView android:textSize="14sp" android:padding="4dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/manual_auto_process_desc"/>
+        <RadioGroup android:id="@+id/processing_group" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/manual_processing_btn" android:layout_width="match_parent" android:layout_height="wrap_content" android:checked="true" android:text="@string/manually_recommended"/>
+            <RadioButton android:id="@+id/auto_processing_btn" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/filter_auto"/>
+        </RadioGroup>
+        <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@+id/filter_layout" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:layout_marginBottom="4dp" android:text="@string/select_color_filter"/>
+            <androidx.recyclerview.widget.RecyclerView android:id="@+id/filter_image_recyclerview" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <com.google.android.material.checkbox.MaterialCheckBox android:id="@+id/auto_crop_checkbox" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="@string/auto_crop"/>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

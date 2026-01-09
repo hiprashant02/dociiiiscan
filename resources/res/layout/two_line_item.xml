@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="8dp" android:paddingBottom="8dp" android:layout_width="match_parent" android:layout_height="72dp">
+    <ImageView android:id="@+id/avatar" android:layout_width="40dp" android:layout_height="40dp" android:layout_marginLeft="16dp" android:layout_marginRight="0dp" android:layout_marginStart="16dp" android:layout_marginEnd="0dp"/>
+    <LinearLayout android:gravity="start|center_vertical" android:orientation="vertical" android:paddingLeft="16dp" android:paddingRight="16dp" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:paddingStart="16dp" android:paddingEnd="16dp">
+        <TextView android:textSize="16sp" android:textColor="#000000" android:id="@+id/name" android:layout_width="match_parent" android:layout_height="wrap_content" android:fontFamily="sans-serif" android:textDirection="anyRtl"/>
+        <TextView android:textSize="14sp" android:textColor="#8f8f8f" android:ellipsize="end" android:id="@+id/description" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:fontFamily="sans-serif" android:textDirection="anyRtl"/>
+    </LinearLayout>
+    <ImageView android:id="@+id/icon" android:layout_width="20dp" android:layout_height="20dp" android:layout_marginLeft="0dp" android:layout_marginRight="16dp" android:layout_marginStart="0dp" android:layout_marginEnd="16dp"/>
+</LinearLayout>

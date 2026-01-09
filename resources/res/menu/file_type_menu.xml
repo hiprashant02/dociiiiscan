@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item android:id="@+id/menu_all" android:title="All Docs" android:checkable="true"/>
+        <item android:id="@+id/menu_image" android:title="Image Docs" android:checkable="true"/>
+        <item android:id="@+id/menu_pdf" android:title="PDF" android:checkable="true"/>
+        <item android:id="@+id/menu_doc" android:title="DOC/DOCX" android:checkable="true"/>
+        <item android:id="@+id/menu_xls" android:title="XLS/XLSX" android:checkable="true"/>
+        <item android:id="@+id/menu_txt" android:title="TXT" android:checkable="true"/>
+        <item android:id="@+id/menu_ppt" android:title="PPT/PPTX" android:checkable="true"/>
+        <item android:id="@+id/menu_odt" android:title="ODT" android:checkable="true"/>
+    </group>
+</menu>

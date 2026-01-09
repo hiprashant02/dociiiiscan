@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:id="@+id/seekbar_layout" android:background="@color/black_transparent_75" android:paddingTop="4dp" android:paddingBottom="4dp" android:focusable="true" android:focusableInTouchMode="true" android:visibility="visible" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:animateLayoutChanges="true" android:paddingStart="12dp" android:paddingEnd="12dp">
+    <LinearLayout android:gravity="end" android:orientation="horizontal" android:padding="2dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2dp">
+        <com.mikepenz.iconics.view.IconicsImageView android:id="@+id/reset_icon" android:layout_width="28dp" android:layout_height="28dp" android:layout_marginEnd="12dp" app:iiv_color="@color/white" app:iiv_icon="cmd_cached" app:iiv_padding="2dp" app:iiv_size="28dp"/>
+        <com.mikepenz.iconics.view.IconicsImageView android:id="@+id/close_icon" android:layout_width="28dp" android:layout_height="28dp" android:layout_marginStart="12dp" app:iiv_color="@color/white" app:iiv_icon="cmd_close" app:iiv_padding="6dp" app:iiv_size="28dp"/>
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:textSize="12sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:layout_marginBottom="6dp" android:text="@string/brightness" android:layout_marginStart="4dp"/>
+        <TextView android:textSize="12sp" android:textColor="@color/white" android:id="@+id/b_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:layout_marginBottom="6dp" android:text="0" android:layout_marginStart="6dp"/>
+    </LinearLayout>
+    <SeekBar android:id="@+id/brightness_seekBar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="6dp" android:progressBackgroundTint="?attr/colorSecondary" android:thumbTint="?attr/colorAccent"/>
+    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:textSize="12sp" android:textColor="@color/white" android:id="@+id/contras_txt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8dp" android:text="@string/contrast" android:layout_marginStart="6dp"/>
+        <TextView android:textSize="12sp" android:textColor="@color/white" android:id="@+id/c_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8dp" android:text="0" android:layout_marginStart="6dp"/>
+    </LinearLayout>
+    <SeekBar android:id="@+id/contrast_seekBar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp" android:progressBackgroundTint="?attr/colorSecondary" android:thumbTint="?attr/colorAccent"/>
+</LinearLayout>

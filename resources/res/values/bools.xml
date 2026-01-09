@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="abc_action_bar_embed_tabs">true</bool>
+    <bool name="abc_config_actionMenuItemAllCaps">true</bool>
+    <bool name="auto_ocr_recognize_text_visibility_dv">true</bool>
+    <bool name="auto_save_to_gallery_visibility_dv">false</bool>
+    <bool name="camera_as_home_screen_visibility_dv">false</bool>
+    <bool name="camera_auto_capture_dv">false</bool>
+    <bool name="camera_sound_visibility_dv">false</bool>
+    <bool name="config_materialPreferenceIconSpaceReserved">false</bool>
+    <bool name="current_date_visibility_dv">false</bool>
+    <bool name="current_time_visibility_dv">true</bool>
+    <bool name="enable_system_alarm_service_default">false</bool>
+    <bool name="enable_system_foreground_service_default">true</bool>
+    <bool name="enable_system_job_service_default">true</bool>
+    <bool name="favourite_document_visibility_dv">true</bool>
+    <bool name="isTablet">false</bool>
+    <bool name="landscape">false</bool>
+    <bool name="mtrl_btn_textappearance_all_caps">true</bool>
+    <bool name="pdf_header_footer_visibility_dv">false</bool>
+    <bool name="pdf_margin_visibility_dv">false</bool>
+    <bool name="pdf_watermark_visibility_dv">false</bool>
+    <bool name="quick_access_visibility_dv">true</bool>
+    <bool name="search_pdf_visibility_dv">false</bool>
+    <bool name="show_breadcrumb_visibility_dv">true</bool>
+    <bool name="system_camera_visibility_dv">false</bool>
+    <bool name="system_gallery_visibility_dv">false</bool>
+    <bool name="tab_visibility_dv">true</bool>
+    <bool name="tablet_landscape">false</bool>
+    <bool name="tool_shortcut_visibility_dv">true</bool>
+    <bool name="trash_auto_delete_in_30_days_dv">false</bool>
+    <bool name="volume_button_capture_visibility_dv">false</bool>
+    <bool name="workmanager_test_configuration">false</bool>
+    <bool name="zs_request_image_picker_full_screen">true</bool>
+</resources>

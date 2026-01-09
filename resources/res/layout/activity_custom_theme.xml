@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+    <com.google.android.material.appbar.AppBarLayout android:id="@+id/app_bar_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:elevation="6dp">
+        <androidx.appcompat.widget.Toolbar android:theme="@style/AppToolbarStyle" android:id="@+id/toolbar" android:layout_width="match_parent" android:layout_height="?attr/actionBarSize"/>
+    </com.google.android.material.appbar.AppBarLayout>
+    <com.google.android.material.card.MaterialCardView android:id="@+id/tab_parent" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="4dp" android:layout_below="@+id/app_bar_layout" app:cardCornerRadius="0dp" app:cardElevation="6dp">
+        <com.google.android.material.tabs.TabLayout android:id="@+id/tabs" android:layout_width="match_parent" android:layout_height="wrap_content" app:tabGravity="fill" app:tabMode="fixed" app:tabSelectedTextColor="?attr/colorSecondary" app:tabTextAppearance="@android:style/TextAppearance.Widget.TabWidget"/>
+    </com.google.android.material.card.MaterialCardView>
+    <RelativeLayout android:id="@+id/system_theme_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@+id/tab_parent" android:paddingStart="6dp" android:paddingEnd="6dp">
+        <TextView android:textStyle="bold" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/system_theme" android:layout_centerVertical="true" android:layout_marginStart="10dp"/>
+        <androidx.appcompat.widget.SwitchCompat android:id="@+id/system_theme_switch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginEnd="10dp" android:layout_alignParentEnd="true"/>
+    </RelativeLayout>
+    <androidx.viewpager.widget.ViewPager android:id="@+id/viewpager" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@+id/system_theme_layout"/>
+</RelativeLayout>

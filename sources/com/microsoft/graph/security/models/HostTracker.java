@@ -1,0 +1,39 @@
+package com.microsoft.graph.security.models;
+
+import com.google.gson.k;
+import com.microsoft.graph.serializer.g0;
+import java.time.OffsetDateTime;
+import md.a;
+import md.c;
+/* loaded from: classes4.dex */
+public class HostTracker extends Artifact {
+    @a
+    @c(alternate = {"FirstSeenDateTime"}, value = "firstSeenDateTime")
+
+    /* renamed from: d  reason: collision with root package name */
+    public OffsetDateTime f39701d;
+    @a
+    @c(alternate = {"Kind"}, value = "kind")
+
+    /* renamed from: e  reason: collision with root package name */
+    public String f39702e;
+    @a
+    @c(alternate = {"LastSeenDateTime"}, value = "lastSeenDateTime")
+
+    /* renamed from: f  reason: collision with root package name */
+    public OffsetDateTime f39703f;
+    @a
+    @c(alternate = {"Value"}, value = "value")
+
+    /* renamed from: g  reason: collision with root package name */
+    public String f39704g;
+    @a
+    @c(alternate = {"Host"}, value = "host")
+
+    /* renamed from: h  reason: collision with root package name */
+    public Host f39705h;
+
+    @Override // com.microsoft.graph.security.models.Artifact, com.microsoft.graph.models.Entity, com.microsoft.graph.serializer.f0
+    public void d(g0 g0Var, k kVar) {
+    }
+}

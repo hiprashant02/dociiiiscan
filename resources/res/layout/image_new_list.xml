@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/image_new_list" android:layout_width="wrap_content" android:layout_height="wrap_content">
+    <com.google.android.material.card.MaterialCardView android:id="@+id/card_view" android:layout_width="match_parent" android:layout_height="130dp" android:layout_margin="3dp" app:strokeColor="?attr/primaryDividerColor" app:strokeWidth="1dp">
+        <ImageView android:id="@+id/image" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent" android:foreground="?android:attr/selectableItemBackground" android:scaleType="centerCrop" android:contentDescription="@string/gallery_image"/>
+        <View android:id="@+id/image_selected" android:background="@color/black_30" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop"/>
+        <RelativeLayout android:gravity="top" android:layout_gravity="end|top" android:id="@+id/top_view" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:id="@+id/unselect_img" android:background="@drawable/circle_shape_unselected" android:layout_width="22dp" android:layout_height="22dp" android:layout_margin="5dp" android:layout_alignParentStart="true"/>
+            <TextView android:textColor="@color/white" android:gravity="center" android:id="@+id/select_img" android:background="@drawable/circle_sold" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="22dp" android:layout_margin="5dp" android:minWidth="22dp" android:paddingStart="4dp" android:paddingEnd="4dp"/>
+        </RelativeLayout>
+        <RelativeLayout android:gravity="bottom" android:layout_gravity="bottom" android:id="@+id/image_expend_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+            <com.mikepenz.iconics.view.IconicsImageView android:id="@+id/open_img" android:background="@drawable/circle_shape_unselected" android:padding="4dp" android:layout_width="22dp" android:layout_height="22dp" android:layout_marginTop="5dp" android:layout_marginBottom="5dp" android:layout_marginStart="5dp" android:layout_marginEnd="5dp" android:layout_alignParentStart="true" app:iiv_size="24dp"/>
+        </RelativeLayout>
+    </com.google.android.material.card.MaterialCardView>
+</RelativeLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:id="@+id/radio_button_parent_box" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="20dp">
+    <LinearLayout android:orientation="vertical" android:id="@+id/radio_button_box" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="8dp">
+        <RadioGroup android:id="@+id/radio_button_group" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.google.android.material.radiobutton.MaterialRadioButton android:id="@+id/save_selected_part" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/save_selected"/>
+            <com.google.android.material.radiobutton.MaterialRadioButton android:id="@+id/save_all_part" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/save_all"/>
+        </RadioGroup>
+    </LinearLayout>
+</LinearLayout>

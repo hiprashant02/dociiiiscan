@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@+id/top_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16dp">
+        <TextView android:id="@+id/path_txt" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_margin="4dp" android:text="@string/file_store_path" android:layout_weight="1"/>
+        <com.mikepenz.iconics.view.IconicsImageView android:id="@+id/select_img" android:background="?attr/selectableItemBackgroundBorderless" android:layout_width="32dp" android:layout_height="32dp" app:iiv_color="@color/colorPrimaryDark" app:iiv_icon="cmd_pencil_circle_outline" app:iiv_padding="2dp"/>
+    </LinearLayout>
+    <com.google.android.material.textfield.TextInputLayout android:id="@+id/layout_for_name" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <com.google.android.material.textfield.TextInputEditText android:id="@+id/name_ed" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/name" android:inputType="text"/>
+    </com.google.android.material.textfield.TextInputLayout>
+</LinearLayout>

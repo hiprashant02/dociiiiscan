@@ -1,0 +1,23 @@
+package com.cv.lufick.qrgenratorpro.create_qr_activity.create_qr_type;
+
+import android.view.View;
+/* compiled from: R8$$SyntheticClass */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class c0 implements View.OnFocusChangeListener {
+
+    /* renamed from: a  reason: collision with root package name */
+    public final /* synthetic */ CreateTextQRCodeLayout f15340a;
+
+    /* renamed from: b  reason: collision with root package name */
+    public final /* synthetic */ View f15341b;
+
+    public /* synthetic */ c0(CreateTextQRCodeLayout createTextQRCodeLayout, View view) {
+        this.f15340a = createTextQRCodeLayout;
+        this.f15341b = view;
+    }
+
+    @Override // android.view.View.OnFocusChangeListener
+    public final void onFocusChange(View view, boolean z10) {
+        this.f15340a.lambda$addListenerToViews$1(this.f15341b, view, z10);
+    }
+}

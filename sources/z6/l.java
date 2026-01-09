@@ -1,0 +1,57 @@
+package z6;
+
+import android.opengl.GLES20;
+import com.cv.lufick.common.helper.w4;
+import com.ironsource.b9;
+/* compiled from: FullBlendDocumentScriptP.java */
+/* loaded from: classes2.dex */
+abstract class l extends d7.e {
+
+    /* renamed from: m  reason: collision with root package name */
+    private int f55780m;
+
+    /* renamed from: n  reason: collision with root package name */
+    private int f55781n;
+
+    /* renamed from: o  reason: collision with root package name */
+    private int f55782o;
+
+    /* renamed from: p  reason: collision with root package name */
+    private int f55783p;
+
+    public l() {
+        super(new c7.e(w4.D("YXR0cmlidXRlIHZlYzQgYV9Qb3M7DQphdHRyaWJ1dGUgdmVjNCBhX3RDb29yZDsNCg0KdmFyeWluZyBtZWRpdW1wIHZlYzIgdkNvb3JkOw0KDQp2b2lkIG1haW4oKSB7DQogICAgZ2xfUG9zaXRpb24gPSBhX1BvczsNCiAgICB2Q29vcmQgPSBhX3RDb29yZC54eTsNCn0NCg==")), new c7.c(w4.D("cHJlY2lzaW9uIGhpZ2hwIGZsb2F0Ow0KDQp2YXJ5aW5nIHZlYzIgdkNvb3JkOw0KLy92YXJ5aW5nIHZlYzIgdkJnQ29vcmQ7DQoNCnVuaWZvcm0gc2FtcGxlcjJEIGJnOw0KdW5pZm9ybSBzYW1wbGVyMkQgZm9yZWdyb3VuZDsNCg0KdW5pZm9ybSBmbG9hdCBvcGFjaXR5X2lucHV0Ow0KdW5pZm9ybSBpbnQgbW9kZTsNCmNvbnN0IGZsb2F0IEZBQ1RPUiA9IDAuMDAwMDAyOw0KDQoNCi8vLS0tLS0tLS0tLS0tLS0tLS0tLS0gYmxlbmRNdWx0aXBseSBCbGVuZCBNb2RlIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tDQp2ZWMzIGJsZW5kTXVsdGlwbHkodmVjMyBiYXNlLCB2ZWMzIGJsZW5kKSB7DQoJcmV0dXJuIGJhc2UqYmxlbmQ7DQp9DQoNCnZlYzMgYmxlbmRNdWx0aXBseSh2ZWMzIGJhc2UsIHZlYzMgYmxlbmQsIGZsb2F0IG9wYWNpdHkpIHsNCglyZXR1cm4gKGJsZW5kTXVsdGlwbHkoYmFzZSwgYmxlbmQpICogb3BhY2l0eSArIGJhc2UgKiAoMS4wIC0gb3BhY2l0eSkpOw0KfQ0KLy8tLS0tLS0tLS0tLS0tLS0tLS0tLSBibGVuZFNjcmVlbiBCbGVuZCBNb2RlIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tDQpmbG9hdCBibGVuZFNjcmVlbihmbG9hdCBiYXNlLCBmbG9hdCBibGVuZCkgew0KCXJldHVybiAxLjAtKCgxLjAtYmFzZSkqKDEuMC1ibGVuZCkpOw0KfQ0KDQp2ZWMzIGJsZW5kU2NyZWVuKHZlYzMgYmFzZSwgdmVjMyBibGVuZCkgew0KCXJldHVybiB2ZWMzKGJsZW5kU2NyZWVuKGJhc2UucixibGVuZC5yKSxibGVuZFNjcmVlbihiYXNlLmcsYmxlbmQuZyksYmxlbmRTY3JlZW4oYmFzZS5iLGJsZW5kLmIpKTsNCn0NCg0KdmVjMyBibGVuZFNjcmVlbih2ZWMzIGJhc2UsIHZlYzMgYmxlbmQsIGZsb2F0IG9wYWNpdHkpIHsNCglyZXR1cm4gKGJsZW5kU2NyZWVuKGJhc2UsIGJsZW5kKSAqIG9wYWNpdHkgKyBiYXNlICogKDEuMCAtIG9wYWNpdHkpKTsNCn0NCg0KDQoNCg0KdmVjMyBibGVuZE1vZGUoIGludCBtb2RlLCB2ZWMzIGJhc2UsIHZlYzMgYmxlbmQsIGZsb2F0IG9wYWNpdHlfaW5wdXQgKXsNCiAgICBpZiggZmFsc2UgKXsNCg0KICAgIH0NCiAgICAvKmlmKCBtb2RlID09IDEgKXsNCiAgICAJcmV0dXJuIGJsZW5kQWRkKCBiYXNlLCBibGVuZCwgb3BhY2l0eV9pbnB1dCApOw0KICAgIH1lbHNlIGlmKCBtb2RlID09IDIgKXsNCiAgICAJcmV0dXJuIGJsZW5kQXZlcmFnZSggYmFzZSwgYmxlbmQsIG9wYWNpdHlfaW5wdXQgKTsNCiAgICB9ZWxzZSBpZiggbW9kZSA9PSAzICl7DQogICAgCXJldHVybiBibGVuZENvbG9yQnVybiggYmFzZSwgYmxlbmQsIG9wYWNpdHlfaW5wdXQgKTsNCiAgICB9ZWxzZSBpZiggbW9kZSA9PSA0ICl7DQogICAgCXJldHVybiBibGVuZENvbG9yRG9kZ2UoIGJhc2UsIGJsZW5kLCBvcGFjaXR5X2lucHV0ICk7DQogICAgfWVsc2UgaWYoIG1vZGUgPT0gNSApew0KICAgIAlyZXR1cm4gYmxlbmREYXJrZW4oIGJhc2UsIGJsZW5kLCBvcGFjaXR5X2lucHV0ICk7DQogICAgfWVsc2UgaWYoIG1vZGUgPT0gNiApew0KICAgIAlyZXR1cm4gYmxlbmREaWZmZXJlbmNlKCBiYXNlLCBibGVuZCwgb3BhY2l0eV9pbnB1dCApOw0KICAgIH1lbHNlIGlmKCBtb2RlID09IDcgKXsNCiAgICAJcmV0dXJuIGJsZW5kRXhjbHVzaW9uKCBiYXNlLCBibGVuZCwgb3BhY2l0eV9pbnB1dCApOw0KICAgIH1lbHNlIGlmKCBtb2RlID09IDggKXsNCiAgICAJcmV0dXJuIGJsZW5kR2xvdyggYmFzZSwgYmxlbmQsIG9wYWNpdHlfaW5wdXQgKTsNCiAgICB9ZWxzZSBpZiggbW9kZSA9PSA5ICl7DQogICAgCXJldHVybiBibGVuZEhhcmRMaWdodCggYmFzZSwgYmxlbmQsIG9wYWNpdHlfaW5wdXQgKTsNCiAgICB9ZWxzZSBpZiggbW9kZSA9PSAxMCApew0KICAgIAlyZXR1cm4gYmxlbmRIYXJkTWl4KCBiYXNlLCBibGVuZCwgb3BhY2l0eV9pbnB1dCApOw0KICAgIH1lbHNlIGlmKCBtb2RlID09IDExICl7DQogICAgCXJldHVybiBibGVuZExpZ2h0ZW4oIGJhc2UsIGJsZW5kLCBvcGFjaXR5X2lucHV0ICk7DQogICAgfWVsc2UgaWYoIG1vZGUgPT0gMTIgKXsNCiAgICAJcmV0dXJuIGJsZW5kTGluZWFyQnVybiggYmFzZSwgYmxlbmQsIG9wYWNpdHlfaW5wdXQgKTsNCiAgICB9ZWxzZSBpZiggbW9kZSA9PSAxMyApew0KICAgIAlyZXR1cm4gYmxlbmRMaW5lYXJEb2RnZSggYmFzZSwgYmxlbmQsIG9wYWNpdHlfaW5wdXQgKTsNCiAgICB9ZWxzZSBpZiggbW9kZSA9PSAxNCApew0KICAgIAlyZXR1cm4gYmxlbmRMaW5lYXJMaWdodCggYmFzZSwgYmxlbmQsIG9wYWNpdHlfaW5wdXQgKTsNCiAgICB9Ki9lbHNlIGlmKCBtb2RlID09IDE1ICl7DQogICAgCXJldHVybiBibGVuZE11bHRpcGx5KCBiYXNlLCBibGVuZCwgb3BhY2l0eV9pbnB1dCApOw0KICAgIH0vKmVsc2UgaWYoIG1vZGUgPT0gMTYgKXsNCiAgICAJcmV0dXJuIGJsZW5kTmVnYXRpb24oIGJhc2UsIGJsZW5kLCBvcGFjaXR5X2lucHV0ICk7DQogICAgfWVsc2UgaWYoIG1vZGUgPT0gMTcgKXsNCiAgICAJcmV0dXJuIGJsZW5kTm9ybWFsKCBiYXNlLCBibGVuZCwgb3BhY2l0eV9pbnB1dCApOw0KICAgIH1lbHNlIGlmKCBtb2RlID09IDE4ICl7DQogICAgCXJldHVybiBibGVuZE92ZXJsYXkoIGJhc2UsIGJsZW5kLCBvcGFjaXR5X2lucHV0ICk7DQogICAgfWVsc2UgaWYoIG1vZGUgPT0gMTkgKXsNCiAgICAJcmV0dXJuIGJsZW5kUGhvZW5peCggYmFzZSwgYmxlbmQsIG9wYWNpdHlfaW5wdXQgKTsNCiAgICB9ZWxzZSBpZiggbW9kZSA9PSAyMCApew0KICAgIAlyZXR1cm4gYmxlbmRQaW5MaWdodCggYmFzZSwgYmxlbmQsIG9wYWNpdHlfaW5wdXQgKTsNCiAgICB9ZWxzZSBpZiggbW9kZSA9PSAyMSApew0KICAgIAlyZXR1cm4gYmxlbmRSZWZsZWN0KCBiYXNlLCBibGVuZCwgb3BhY2l0eV9pbnB1dCApOw0KICAgIH0qL2Vsc2UgaWYoIG1vZGUgPT0gMjIgKXsNCiAgICAJcmV0dXJuIGJsZW5kU2NyZWVuKCBiYXNlLCBibGVuZCwgb3BhY2l0eV9pbnB1dCApOw0KICAgIH0vKmVsc2UgaWYoIG1vZGUgPT0gMjMgKXsNCiAgICAJcmV0dXJuIGJsZW5kU29mdExpZ2h0KCBiYXNlLCBibGVuZCwgb3BhY2l0eV9pbnB1dCApOw0KICAgIH1lbHNlIGlmKCBtb2RlID09IDI0ICl7DQogICAgCXJldHVybiBibGVuZFN1YnRyYWN0KCBiYXNlLCBibGVuZCwgb3BhY2l0eV9pbnB1dCApOw0KICAgIH1lbHNlIGlmKCBtb2RlID09IDI1ICl7DQogICAgCXJldHVybiBibGVuZFZpdmlkTGlnaHQoIGJhc2UsIGJsZW5kLCBvcGFjaXR5X2lucHV0ICk7DQogICAgfSovDQogICAgcmV0dXJuIGJhc2U7DQp9DQoNCg0KDQoNCg0KLy8tLS0tLS0tLS0tLS0tLS0tLS0tLSBNYWluIFN0YXJ0IEhlcmUgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQ0Kdm9pZCBtYWluKCkgew0KDQogIHZlYzQgYmdDb2xvciA9IHRleHR1cmUyRChiZywgdkNvb3JkKTsNCiAgdmVjNCBmZ0NvbG9yID0gdGV4dHVyZTJEKGZvcmVncm91bmQsIHZDb29yZCk7DQoNCiAgYmdDb2xvci5yZ2IgLz0gbWF4KGJnQ29sb3IuYSwgRkFDVE9SKTsNCiAgZmdDb2xvci5yZ2IgLz0gbWF4KGZnQ29sb3IuYSwgRkFDVE9SKTsNCg0KICB2ZWMzIGNvbG9yID0gYmxlbmRNb2RlKG1vZGUsYmdDb2xvci5yZ2IsIGZnQ29sb3IucmdiLCBvcGFjaXR5X2lucHV0KTsNCiAgZ2xfRnJhZ0NvbG9yID0gdmVjNChjb2xvciwgMS4wKTsNCn0NCg0KDQo=")));
+        this.f55780m = -1;
+        this.f55781n = -1;
+        this.f55782o = -1;
+        this.f55783p = -1;
+    }
+
+    public void q(x6.a aVar) {
+        if (this.f55782o == -1) {
+            this.f55782o = k("bg");
+        }
+        aVar.h(this.f55782o, 33985);
+    }
+
+    public void r(x6.a aVar) {
+        if (this.f55780m == -1) {
+            this.f55780m = k("foreground");
+        }
+        aVar.h(this.f55780m, 33984);
+    }
+
+    public void s(int i10) {
+        if (this.f55781n == -1) {
+            this.f55781n = k(b9.a.f23519t);
+        }
+        GLES20.glUniform1i(this.f55781n, i10);
+    }
+
+    public void t(float f10) {
+        if (this.f55783p == -1) {
+            this.f55783p = k("opacity_input");
+        }
+        GLES20.glUniform1f(this.f55783p, f10);
+    }
+}

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/select_all" android:title="@string/select_all" app:ico_color="?attr/iconColorSecondary" app:ico_icon="cmd_check_all" app:ico_size="22dp" app:showAsAction="always"/>
+    <item android:id="@+id/delete_all_menu" android:title="@string/delete" app:ico_color="?attr/iconColorSecondary" app:ico_icon="cmd_delete" app:ico_size="18dp" app:showAsAction="always"/>
+    <item android:id="@+id/dots_more_items" android:title="@string/more" app:ico_color="?attr/iconColorSecondary" app:ico_icon="cmd_dots_vertical" app:ico_size="18dp" app:showAsAction="always">
+        <menu>
+            <item android:id="@+id/view_doc" android:title="@string/view" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_book_open_variant" app:ico_padding="4dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+            <item android:id="@+id/pdf_options" android:title="@string/pdf_tools" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_tools" app:ico_padding="4dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+            <item android:id="@+id/share_pdf" android:title="@string/share" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_share_variant" app:ico_padding="4dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+            <item android:id="@+id/save_section" android:title="@string/save" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_content_save_all_outline" app:ico_padding="4dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+            <item android:id="@+id/send_to_me_item" android:title="@string/send_me" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_email" app:ico_padding="4dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+            <item android:id="@+id/move" android:title="@string/move" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_cursor_move" app:ico_padding="4dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+            <item android:id="@+id/copy_files" android:title="@string/copy_text" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_content_copy" app:ico_padding="4dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+            <item android:id="@+id/merge_pdf" android:title="@string/merge_and_share" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_call_merge" app:ico_padding="4dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+            <item android:id="@+id/delete" android:title="@string/delete" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_delete" app:ico_padding="4dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+        </menu>
+    </item>
+</menu>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:background="?attr/selectableItemBackgroundBorderless" android:paddingLeft="4dp" android:paddingRight="4dp" android:layout_width="78dp" android:layout_height="match_parent" android:paddingHorizontal="4dp">
+    <View android:id="@+id/selected_view" android:background="?attr/colorSecondary" android:visibility="gone" android:layout_width="match_parent" android:layout_height="5dp"/>
+    <androidx.cardview.widget.CardView android:id="@+id/new_ui_indicator" android:visibility="gone" android:layout_width="8dp" android:layout_height="8dp" android:layout_marginTop="8dp" android:layout_marginEnd="8dp" android:layout_alignParentEnd="true" app:cardBackgroundColor="@color/red_500" app:cardCornerRadius="4dp" app:cardElevation="0dp"/>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/contentHolder" android:paddingLeft="0.5dp" android:paddingRight="0.5dp" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerInParent="true">
+        <com.mikepenz.iconics.view.IconicsImageView android:id="@+id/image" android:layout_width="@dimen/imageview_width" android:layout_height="@dimen/imageview_height" app:iiv_icon="?attr/iconColorPrimary" style="@style/ToolStyle.IconStyle"/>
+        <TextView android:ellipsize="marquee" android:id="@+id/label" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/orientation" android:singleLine="true" android:marqueeRepeatLimit="1" style="@style/ToolStyle.LabelStyle"/>
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/bottom_list_item_layout" android:layout_width="85dp" android:layout_height="match_parent" android:layout_marginLeft="0.5dp" android:layout_marginRight="0.5dp">
+    <androidx.cardview.widget.CardView android:id="@+id/new_ui_indicator" android:visibility="gone" android:layout_width="8dp" android:layout_height="8dp" android:layout_marginTop="8dp" android:layout_marginEnd="12dp" android:layout_alignParentEnd="true" app:cardBackgroundColor="@color/red_500" app:cardCornerRadius="4dp" app:cardElevation="0dp"/>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/contentHolder" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerInParent="true">
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:id="@+id/image" android:layout_width="@dimen/imageview_width" android:layout_height="@dimen/imageview_height" style="@style/ToolStyle.IconStyle"/>
+        </RelativeLayout>
+        <TextView android:id="@+id/label" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/orientation" style="@style/ToolStyle.LabelStyle"/>
+    </LinearLayout>
+</RelativeLayout>

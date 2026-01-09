@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/parent_card_view1" android:layout_width="match_parent" android:layout_height="80dp" android:layout_margin="8dp" app:cardElevation="1dp" app:strokeColor="?attr/primaryDividerColor" app:strokeWidth="1dp">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:padding="8dp" android:layout_width="match_parent" android:layout_height="match_parent" android:baselineAligned="false" android:weightSum="10">
+            <LinearLayout android:orientation="vertical" android:padding="4dp" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="6">
+                <TextView android:textSize="15sp" android:gravity="center" android:id="@+id/no_aspect_ratio" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/no_aspect_ratio"/>
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:padding="4dp" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="4">
+                <RelativeLayout android:gravity="center" android:id="@+id/size_box_layout" android:background="@drawable/passport_photo_item_border" android:layout_width="39dp" android:layout_height="26dp">
+                    <com.mikepenz.iconics.view.IconicsImageView android:id="@+id/full_crop_img1" android:focusable="false" android:clickable="false" android:layout_width="match_parent" android:layout_height="match_parent" app:iiv_color="?android:attr/textColorPrimary" app:iiv_icon="cmd_cancel" app:iiv_padding="4dp"/>
+                </RelativeLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </RelativeLayout>
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:sign="http://schemas.android.com/apk/res-auto" android:id="@+id/sign_root_layout" android:background="?attr/primaryCardBGColor" android:layout_width="match_parent" android:layout_height="match_parent">
+    <include android:id="@+id/signature_modes_layout" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@+id/save_cancel_button_layout" layout="@layout/inflate_signature_layout"/>
+    <include android:id="@+id/save_cancel_button_layout" android:layout_width="match_parent" android:layout_height="50dp" android:layout_alignParentBottom="true" layout="@layout/ps_title_bar"/>
+</RelativeLayout>

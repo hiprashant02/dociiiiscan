@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:id="@+id/signsture_image_layout" android:layout_width="150dp" android:layout_height="150dp" android:layout_margin="10dp">
+    <com.google.android.material.card.MaterialCardView android:id="@+id/signature__image_cardview" android:layout_width="match_parent" android:layout_height="match_parent" app:strokeColor="@color/md_grey_500" app:strokeWidth="8dp">
+        <RelativeLayout android:orientation="vertical" android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent">
+            <ImageView android:id="@+id/signature_image" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="8dp" android:scaleType="fitCenter"/>
+            <ImageView android:id="@+id/signatue_menu" android:layout_width="16dp" android:layout_height="16dp" android:layout_margin="12dp" android:layout_alignParentRight="true" android:layout_alignParentEnd="true"/>
+            <FrameLayout android:id="@+id/overlay" android:background="@color/black" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="8dp" android:alpha="0.3" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0"/>
+            <com.mikepenz.iconics.view.IconicsImageView android:id="@+id/pro_signature" android:layout_width="16dp" android:layout_height="16dp" android:layout_margin="12dp" app:iiv_color="@color/amber_500" app:iiv_icon="cmd_crown" app:iiv_size="24dp"/>
+            <ImageView android:id="@+id/sign_selected" android:layout_width="40dp" android:layout_height="40dp" android:layout_centerInParent="true"/>
+        </RelativeLayout>
+    </com.google.android.material.card.MaterialCardView>
+</RelativeLayout>

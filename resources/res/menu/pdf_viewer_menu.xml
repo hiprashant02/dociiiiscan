@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/search_bar" android:title="@string/search" app:ico_color="?attr/iconColorSecondary" app:ico_icon="cmd_magnify" app:ico_size="22dp" app:showAsAction="always"/>
+    <item android:id="@+id/help" android:title="@string/help" app:ico_color="?attr/iconColorSecondary" app:ico_icon="cmd_help_circle" app:ico_padding="3dp" app:ico_size="24dp" app:showAsAction="ifRoom"/>
+</menu>

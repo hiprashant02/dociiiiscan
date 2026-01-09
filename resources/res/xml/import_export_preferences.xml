@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:title="@string/export_and_import">
+        <Preference android:title="@string/export_documents" android:key="backup_data" android:summary="@string/click_here_to_export_documents_to_storage_zip"/>
+        <Preference android:title="@string/import_documents" android:key="restore_data" android:summary="@string/click_here_to_restore_data"/>
+        <Preference android:title="@string/import_from_other_app" android:key="import_other_app"/>
+        <Preference android:title="@string/export_all_files" android:key="export_pdf_files" android:summary="@string/save_documents_to_internal_storage"/>
+    </PreferenceCategory>
+</PreferenceScreen>

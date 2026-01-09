@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/facebook_banner_parent_layout" android:padding="4dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/container_bg_layout" android:background="@color/cyan_500" android:paddingTop="8dp" android:paddingBottom="8dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="8dp">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <FrameLayout android:id="@+id/button_layout_insta" android:background="?attr/selectableItemBackground" android:focusable="true" android:clickable="true" android:layout_width="80dp" android:layout_height="24dp">
+                <TextView android:textSize="10sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center_vertical" android:background="@drawable/instagram_like_btn_shape" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/follow" android:textAllCaps="true" android:layout_marginStart="12dp"/>
+                <com.google.android.material.card.MaterialCardView android:focusable="true" android:clickable="true" android:layout_width="24dp" android:layout_height="24dp" android:foreground="?attr/selectableItemBackground" app:cardBackgroundColor="@color/prem_orange" app:cardCornerRadius="12dp" app:strokeColor="@color/prem_orange" app:strokeWidth="1dp">
+                    <com.mikepenz.iconics.view.IconicsImageView android:layout_gravity="center" android:id="@+id/insta_btn" android:layout_width="16dp" android:layout_height="16dp"/>
+                </com.google.android.material.card.MaterialCardView>
+            </FrameLayout>
+            <TextView android:textSize="12sp" android:textColor="@color/white" android:gravity="center" android:id="@+id/first_heading_facebook" android:paddingLeft="8dp" android:paddingRight="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/follow_us_on_social_media" android:fontFamily="sans-serif-medium" android:textAlignment="center" android:paddingHorizontal="8dp"/>
+            <FrameLayout android:id="@+id/button_layout_facebook" android:background="?attr/selectableItemBackground" android:focusable="true" android:clickable="true" android:layout_width="80dp" android:layout_height="24dp" app:layout_constraintBottom_toBottomOf="@+id/frameLayout1" app:layout_constraintStart_toEndOf="@+id/frameLayout1" app:layout_constraintTop_toTopOf="@+id/frameLayout1" app:layout_constraintVertical_bias="0.513">
+                <TextView android:textSize="10sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center_vertical" android:background="@drawable/facebook_like_btn_shape" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/like" android:textAllCaps="true" android:layout_marginStart="12dp"/>
+                <com.google.android.material.card.MaterialCardView android:focusable="true" android:clickable="true" android:layout_width="24dp" android:layout_height="24dp" android:foreground="?attr/selectableItemBackground" app:cardBackgroundColor="#3c57a0" app:cardCornerRadius="12dp" app:strokeColor="#3c57a0" app:strokeWidth="1dp">
+                    <com.mikepenz.iconics.view.IconicsImageView android:layout_gravity="center" android:id="@+id/fb_btn" android:layout_width="16dp" android:layout_height="16dp"/>
+                </com.google.android.material.card.MaterialCardView>
+            </FrameLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <com.mikepenz.iconics.view.IconicsImageView android:layout_gravity="end" android:id="@+id/close_img" android:padding="4dp" android:layout_width="24dp" android:layout_height="24dp" android:layout_alignParentRight="true" app:iiv_color="@color/white" app:iiv_icon="cmd_close_circle" app:iiv_size="20dp"/>
+</RelativeLayout>

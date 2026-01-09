@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/v_mode_rv" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <LinearLayout android:orientation="horizontal" android:id="@+id/night_mode_parent_layout" android:background="?attr/selectableItemBackground" android:focusable="false" android:clickable="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:layout_marginBottom="4dp">
+        <com.mikepenz.iconics.view.IconicsImageView android:layout_gravity="center" android:id="@+id/night_mode_image" android:layout_width="36dp" android:layout_height="36dp" android:layout_marginEnd="8dp" app:iiv_icon="cmd_theme_light_dark" app:iiv_padding="7dp"/>
+        <RelativeLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3">
+            <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="4dp" android:layout_alignParentStart="true">
+                <TextView android:textSize="16sp" android:textColor="@color/black" android:id="@+id/night_mode_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/night_mode"/>
+                <TextView android:textSize="11sp" android:textColor="@color/black" android:id="@+id/night_mode_sub_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/enable_to_reduce_eye_strain" android:layout_marginEnd="58dp"/>
+            </LinearLayout>
+            <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/night_mode_switch" android:padding="4dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        </RelativeLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@+id/eye_comfort_mode_parent_layout" android:background="?attr/selectableItemBackground" android:focusable="false" android:clickable="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:layout_marginBottom="4dp">
+        <com.mikepenz.iconics.view.IconicsImageView android:layout_gravity="center" android:id="@+id/eye_comfort_mode_image" android:layout_width="36dp" android:layout_height="36dp" android:layout_marginEnd="8dp" app:iiv_icon="cmd_eye_outline" app:iiv_padding="7dp"/>
+        <RelativeLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3">
+            <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="4dp" android:layout_alignParentStart="true">
+                <TextView android:textSize="16sp" android:textColor="@color/black" android:id="@+id/eye_comfort_mode_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/eye_comfort"/>
+                <TextView android:textSize="11sp" android:textColor="@color/black" android:id="@+id/eye_comfort_mode_sub_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/eye_comfort_sub_text" android:layout_marginEnd="58dp"/>
+            </LinearLayout>
+            <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/eye_comfort_mode_switch" android:padding="4dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        </RelativeLayout>
+    </LinearLayout>
+    <LinearLayout android:background="@color/gray_lite_color" android:layout_width="match_parent" android:layout_height="2dp" android:layout_marginTop="8dp" android:layout_marginBottom="8dp"/>
+    <TextView android:textSize="20sp" android:id="@+id/ocr_heading" android:paddingBottom="12dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/ocr_options"/>
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/ocr_options_rv" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+</LinearLayout>

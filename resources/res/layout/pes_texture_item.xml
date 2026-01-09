@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:focusable="true" android:clickable="true" android:layout_width="@dimen/texture_width" android:layout_height="@dimen/texture_width" android:layout_marginLeft="3dp" android:layout_marginTop="5dp" android:layout_marginRight="3dp" android:foreground="?attr/selectableItemBackgroundBorderless">
+    <ImageView android:id="@+id/image" android:layout_width="match_parent" android:layout_height="match_parent" style="@style/ToolStyle.IconStyle"/>
+    <RelativeLayout android:background="@drawable/spe_filter_selection_bg" android:layout_width="@dimen/texture_width" android:layout_height="match_parent"/>
+</RelativeLayout>

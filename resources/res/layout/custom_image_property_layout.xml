@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:background="?attr/selectableItemBackgroundBorderless" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.google.android.material.card.MaterialCardView android:id="@+id/card_view" android:layout_width="100dp" android:layout_height="100dp" android:layout_margin="16dp" app:cardCornerRadius="8dp" app:cardElevation="4dp" app:strokeColor="@color/grey_400" app:strokeWidth="0.5dp">
+                <ImageView android:id="@+id/property_image" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/default_image" android:scaleType="centerCrop"/>
+            </com.google.android.material.card.MaterialCardView>
+            <TextView android:textSize="16sp" android:id="@+id/file_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10dp" android:layout_marginTop="10dp" android:layout_marginRight="10dp" android:text="@string/name" android:layout_toRightOf="@+id/card_view" android:layout_marginStart="5dp" android:layout_marginEnd="10dp" android:layout_toEndOf="@+id/card_view"/>
+            <TextView android:textSize="13sp" android:id="@+id/image_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10dp" android:layout_marginTop="2dp" android:layout_marginRight="10dp" android:text="@string/app_name" android:layout_toRightOf="@+id/card_view" android:layout_below="@+id/file_name" android:layout_marginStart="5dp" android:layout_marginEnd="10dp" android:layout_toEndOf="@+id/card_view"/>
+        </RelativeLayout>
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="8dp" android:layout_marginTop="4dp" android:layout_marginRight="8dp">
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:layout_marginBottom="10dp">
+                <TextView android:textSize="15sp" android:gravity="left" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="5dp" android:text="@string/image_path" android:layout_weight="0.5" android:layout_marginStart="5dp"/>
+                <TextView android:id="@+id/image_path" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="0.5"/>
+            </LinearLayout>
+            <View android:background="@color/black_30" android:layout_width="match_parent" android:layout_height="0.3dp" android:layout_marginBottom="10dp"/>
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10dp">
+                <TextView android:textSize="15sp" android:gravity="left" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="5dp" android:text="@string/created_date" android:layout_weight="0.5" android:layout_marginStart="5dp"/>
+                <TextView android:id="@+id/created_date" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="0.5"/>
+            </LinearLayout>
+            <View android:background="@color/black_30" android:layout_width="match_parent" android:layout_height="0.3dp" android:layout_marginBottom="10dp"/>
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10dp">
+                <TextView android:textSize="15sp" android:gravity="left" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="5dp" android:text="@string/size" android:layout_weight="0.5" android:layout_marginStart="5dp"/>
+                <TextView android:id="@+id/size" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="0.5"/>
+            </LinearLayout>
+            <View android:background="@color/black_30" android:layout_width="match_parent" android:layout_height="0.3dp" android:layout_marginBottom="10dp"/>
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10dp">
+                <TextView android:textSize="15sp" android:gravity="left" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="5dp" android:text="@string/type" android:layout_weight="0.5" android:layout_marginStart="5dp"/>
+                <TextView android:id="@+id/file_type" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="0.5"/>
+            </LinearLayout>
+            <View android:background="@color/black_30" android:layout_width="match_parent" android:layout_height="0.3dp" android:layout_marginBottom="10dp"/>
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10dp">
+                <TextView android:textSize="15sp" android:gravity="left" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="5dp" android:text="@string/resolution" android:layout_weight="0.5" android:layout_marginStart="5dp"/>
+                <TextView android:id="@+id/resolution" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="0.5"/>
+            </LinearLayout>
+            <View android:background="@color/black_30" android:layout_width="match_parent" android:layout_height="0.3dp" android:layout_marginBottom="10dp"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

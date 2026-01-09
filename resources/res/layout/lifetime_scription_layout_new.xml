@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:animateLayoutChanges="true">
+    <com.google.android.material.card.MaterialCardView android:id="@+id/lifetime_subscription_card_view" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="8dp" android:foreground="?android:attr/selectableItemBackground" app:cardCornerRadius="12dp">
+        <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:background="@drawable/lifetime_banner_bg" android:paddingLeft="16dp" android:paddingTop="8dp" android:paddingRight="16dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.mikepenz.iconics.view.IconicsImageView android:id="@+id/image" android:layout_width="42dp" android:layout_height="42dp" app:iiv_icon="cmd_crown"/>
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="16sp" android:textColor="@color/white_90" android:id="@+id/text" android:paddingLeft="6dp" android:paddingTop="6dp" android:paddingRight="6dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="4dp" android:text="@string/lifetime_subscription_available" android:fontFamily="sans-serif-medium"/>
+                    <TextView android:textSize="12sp" android:textStyle="italic" android:textColor="@color/white_90" android:paddingLeft="6dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="4dp" android:text="@string/limited_time_offer" android:fontFamily="sans-serif-medium"/>
+                    <TextView android:textSize="12sp" android:textColor="@color/white_90" android:paddingLeft="6dp" android:paddingTop="10dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="4dp" android:text="@string/payment_options_info" android:fontFamily="sans-serif-medium"/>
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:gravity="end" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:layout_marginBottom="8dp">
+                <TextView android:textAppearance="?attr/textAppearanceHeadline6" android:textSize="13sp" android:textColor="@color/white" android:gravity="end" android:id="@+id/close_text" android:background="?android:attr/selectableItemBackground" android:padding="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8dp" android:text="@string/close" android:textAllCaps="true"/>
+                <View android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1"/>
+                <TextView android:textAppearance="?attr/textAppearanceHeadline6" android:textSize="13sp" android:textColor="@color/white" android:gravity="end" android:id="@+id/buy_now_text" android:background="?android:attr/selectableItemBackground" android:padding="8dp" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/buy_now" android:textAllCaps="true"/>
+            </LinearLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</RelativeLayout>

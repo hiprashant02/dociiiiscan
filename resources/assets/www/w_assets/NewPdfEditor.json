@@ -1,0 +1,1215 @@
+{
+    "intro": "this is for testing, to be removed",
+    "line_and_shapes": {
+      "title": "Lines & Shapes",
+      "items": [
+        {
+          "thumbnail": "w_assets/shapes/rectangle.webp",
+          "json": {
+            "path": "RECTANGLE",
+            "scale": 8
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/line.webp",
+          "json": {
+            "path": "LINE",
+            "scale": 8
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/circle.webp",
+          "json": {
+            "path": "CIRCLE",
+            "scale": 8
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/ellipse.webp",
+          "json": {
+            "path": "ELLIPSE",
+            "scale": 8
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/hexagon.webp",
+          "json": {
+            "path": "svgs/hexagon.svg",
+            "scale": 8
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/star.webp",
+          "json": {
+            "path": "svgs/star.svg",
+            "scale": 8
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/triangle.webp",
+          "json": {
+            "path": "svgs/triangle.svg",
+            "scale": 8
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/rhombus.webp",
+          "json": {
+            "path": "svgs/rhombus.svg",
+            "scale": 8
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/pentagon.webp",
+          "json": {
+            "path": "svgs/pentagon.svg",
+            "scale": 8
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/octagon.webp",
+          "json": {
+            "path": "svgs/octagon.svg",
+            "scale": 8
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/heart.webp",
+          "json": {
+            "path": "svgs/heart.svg",
+            "scale": 8
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/message.webp",
+          "json": {
+            "path": "svgs/message.svg",
+            "scale": 8
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/messenger.webp",
+          "json": {
+            "path": "svgs/messenger.svg",
+            "scale": 8
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/decagram.webp",
+          "json": {
+            "path": "svgs/decagram.svg",
+            "scale": 8
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/octagram.webp",
+          "json": {
+            "path": "svgs/octagram.svg",
+            "scale": 8
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/bell.webp",
+          "json": {
+            "path": "svgs/bell.svg",
+            "scale": 8
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/chat.webp",
+          "json": {
+            "path": "svgs/chat.svg",
+            "scale": 8
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/label_variant.webp",
+          "json": {
+            "path": "svgs/label_variant.svg",
+            "scale": 8
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/label.webp",
+          "json": {
+            "path": "svgs/label.svg",
+            "scale": 8
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/lightbulb.webp",
+          "json": {
+            "path": "svgs/lightbulb.svg",
+            "scale": 8
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/lightning_bolt.webp",
+          "json": {
+            "path": "svgs/lightning_bolt.svg",
+            "scale": 8
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/sheild.webp",
+          "json": {
+            "path": "svgs/sheild.svg",
+            "scale": 8
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/star_four_points.webp",
+          "json": {
+            "path": "svgs/star_four_points.svg",
+            "scale": 8
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/star_three_point.webp",
+          "json": {
+            "path": "svgs/star_three_point.svg",
+            "scale": 8
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/triangle_down.webp",
+          "json": {
+            "path": "svgs/triangle_down.svg",
+            "scale": 8
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/twitter.webp",
+          "json": {
+            "path": "svgs/twitter.svg",
+            "scale": 8
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/unicorn.webp",
+          "json": {
+            "path": "svgs/unicorn.svg",
+            "scale": 8
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/shape_svg_4.webp",
+          "json": {
+            "path": "svgs/shape_4.svg",
+            "scale": 1
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/shape_svg_5.webp",
+          "json": {
+            "path": "svgs/shape_5.svg",
+            "scale": 1
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/shape_svg_6.webp",
+          "json": {
+            "path": "svgs/shape_6.svg",
+            "scale": 1
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/shape_svg_7.webp",
+          "json": {
+            "path": "svgs/shape_7.svg",
+            "scale": 1
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/shape_svg_8.webp",
+          "json": {
+            "path": "svgs/shape_8.svg",
+            "scale": 1
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/shape_svg_9.webp",
+          "json": {
+            "path": "svgs/shape_9.svg",
+            "scale": 1
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/shape_svg_10.webp",
+          "json": {
+            "path": "svgs/shape_10.svg",
+            "scale": 1
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/shape_svg_11.webp",
+          "json": {
+            "path": "svgs/shape_11.svg",
+            "scale": 1
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/shape_svg_12.webp",
+          "json": {
+            "path": "svgs/shape_12.svg",
+            "scale": 1
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/shape_svg_13.webp",
+          "json": {
+            "path": "svgs/shape_13.svg",
+            "scale": 1
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/shape_svg_14.webp",
+          "json": {
+            "path": "svgs/shape_14.svg",
+            "scale": 1
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/shape_svg_15.webp",
+          "json": {
+            "path": "svgs/shape_15.svg",
+            "scale": 1
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/shape_svg_16.webp",
+          "json": {
+            "path": "svgs/shape_16.svg",
+            "scale": 1
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/shape_svg_17.webp",
+          "json": {
+            "path": "svgs/shape_17.svg",
+            "scale": 1
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/shape_svg_18.webp",
+          "json": {
+            "path": "svgs/shape_18.svg",
+            "scale": 1
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/shape_svg_19.webp",
+          "json": {
+            "path": "svgs/shape_19.svg",
+            "scale": 1
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/shape_svg_20.webp",
+          "json": {
+            "path": "svgs/shape_20.svg",
+            "scale": 1
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/shape_svg_21.webp",
+          "json": {
+            "path": "svgs/shape_21.svg",
+            "scale": 1
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/shape_svg_22.webp",
+          "json": {
+            "path": "svgs/shape_22.svg",
+            "scale": 1
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/shape_svg_23.webp",
+          "json": {
+            "path": "svgs/shape_23.svg",
+            "scale": 1
+          }
+        },
+        {
+          "thumbnail": "w_assets/shapes/shape_svg_24.webp",
+          "json": {
+            "path": "svgs/shape_24.svg",
+            "scale": 1
+          }
+        }
+      ]
+    },
+    "graphics": {
+      "title": "Graphics",
+      "items": []
+    },
+    "stickers": {
+      "title": "Stickers",
+      "items": []
+    },
+    "texts": [],
+    "effects": {
+      "style": [
+        {
+          "title": "None",
+          "imgPath": "w_assets/shapes/effects_none.webp",
+          "style": {
+            "fill": "rgba(0, 0, 0, 1)",
+            "stroke": "rgba(0, 0, 0, 1)",
+            "strokeWidth": 0,
+            "textBackgroundColor": "",
+            "clip": null,
+            "fontUrl": "https://fonts.gstatic.com/s/ubuntu/v20/4iCs6KVjbNBYlgo6eAT3v02QFg.ttf",
+            "fontFamily": "Ubuntu",
+            "shadow": null
+          }
+        },
+        {
+          "title": "Shadow",
+          "imgPath": "w_assets/shapes/effects_shadow.webp",
+          "style": {
+            "fill": "rgba(0, 0, 0, 1)",
+            "stroke": "rgba(0, 0, 0, 1)",
+            "strokeWidth": 0,
+            "textBackgroundColor": "",
+            "clip": null,
+            "fontUrl": "https://fonts.gstatic.com/s/trainone/v13/gyB-hwkiNtc6KnxUVjWHOqbZRY7JVQ.ttf",
+            "fontFamily": "Train One",
+            "shadow": {
+              "color": "rgba(0,0,0,0.5)",
+              "blur": 1,
+              "offsetX": 5,
+              "offsetY": 5,
+              "affectStroke": false,
+              "nonScaling": false
+            }
+          }
+        },
+        {
+          "title": "Lift",
+          "imgPath": "w_assets/shapes/effects_lift.webp",
+          "style": {
+            "fill": "rgba(0, 0, 0, 1)",
+            "stroke": "rgba(0, 0, 0, 1)",
+            "strokeWidth": 0,
+            "textBackgroundColor": "",
+            "clip": null,
+            "fontUrl": "https://fonts.gstatic.com/s/nabla/v9/j8_D6-LI0Lvpe7Makz5UhJt9C3uqg_X_75gyGS4jAxsNIjrRNRBUFFR_198.ttf",
+            "fontFamily": "Nabla",
+            "shadow": {
+              "color": "rgba(255, 128, 0, 1)",
+              "blur": 20,
+              "offsetX": 0,
+              "offsetY": -10,
+              "affectStroke": false,
+              "nonScaling": false
+            }
+          }
+        },
+        {
+          "title": "Hollow",
+          "imgPath": "w_assets/shapes/effects_hollow.webp",
+          "style": {
+            "fill": "rgba(0,0,0,0)",
+            "stroke": "rgba(0, 0, 0, 1)",
+            "strokeWidth": 1,
+            "textBackgroundColor": "",
+            "clip": null,
+            "fontUrl": "https://fonts.gstatic.com/s/ubuntu/v20/4iCs6KVjbNBYlgo6eAT3v02QFg.ttf",
+            "fontFamily": "Ubuntu",
+            "shadow": null
+          }
+        },
+        {
+          "title": "Splice",
+          "imgPath": "w_assets/shapes/effects_splice.webp",
+          "style": {
+            "fill": "rgba(0, 0, 0, 1)",
+            "stroke": "rgba(0, 0, 0, 1)",
+            "strokeWidth": 0,
+            "textBackgroundColor": "",
+            "clip": null,
+            "fontUrl": "https://fonts.gstatic.com/s/sigmarone/v16/co3DmWZ8kjZuErj9Ta3dk6Pjp3Di8U0.ttf",
+            "fontFamily": "Sigmar One",
+            "shadow": {
+              "color": "rgba(170, 66, 3, 1)",
+              "blur": 20,
+              "offsetX": 0,
+              "offsetY": 20,
+              "affectStroke": false,
+              "nonScaling": false
+            }
+          }
+        },
+        {
+          "title": "Echo",
+          "imgPath": "w_assets/shapes/effects_echo.webp",
+          "style": {
+            "fill": "rgba(252, 203, 26, 1)",
+            "stroke": "rgba(0, 0, 0, 1)",
+            "strokeWidth": 0,
+            "textBackgroundColor": "",
+            "clip": null,
+            "fontUrl": "https://fonts.gstatic.com/s/josefinsans/v25/Qw3PZQNVED7rKGKxtqIqX5E-AVSJrOCfjY46_DjQXMFrLgTsQV0.ttf",
+            "fontFamily": "Josefin Sans",
+            "shadow": {
+              "color": "rgba(50, 20, 184, 1)",
+              "blur": 2,
+              "offsetX": 3,
+              "offsetY": 5,
+              "affectStroke": false,
+              "nonScaling": false
+            }
+          }
+        },
+        {
+          "title": "Mystic",
+          "imgPath": "w_assets/shapes/effects_mystic.webp",
+          "style": {
+            "fill": "rgba(255, 255, 255, 0.596)",
+            "stroke": "rgba(0, 0, 0, 1)",
+            "strokeWidth": 0,
+            "textBackgroundColor": "",
+            "clip": null,
+            "fontUrl": "https://fonts.gstatic.com/s/bowlbyonesc/v19/DtVlJxerQqQm37tzN3wMug9Pzgj8owhNjuE.ttf",
+            "fontFamily": "Bowlby One SC",
+            "shadow": {
+              "color": "rgba(0, 0, 0, 1)",
+              "blur": 10,
+              "offsetX": 20,
+              "offsetY": 0,
+              "affectStroke": false,
+              "nonScaling": false
+            }
+          }
+        },
+        {
+          "title": "Monoton",
+          "imgPath": "w_assets/shapes/effects_monoton.webp",
+          "style": {
+            "fill": "rgba(255, 0, 0, 1)",
+            "stroke": "rgba(0, 0, 0, 1)",
+            "strokeWidth": 0,
+            "textBackgroundColor": "",
+            "clip": null,
+            "fontUrl": "https://fonts.gstatic.com/s/monoton/v15/5h1aiZUrOngCibe4fkbBQ2S7FU8.ttf",
+            "fontFamily": "Monoton",
+            "shadow": {
+              "color": "rgba(255, 196, 0, 0.5)",
+              "blur": 8,
+              "offsetX": 0,
+              "offsetY": -7,
+              "affectStroke": false,
+              "nonScaling": false
+            }
+          }
+        },
+        {
+          "title": "Radioactive",
+          "imgPath": "w_assets/shapes/effects_radioactive.webp",
+          "style": {
+            "fill": "rgba(97, 214, 43, 1)",
+            "stroke": "rgba(0, 0, 0, 1)",
+            "strokeWidth": 0,
+            "textBackgroundColor": "",
+            "clip": null,
+            "fontUrl": "https://fonts.gstatic.com/s/rampartone/v7/K2F1fZFGl_JSR1tAWNG9R6qgLS76ZHOM.ttf",
+            "fontFamily": "Rampart One",
+            "shadow": {
+              "color": "rgba(87, 255, 9, 0.6)",
+              "blur": 20,
+              "offsetX": -18,
+              "offsetY": -18,
+              "affectStroke": false,
+              "nonScaling": false
+            }
+          }
+        },
+        {
+          "title": "Fancy",
+          "imgPath": "w_assets/shapes/effects_fancy.webp",
+          "style": {
+            "fill": "rgba(255, 255, 255, 1)",
+            "stroke": "rgba(0, 0, 0, 1)",
+            "strokeWidth": 0,
+            "textBackgroundColor": "",
+            "clip": null,
+            "fontUrl": "https://fonts.gstatic.com/s/anton/v23/1Ptgg87LROyAm0K08i4gS7lu.ttf",
+            "fontFamily": "Anton",
+            "shadow": {
+              "color": "rgba(206, 208, 211, 1)",
+              "blur": 20,
+              "offsetX": -15,
+              "offsetY": 5,
+              "affectStroke": false,
+              "nonScaling": false
+            }
+          }
+        },
+        {
+          "title": "Lobster",
+          "imgPath": "w_assets/shapes/effects_lobster.webp",
+          "style": {
+            "fill": "rgba(207, 197, 71, 1)",
+            "stroke": "rgba(0, 0, 0, 1)",
+            "strokeWidth": 0,
+            "textBackgroundColor": "",
+            "clip": null,
+            "fontUrl": "https://fonts.gstatic.com/s/lobster/v28/neILzCirqoswsqX9_oWsMqEzSJQ.ttf",
+            "fontFamily": "Lobster",
+            "shadow": {
+              "color": "rgba(168,158,32,0.8)",
+              "blur": 11,
+              "offsetX": 16,
+              "offsetY": 22,
+              "affectStroke": false,
+              "nonScaling": false
+            }
+          }
+        },
+        {
+          "title": "Glitch",
+          "imgPath": "w_assets/shapes/effects_glitch.webp",
+          "style": {
+            "fill": "rgba(0, 0, 0, 1)",
+            "stroke": "rgba(0, 0, 0, 1)",
+            "strokeWidth": 0,
+            "textBackgroundColor": "",
+            "clip": null,
+            "fontUrl": "https://fonts.gstatic.com/s/rampartone/v7/K2F1fZFGl_JSR1tAWNG9R6qgLS76ZHOM.ttf",
+            "fontFamily": "Rampart One",
+            "shadow": {
+              "color": "rgba(122, 122, 122, 1)",
+              "blur": 0,
+              "offsetX": -4,
+              "offsetY": -3,
+              "affectStroke": false,
+              "nonScaling": false
+            }
+          }
+        },
+        {
+          "title": "Neon",
+          "imgPath": "w_assets/shapes/effects_neon.webp",
+          "style": {
+            "fill": "rgba(253, 58, 15, 1)",
+            "stroke": "rgba(0, 0, 0, 1)",
+            "strokeWidth": 0,
+            "textBackgroundColor": "",
+            "clip": null,
+            "fontUrl": "https://fonts.gstatic.com/s/monoton/v15/5h1aiZUrOngCibe4fkbBQ2S7FU8.ttf",
+            "fontFamily": "Monoton",
+            "shadow": {
+              "color": "rgba(73, 255, 24, 1)",
+              "blur": 20,
+              "offsetX": 0,
+              "offsetY": 0,
+              "affectStroke": false,
+              "nonScaling": false
+            }
+          }
+        },
+        {
+          "title": "Background",
+          "imgPath": "w_assets/shapes/effects_background.webp",
+          "style": {
+            "fill": "rgba(0, 0, 0, 1)",
+            "stroke": "rgba(0, 0, 0, 1)",
+            "strokeWidth": 0,
+            "textBackgroundColor": "rgba(0, 0, 0, 0.3)",
+            "clip": null,
+            "fontUrl": "https://fonts.gstatic.com/s/ubuntu/v20/4iCs6KVjbNBYlgo6eAT3v02QFg.ttf",
+            "fontFamily": "Ubuntu",
+            "shadow": null
+          }
+        }
+      ],
+      "shape": [
+        {
+          "title": "None",
+          "imgPath": "w_assets/shapes/text5.webp",
+          "style": {
+            "shadow_style": "{}",
+            "text_style": "{}"
+          }
+        },
+        {
+          "title": "Curve",
+          "imgPath": "w_assets/shapes/text5.webp",
+          "style": {
+            "shadow_style": "{}",
+            "text_style": "{}"
+          }
+        }
+      ]
+    },
+    "clips": {
+      "title": "Frames",
+      "items": [
+        {
+          "thumbnail": "w_assets/shapes/no_clip.webp",
+          "clip": "no_clip"
+        },
+        {
+          "thumbnail": "w_assets/shapes/clip1.webp",
+          "clip": "svgs/circle.svg"
+        },
+        {
+          "thumbnail": "w_assets/shapes/clip2.webp",
+          "clip": "svgs/ellipse.svg"
+        },
+        {
+          "thumbnail": "w_assets/shapes/clip3.webp",
+          "clip": "svgs/messenger.svg"
+        },
+        {
+          "thumbnail": "w_assets/shapes/clip4.webp",
+          "clip": "svgs/heart.svg"
+        },
+        {
+          "thumbnail": "w_assets/shapes/clip5.webp",
+          "clip": "svgs/octagram.svg"
+        },
+        {
+          "thumbnail": "w_assets/shapes/clip6.webp",
+          "clip": "svgs/octagon.svg"
+        },
+        {
+          "thumbnail": "w_assets/shapes/clip7.webp",
+          "clip": "svgs/panorama_horizontal.svg"
+        },
+        {
+          "thumbnail": "w_assets/shapes/clip8.webp",
+          "clip": "svgs/panorama_vertical.svg"
+        },
+        {
+          "thumbnail": "w_assets/shapes/clip9.webp",
+          "clip": "svgs/panorama_wide_angle.svg"
+        },
+        {
+          "thumbnail": "w_assets/shapes/clip10.webp",
+          "clip": "svgs/pentagon.svg"
+        }
+      ]
+    },
+    "shapes": {
+      "title": "Shapes",
+      "note": "to be fixed thumbnails",
+      "items": [
+        {
+          "thumbnail": "w_assets/shapes/shape_picture.webp",
+          "shape": ""
+        },
+        {
+          "thumbnail": "w_assets/shapes/shape_circle.webp",
+          "shape": "circle"
+        },
+        {
+          "thumbnail": "w_assets/shapes/shape_round_rect.webp",
+          "shape": "roundRect"
+        },
+        {
+          "thumbnail": "w_assets/shapes/shape_diamond.webp",
+          "shape": "diamond"
+        },
+        {
+          "thumbnail": "w_assets/shapes/shape_heart.webp",
+          "shape": "heart"
+        },
+        {
+          "thumbnail": "w_assets/shapes/shape_star_5.webp",
+          "shape": "star5"
+        },
+        {
+          "thumbnail": "w_assets/shapes/shape_star_6.webp",
+          "shape": "star6"
+        },
+        {
+          "thumbnail": "w_assets/shapes/shape_star_12.webp",
+          "shape": "star12"
+        },
+        {
+          "thumbnail": "w_assets/shapes/shape_star_24.webp",
+          "shape": "star24"
+        },
+        {
+          "thumbnail": "w_assets/shapes/shape_hexagon_1.webp",
+          "shape": "hexagon1"
+        },
+        {
+          "thumbnail": "w_assets/shapes/shape_hexagon_2.webp",
+          "shape": "hexagon2"
+        },
+        {
+          "thumbnail": "w_assets/shapes/shape_octagon_1.webp",
+          "shape": "octagon1"
+        },
+        {
+          "thumbnail": "w_assets/shapes/shape_octagon_2.webp",
+          "shape": "octagon2"
+        },
+        {
+          "thumbnail": "w_assets/shapes/shape_triangle_lb.webp",
+          "shape": "triangle-lb"
+        },
+        {
+          "thumbnail": "w_assets/shapes/shape_triangle_rt.webp",
+          "shape": "triangle-rt"
+        },
+        {
+          "thumbnail": "w_assets/shapes/shape_triangle_lt.webp",
+          "shape": "triangle-lt"
+        },
+        {
+          "thumbnail": "w_assets/shapes/shape_triangle_rb.webp",
+          "shape": "triangle-rb"
+        },
+        {
+          "thumbnail": "w_assets/shapes/shape_triangle_t.webp",
+          "shape": "triangle-t"
+        },
+        {
+          "thumbnail": "w_assets/shapes/shape_triangle_b.webp",
+          "shape": "triangle-b"
+        },
+        {
+          "thumbnail": "w_assets/shapes/shape_triangle_r.webp",
+          "shape": "triangle-r"
+        },
+        {
+          "thumbnail": "w_assets/shapes/shape_triangle_l.webp",
+          "shape": "triangle-l"
+        }
+      ]
+    },
+    "image_filter": [
+      {
+        "title": "Original",
+        "image_path": "w_assets/shapes/NoFilter.webp"
+      },
+      {
+        "title": "Sepia",
+        "image_path": "w_assets/shapes/FilterSepia.webp"
+      },
+      {
+        "title": "Invert",
+        "image_path": "w_assets/shapes/FilterInvert.webp"
+      },
+      {
+        "title": "Grayscale",
+        "image_path": "w_assets/shapes/FilterGrayscale.webp"
+      },
+      {
+        "title": "Brownie",
+        "image_path": "w_assets/shapes/FilterBrownie.webp"
+      },
+      {
+        "title": "Vintage",
+        "image_path": "w_assets/shapes/FilterVintage.webp"
+      },
+      {
+        "title": "BlackWhite",
+        "image_path": "w_assets/shapes/FilterBlackWhite.webp"
+      },
+      {
+        "title": "Technicolor",
+        "image_path": "w_assets/shapes/FilterTechnicolor.webp"
+      },
+      {
+        "title": "Polaroid",
+        "image_path": "w_assets/shapes/FilterPolaroid.webp"
+      },
+      {
+        "title": "Kodachrome",
+        "image_path": "w_assets/shapes/FilterKodachrome.webp"
+      },
+      {
+        "title": "Retro",
+        "image_path": "w_assets/shapes/FilterRetro.webp"
+      },
+      {
+        "title": "Pink Contrast",
+        "image_path": "w_assets/shapes/FilterPinkContrast.webp"
+      },
+      {
+        "title": "Pink Shadow",
+        "image_path": "w_assets/shapes/FilterPinkShadow.webp"
+      },
+      {
+        "title": "Moon Light",
+        "image_path": "w_assets/shapes/FilterMoonLight.webp"
+      },
+      {
+        "title": "Blue Screen",
+        "image_path": "w_assets/shapes/FilterBlueScreen.webp"
+      },
+      {
+        "title": "Souvenir",
+        "image_path": "w_assets/shapes/FilterSouvenir.webp"
+      },
+      {
+        "title": "Tomato Red",
+        "image_path": "w_assets/shapes/FilterTomatoRed.webp"
+      },
+      {
+        "title": "Forest Green",
+        "image_path": "w_assets/shapes/FilterForestGreen.webp"
+      },
+      {
+        "title": "Teal Sky",
+        "image_path": "w_assets/shapes/FilterTealSky.webp"
+      },
+      {
+        "title": "Midnight Blue",
+        "image_path": "w_assets/shapes/FilterMidnightBlue.webp"
+      },
+      {
+        "title": "Classic Morning",
+        "image_path": "w_assets/shapes/FilterClassicMorning.webp"
+      },
+      {
+        "title": "Classic Day",
+        "image_path": "w_assets/shapes/FilterClassicDay.webp"
+      },
+      {
+        "title": "Classic Evening",
+        "image_path": "w_assets/shapes/FilterClassicEvening.webp"
+      },
+      {
+        "title": "Classic Night",
+        "image_path": "w_assets/shapes/FilterClassicNight.webp"
+      },
+      {
+        "title": "Neon Low",
+        "image_path": "w_assets/shapes/FilterNeonLow.webp"
+      },
+      {
+        "title": "Neon Medium",
+        "image_path": "w_assets/shapes/FilterNeonMedium.webp"
+      },
+      {
+        "title": "Neon High",
+        "image_path": "w_assets/shapes/FilterNeonHigh.webp"
+      }
+    ],
+    "background_image": [
+      {
+        "thumbnail": "w_assets/shapes/paper_texture_01.webp"
+      },
+      {
+        "thumbnail": "w_assets/shapes/paper_texture_02.webp"
+      },
+      {
+        "thumbnail": "w_assets/shapes/paper_texture_03.webp"
+      },
+      {
+        "thumbnail": "w_assets/shapes/paper_texture_04.webp"
+      },
+      {
+        "thumbnail": "w_assets/shapes/paper_texture_05.webp"
+      },
+      {
+        "thumbnail": "w_assets/shapes/paper_texture_06.webp"
+      },
+      {
+        "thumbnail": "w_assets/shapes/paper_texture_07.webp"
+      },
+      {
+        "thumbnail": "w_assets/shapes/paper_texture_08.webp"
+      },
+      {
+        "thumbnail": "w_assets/shapes/paper_texture_09.webp"
+      },
+      {
+        "thumbnail": "w_assets/shapes/paper_texture_10.webp"
+      },
+      {
+        "thumbnail": "w_assets/shapes/NoFilter.webp"
+      }
+    ],
+    "line_style": [
+      {
+        "thumbnail": "w_assets/shapes/Line0.webp",
+        "style_arr": []
+      },
+      {
+        "thumbnail": "w_assets/shapes/Line1.webp",
+        "style_arr": [
+          20,
+          2
+        ]
+      },
+      {
+        "thumbnail": "w_assets/shapes/Line2.webp",
+        "style_arr": [
+          7,
+          2
+        ]
+      },
+      {
+        "thumbnail": "w_assets/shapes/Line4.webp",
+        "style_arr": [
+          5,
+          5
+        ]
+      },
+      {
+        "thumbnail": "w_assets/shapes/Line3.webp",
+        "style_arr": [
+          2,
+          2
+        ]
+      }
+    ],
+    "simple_templates": {
+      "title": "Simple Template",
+      "items": []
+    },
+    "grid": {
+      "title": "Grid",
+      "items": []
+    },
+    "line_end": [
+      {
+        "thumbnail": "w_assets/shapes/Line0.webp",
+        "title": "None",
+        "style_end": {
+          "endHeadType": "none",
+          "showEnd": false
+        }
+      },
+      {
+        "thumbnail": "w_assets/shapes/LineArrow.webp",
+        "title": "Arrow",
+        "style_end": {
+          "endHeadType": "arrow",
+          "showEnd": true,
+          "ringWidth": 3,
+          "itemWidth": 20,
+          "itemHeight": 20
+        }
+      },
+      {
+        "thumbnail": "w_assets/shapes/LineCircle.webp",
+        "title": "Circle",
+        "style_end": {
+          "radius": 10,
+          "ringWidth": 3,
+          "endHeadType": "circle",
+          "showEnd": true
+        }
+      },
+      {
+        "thumbnail": "w_assets/shapes/LineRing.webp",
+        "title": "Ring",
+        "style_end": {
+          "radius": 10,
+          "ringWidth": 3,
+          "endHeadType": "ring",
+          "showEnd": true
+        }
+      },
+      {
+        "thumbnail": "w_assets/shapes/LineRectangle.webp",
+        "title": "Rectangle",
+        "style_end": {
+          "endHeadType": "rectangle",
+          "showEnd": true,
+          "ringWidth": 3,
+          "itemWidth": 20,
+          "itemHeight": 20
+        }
+      },
+      {
+        "thumbnail": "w_assets/shapes/LineRectangleRing.webp",
+        "title": "Rectangle Ring",
+        "style_end": {
+          "endHeadType": "rectangle_ring",
+          "showEnd": true,
+          "ringWidth": 3,
+          "itemWidth": 20,
+          "itemHeight": 20
+        }
+      },
+      {
+        "thumbnail": "w_assets/shapes/LineDiamond.webp",
+        "title": "Diamond",
+        "style_end": {
+          "endHeadType": "diamond",
+          "showEnd": true,
+          "ringWidth": 3,
+          "itemWidth": 20,
+          "itemHeight": 20
+        }
+      }
+    ],
+    "line_start": [
+      {
+        "thumbnail": "w_assets/shapes/Line0.webp",
+        "title": "None",
+        "style_start": {
+          "startHeadType": "none",
+          "showStart": false
+        }
+      },
+      {
+        "thumbnail": "w_assets/shapes/LineArrowStart.webp",
+        "title": "Arrow",
+        "style_start": {
+          "startHeadType": "arrow",
+          "showStart": true,
+          "ringWidth": 3,
+          "itemWidth": 20,
+          "itemHeight": 20
+        }
+      },
+      {
+        "thumbnail": "w_assets/shapes/LineCircleStart.webp",
+        "title": "Circle",
+        "style_start": {
+          "radius": 10,
+          "startHeadType": "circle",
+          "ringWidth": 3,
+          "showStart": true
+        }
+      },
+      {
+        "thumbnail": "w_assets/shapes/LineRingStart.webp",
+        "title": "Ring",
+        "style_start": {
+          "radius": 10,
+          "ringWidth": 3,
+          "startHeadType": "ring",
+          "showStart": true
+        }
+      },
+      {
+        "thumbnail": "w_assets/shapes/LineRectangleStart.webp",
+        "title": "Rectangle",
+        "style_start": {
+          "startHeadType": "rectangle",
+          "showStart": true,
+          "ringWidth": 3,
+          "itemWidth": 20,
+          "itemHeight": 20
+        }
+      },
+      {
+        "thumbnail": "w_assets/shapes/LineRectangleRingStart.webp",
+        "title": "Rectangle Ring",
+        "style_start": {
+          "startHeadType": "rectangle_ring",
+          "showStart": true,
+          "ringWidth": 3,
+          "itemWidth": 20,
+          "itemHeight": 20
+        }
+      },
+      {
+        "thumbnail": "w_assets/shapes/LineDiamondStart.webp",
+        "title": "Diamond",
+        "style_start": {
+          "startHeadType": "diamond",
+          "showStart": true,
+          "ringWidth": 3,
+          "itemWidth": 20,
+          "itemHeight": 20
+        }
+      }
+    ],
+    "pattern": [
+      {
+        "thumbnail": "https://images.unsplash.com/photo-1519681393784-d120267933ba?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=870&q=80"
+      },
+      {
+        "thumbnail": "http://fabricjs.com/assets/pug.webp"
+      },
+      {
+        "thumbnail": "https://images.unsplash.com/photo-1671540329328-ea8411aab405?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=465&q=80"
+      },
+      {
+        "thumbnail": "https://images.unsplash.com/photo-1671538856783-c0b123a2223f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxlZGl0b3JpYWwtZmVlZHwxNHx8fGVufDB8fHx8&auto=format&fit=crop&w=500&q=60"
+      }
+    ],
+    "custom_template_size": [
+      {
+        "title": "Resume Posts",
+        "width": 2480,
+        "height": 3507,
+        "icon": "cmd_file_account",
+        "icon_color": "#C3215F"
+      },
+      {
+        "title": "Poster",
+        "width": 2550,
+        "height": 3300,
+        "icon": "cmd_image_album",
+        "icon_color": "#213AC3"
+      },
+      {
+        "title": "Banner",
+        "width": 1500,
+        "height": 1000,
+        "icon": "cmd_image_area",
+        "icon_color": "#C32121"
+      },
+      {
+        "title": "Your Stories",
+        "width": 1500,
+        "height": 2000,
+        "icon": "cmd_image_area",
+        "icon_color": "#C121C3"
+      },
+      {
+        "title": "Posters (Portrait)",
+        "width": 2550,
+        "height": 3300,
+        "icon": "cmd_image_album",
+        "icon_color": "#35C321"
+      },
+      {
+        "title": "Instagram Stories",
+        "width": 1080,
+        "height": 1920,
+        "icon": "cmd_instagram",
+        "icon_color": "#feda75"
+      },
+      {
+        "title": "Facebook Posts",
+        "width": 1200,
+        "height": 630,
+        "icon": "cmd_facebook",
+        "icon_color": "#3b5998"
+      },
+      {
+        "title": "Logos",
+        "width": 1000,
+        "height": 1000,
+        "icon": "cmd_math_log",
+        "icon_color": "#808000"
+      },
+      {
+        "title": "Documents",
+        "width": 1000,
+        "height": 1500,
+        "icon": "cmd_file_document_edit",
+        "icon_color": "#008080"
+      },
+      {
+        "title": "Flyers (Portrait)",
+        "width": 1650,
+        "height": 2550,
+        "icon": "cmd_image",
+        "icon_color": "#0000FF"
+      },
+      {
+        "title": "YouTube Thumbnails",
+        "width": 1280,
+        "height": 720,
+        "icon": "cmd_youtube",
+        "icon_color": "#FF0000"
+      }
+    ]
+  }

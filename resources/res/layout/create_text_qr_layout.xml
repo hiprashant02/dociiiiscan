@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <androidx.cardview.widget.CardView android:id="@+id/qr_text" android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="8dp" app:cardElevation="0dp">
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="150dp" android:layout_margin="10dp">
+                    <TextView android:textStyle="bold" android:textColor="?attr/iconColorPrimary" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="*Text:"/>
+                    <EditText android:id="@+id/qr_type_text" android:background="@android:color/transparent" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:maxHeight="100dp" android:hint="Type something here..." android:maxLength="150" android:focusedByDefault="false"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <TextView android:focusable="true" android:focusableInTouchMode="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10dp" android:text="*The QR code may not be perfect for more than 150 characters"/>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

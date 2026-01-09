@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.preference.PreferenceCategory android:title="" app:iconSpaceReserved="false">
+        <SwitchPreference android:title="@string/enable_auto_upload_document" android:key="enable_auto_upload_document" android:summaryOn="@string/on" android:summaryOff="@string/off"/>
+        <androidx.preference.Preference android:title="@string/upload_type" android:key="auto_upload_type"/>
+        <SwitchPreference android:title="@string/upload_all_types_of_document" android:key="AUTO_ALL_TYPE_FOLDER_DATA_CLOUD_SYNC" android:summaryOn="@string/on" android:summaryOff="@string/off"/>
+        <SwitchPreference android:title="@string/upload_document_on_rename" android:key="AUTO_FOLDER_DATA_CLOUD_SYNC_ON_RENAME" android:defaultValue="true" android:summaryOn="@string/on" android:summaryOff="@string/off"/>
+    </androidx.preference.PreferenceCategory>
+    <androidx.preference.PreferenceCategory android:title="@string/auto_upload_pdf_jpeg_details" app:iconSpaceReserved="false">
+        <androidx.preference.Preference android:layout="@layout/auto_upload_info_layout" android:key="auto_upload_info" app:iconSpaceReserved="false"/>
+    </androidx.preference.PreferenceCategory>
+</androidx.preference.PreferenceScreen>

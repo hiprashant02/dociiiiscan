@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@+id/parent_layout" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@+id/cloud_img" android:padding="16dp" android:layout_width="80dp" android:layout_height="80dp" android:src="@drawable/google_drive_ic"/>
+        <LinearLayout android:orientation="vertical" android:id="@+id/linear_layout" android:padding="4dp" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+            <TextView android:textSize="16sp" android:id="@+id/file_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:layout_marginBottom="4dp" android:text="@string/application_name"/>
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:layout_marginBottom="4dp">
+                <TextView android:textSize="13sp" android:id="@+id/upload_cloud" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8dp" android:text="@string/google_drive" android:layout_marginEnd="8dp"/>
+                <TextView android:textSize="13sp" android:id="@+id/upload_date" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/date_format"/>
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:layout_marginBottom="4dp">
+                <TextView android:textSize="13sp" android:id="@+id/upload_format" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8dp" android:text="@string/formats" android:layout_marginEnd="8dp"/>
+                <TextView android:textSize="13sp" android:id="@+id/upload_status_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/waiting"/>
+            </LinearLayout>
+        </LinearLayout>
+        <at.grabner.circleprogress.CircleProgressView android:id="@+id/progress_view" android:layout_width="38dp" android:layout_height="38dp" android:layout_margin="16dp" app:cpv_barWidth="5dp" app:cpv_maxValue="100" app:cpv_rimWidth="5dp" app:cpv_value="50"/>
+    </LinearLayout>
+    <View android:id="@+id/vertical_list_divider" android:visibility="visible" android:layout_width="match_parent" android:layout_height="1dp" style="@style/DividerStyle"/>
+</LinearLayout>

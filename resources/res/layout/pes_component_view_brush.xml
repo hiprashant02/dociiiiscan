@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:duplicateParentState="true" android:layout_width="match_parent" android:layout_height="match_parent">
+    <Space android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+    <Space android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+    <LinearLayout android:layout_gravity="end" android:orientation="vertical" android:background="@drawable/circle_shape" android:layout_width="35dp" android:layout_height="35dp" android:layout_marginRight="10dp" android:layout_marginBottom="10dp" android:layout_marginEnd="10dp">
+        <ImageView android:layout_gravity="center" android:padding="7dp" android:layout_width="match_parent" android:layout_height="match_parent"/>
+    </LinearLayout>
+    <com.cv.lufick.editor.docscannereditor.ext.internal.cmp.componentview.customview.SPEHRecycler android:id="@+id/quickOptionList" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/panel_tool_list_view_height" android:layout_marginBottom="10dp"/>
+    <com.cv.lufick.editor.docscannereditor.ext.internal.cmp.componentview.customview.SeekSlider android:id="@+id/seekBar" android:layout_width="match_parent" android:layout_height="wrap_content" android:alpha="0.7" style="@style/SeekBarSliderStyle"/>
+    <com.cv.lufick.editor.docscannereditor.ext.internal.cmp.componentview.customview.SPEHRecycler android:background="@color/tool_options_background" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/toolbar_height"/>
+    <include layout="@layout/pes_option_list"/>
+    <include layout="@layout/pes_title_with_option_list"/>
+</LinearLayout>

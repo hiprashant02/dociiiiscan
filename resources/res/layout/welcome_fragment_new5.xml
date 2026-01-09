@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/welcome_fragment" android:background="@color/white" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent">
+    <ScrollView android:paddingBottom="@dimen/intro_screen_bottom_bar_height" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@+id/container_layout" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <FrameLayout android:id="@+id/images" android:paddingBottom="16dp" android:layout_width="@dimen/welcome_images_size" android:layout_height="@dimen/welcome_images_size_bottom">
+                <ImageView android:layout_gravity="center" android:id="@+id/a000" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="7dp" android:src="@drawable/ocr6" android:scaleType="centerInside"/>
+            </FrameLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@+id/images">
+                <TextView android:textAppearance="@style/WelcomeHeadingAppearance" android:textSize="@dimen/welcome_images_text_size_top" android:textStyle="bold" android:gravity="center" android:id="@+id/heading" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/welcome_text_margin" android:layout_marginTop="@dimen/welcome_images_marginTop" android:layout_marginRight="@dimen/welcome_text_margin" android:text="@string/fifth_page"/>
+                <TextView android:textAppearance="@style/WelcomeContentAppearance" android:textSize="@dimen/welcome_images_text_size_bottom" android:gravity="center" android:id="@+id/content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/welcome_text_margin" android:layout_marginTop="@dimen/welcome_images_marginTop_bottom" android:layout_marginRight="@dimen/welcome_text_margin" android:text="@string/new_screen5"/>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

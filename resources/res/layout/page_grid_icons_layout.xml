@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HorizontalScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <LinearLayout android:orientation="horizontal" android:id="@+id/page_grid_icon_id" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <include android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="3dp" layout="@layout/new_tag_layout"/>
+        <com.mikepenz.iconics.view.IconicsImageView android:layout_gravity="center" android:id="@+id/favourite_star" android:visibility="visible" android:layout_width="16dp" android:layout_height="16dp" android:src="@drawable/favourite_star" android:layout_marginEnd="3dp"/>
+        <com.mikepenz.iconics.view.IconicsImageView android:layout_gravity="center" android:id="@+id/sync_icon" android:visibility="visible" android:layout_width="16dp" android:layout_height="16dp" android:src="@drawable/favourite_star" android:layout_marginEnd="3dp"/>
+        <com.mikepenz.iconics.view.IconicsImageView android:layout_gravity="center" android:id="@+id/note_icon" android:visibility="visible" android:layout_width="16dp" android:layout_height="16dp" android:src="@drawable/favourite_star"/>
+    </LinearLayout>
+</HorizontalScrollView>

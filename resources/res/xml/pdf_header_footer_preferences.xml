@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:title="@string/pdf_header_footer_setting" app:iconSpaceReserved="false">
+        <SwitchPreference android:title="@string/enable_footer_and_header_setting" android:key="header_footer_temp_key" app:iconSpaceReserved="false"/>
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/pdf_margin" android:key="margin_category">
+        <SwitchPreference android:title="@string/pdf_page_margin" android:key="pdf_margin" android:summary="@string/add_margin_pdf"/>
+        <Preference android:title="@string/set_margin_4_sides" android:key="margin_all_sides"/>
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/pdf_page_number" android:key="page_number_category">
+        <SwitchPreference android:title="@string/enable_page_numbering" android:key="numbering_key"/>
+        <SwitchPreference android:title="@string/show_on_first_page" android:key="show_on_first_page_key" android:summary="@string/visible_number_on_first_page"/>
+        <Preference android:title="@string/numbering" android:key="header_numbering_key" android:summary="@string/start_at"/>
+        <Preference android:title="@string/numbering_pattern" android:key="pattern_key"/>
+        <Preference android:title="@string/numbering_text_Size" android:key="text_size_key"/>
+        <Preference android:title="@string/font_family" android:key="font_style_key"/>
+        <Preference android:title="@string/numbering_place" android:key="numbering_place"/>
+        <Preference android:title="@string/pdf_numbering_title_color" android:key="numbering_text_color"/>
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/pdf_header" android:key="header_category">
+        <SwitchPreference android:title="@string/enable_header" android:key="header_key"/>
+        <SwitchPreference android:title="@string/show_header_on_first_page" android:key="show_header_on_first_page_key" android:summary="@string/visible_header_on_first_page"/>
+        <Preference android:title="@string/header_title" android:key="header_title_key"/>
+        <Preference android:title="@string/header_text_size" android:key="header_text_size"/>
+        <Preference android:title="@string/header_title_alignment" android:key="header_title_place_key"/>
+        <Preference android:title="@string/pdf_header_title_text_color" android:key="header_title_text_color"/>
+        <Preference android:title="@string/header_sub_title" android:key="header_sub_title_key"/>
+        <Preference android:title="@string/header_sub_title_size" android:key="header_sub_title_size"/>
+        <Preference android:title="@string/header_sub_title_alignment" android:key="header_sub_title_alignment_key"/>
+        <Preference android:title="@string/pdf_header_sub_title_text_color" android:key="header_sub_title_text_color"/>
+        <Preference android:title="@string/select_header_font_family" android:key="header_font_style_key"/>
+        <Preference android:title="@string/margin_between_body_and_header_footer" android:key="body_and_header_footer_margin_key"/>
+        <SwitchPreference android:title="@string/header_overlap_on_document" android:key="header_overlap_on_document" android:summary="@string/also_applicable_for_page_number"/>
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/pdf_footer" android:key="footer_category">
+        <SwitchPreference android:title="@string/enable_footer" android:key="footer_key"/>
+        <SwitchPreference android:title="@string/show_footer_on_first_page" android:key="show_footer_on_first_page_key" android:summary="@string/visible_footer_on_first_page"/>
+        <Preference android:title="@string/footer_title" android:key="footer_title"/>
+        <Preference android:title="@string/footer_text_size" android:key="footer_text_size"/>
+        <Preference android:title="@string/footer_title_alignment" android:key="footer_title_place_key"/>
+        <Preference android:title="@string/pdf_footer_title_text_color" android:key="footer_title_text_color"/>
+        <Preference android:title="@string/footer_sub_title" android:key="footer_sub_title_key"/>
+        <Preference android:title="@string/footer_sub_title_size" android:key="footer_sub_title_size"/>
+        <Preference android:title="@string/footer_sub_title_alignment" android:key="footer_sub_title_alignment_key"/>
+        <Preference android:title="@string/pdf_footer_sub_title_text_color" android:key="footer_sub_title_text_color"/>
+        <Preference android:title="@string/footer_font_family" android:key="footer_font_style_key"/>
+        <SwitchPreference android:title="@string/footer_overlap_on_document" android:key="footer_overlap_on_document" android:summary="@string/also_applicable_for_page_number"/>
+        <Preference android:enabled="false" android:layout="@layout/dummy_bottom_spacing" android:selectable="false" android:key="dummy_bottom_space"/>
+    </PreferenceCategory>
+</PreferenceScreen>

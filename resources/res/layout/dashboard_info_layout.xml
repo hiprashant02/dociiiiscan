@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <com.google.android.material.card.MaterialCardView android:id="@+id/cardview" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="8dp" android:foreground="?android:attr/selectableItemBackground" app:cardBackgroundColor="@color/indigo_600" app:cardCornerRadius="8dp">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="12dp">
+            <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textAppearance="?attr/textAppearanceHeadline6" android:textSize="14sp" android:textColor="@color/white" android:id="@+id/title_textview" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/theme" android:layout_centerVertical="true"/>
+                </RelativeLayout>
+                <TextView android:textSize="12sp" android:textColor="@color/white" android:id="@+id/text2" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="@string/click_for_change_new_themes"/>
+            </LinearLayout>
+            <LinearLayout android:gravity="end" android:layout_gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8dp" android:layout_marginRight="12dp">
+                <com.google.android.material.card.MaterialCardView android:id="@+id/learn_more_btn" android:background="?attr/selectableItemBackground" android:layout_width="wrap_content" android:layout_height="wrap_content" android:backgroundTint="@color/white" app:cardCornerRadius="4dp" app:cardElevation="0dp" app:contentPadding="4dp">
+                    <TextView android:textAppearance="?attr/textAppearanceHeadline6" android:textSize="12sp" android:textColor="@color/blue_500" android:gravity="end" android:id="@+id/info_action_button" android:background="?android:attr/selectableItemBackground" android:paddingLeft="4dp" android:paddingTop="2dp" android:paddingRight="4dp" android:paddingBottom="2dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/change_theme" android:textAllCaps="true" android:paddingHorizontal="4dp" android:paddingVertical="2dp"/>
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+        </LinearLayout>
+        <com.mikepenz.iconics.view.IconicsImageView android:layout_gravity="end" android:id="@+id/close_icon1" android:background="@drawable/circle_transparent_bg" android:focusable="true" android:clickable="true" android:layout_width="16dp" android:layout_height="16dp" android:layout_marginTop="6dp" android:layout_marginRight="6dp" android:layout_marginBottom="0dp" android:layout_marginEnd="6dp"/>
+    </com.google.android.material.card.MaterialCardView>
+</RelativeLayout>

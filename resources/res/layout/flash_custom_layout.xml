@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:gravity="center" android:orientation="vertical" android:background="@color/white" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <TextView android:textSize="16sp" android:gravity="center" android:padding="16dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/select_flash_option"/>
+    <com.google.android.material.button.MaterialButtonToggleGroup android:id="@+id/toggleGroup3" android:layout_width="wrap_content" android:layout_height="wrap_content" app:singleSelection="true">
+        <com.google.android.material.button.MaterialButton android:textSize="12sp" android:id="@+id/flash_on" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/on" style="@style/IconOnlyButton"/>
+        <com.google.android.material.button.MaterialButton android:textSize="12sp" android:id="@+id/flash_off" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/off" style="@style/IconOnlyButton"/>
+        <com.google.android.material.button.MaterialButton android:textSize="12sp" android:id="@+id/flash_auto" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/flash_auto" style="@style/IconOnlyButton"/>
+        <com.google.android.material.button.MaterialButton android:textSize="12sp" android:id="@+id/flashlight" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/flashlight" style="@style/IconOnlyButton"/>
+    </com.google.android.material.button.MaterialButtonToggleGroup>
+    <LinearLayout android:gravity="right" android:orientation="horizontal" android:padding="8dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="8dp">
+        <com.google.android.material.button.MaterialButton android:textColor="@color/black" android:id="@+id/close_btn" android:padding="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="8dp" android:text="@string/close" app:rippleColor="@color/colorAccent" style="@style/Widget.MaterialComponents.Button.OutlinedButton"/>
+        <com.google.android.material.button.MaterialButton android:textColor="@color/white" android:id="@+id/ok_btn" android:padding="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="8dp" android:text="@string/ok" android:backgroundTint="@color/colorPrimary" app:rippleColor="@color/colorAccent" style="@style/Widget.MaterialComponents.Button.OutlinedButton"/>
+    </LinearLayout>
+</LinearLayout>

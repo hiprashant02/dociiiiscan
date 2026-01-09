@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/banner_card_view" android:layout_width="match_parent" android:layout_height="match_parent" app:cardCornerRadius="0dp">
+    <RelativeLayout android:id="@+id/banner_content" android:background="@color/grey_300" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@+id/card_background_images" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop"/>
+        <LinearLayout android:orientation="vertical" android:id="@+id/errorImg" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+            <com.mikepenz.iconics.view.IconicsImageView android:layout_gravity="center_horizontal" android:layout_width="64dp" android:layout_height="64dp" app:iiv_color="@color/black_50" app:iiv_icon="cmd_image_size_select_actual"/>
+            <TextView android:gravity="center_horizontal" android:padding="4dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Tap to reload"/>
+        </LinearLayout>
+        <ProgressBar android:id="@+id/loading_bar_center" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true"/>
+        <LinearLayout android:orientation="horizontal" android:paddingLeft="8dp" android:paddingTop="2dp" android:paddingRight="8dp" android:paddingBottom="2dp" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingHorizontal="8dp" android:paddingVertical="2dp">
+            <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3">
+                <TextView android:textSize="14sp" android:textStyle="italic" android:textColor="@color/white_90" android:layout_gravity="center_vertical" android:id="@+id/feature_title_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:fontFamily="sans-serif-medium"/>
+                <TextView android:textSize="13sp" android:textStyle="italic" android:textColor="@color/white_90" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@+id/app_feature_info_txt_two" android:layout_width="match_parent" android:layout_height="wrap_content" android:fontFamily="sans-serif-medium"/>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="4">
+                <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                    <ImageView android:layout_gravity="center" android:id="@+id/feature_image" android:layout_width="50dp" android:layout_height="50dp" android:scaleType="fitCenter"/>
+                    <ProgressBar android:layout_gravity="center" android:id="@+id/loading_bar" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@+id/reload_image" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <com.mikepenz.iconics.view.IconicsImageView android:layout_gravity="center_horizontal" android:layout_width="64dp" android:layout_height="64dp" app:iiv_color="@color/black_50" app:iiv_icon="cmd_image_size_select_actual"/>
+                        <TextView android:layout_gravity="center_horizontal" android:padding="4dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Tap to reload"/>
+                    </LinearLayout>
+                </FrameLayout>
+            </LinearLayout>
+            <TextView android:textSize="14sp" android:textStyle="italic" android:textColor="@color/white_90" android:layout_gravity="center_vertical" android:id="@+id/app_feature_info_txt" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3" android:fontFamily="sans-serif-medium"/>
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@+id/banner_bottom_layout" android:paddingLeft="8dp" android:paddingRight="8dp" android:paddingBottom="8dp" android:layout_width="match_parent" android:layout_height="36dp" android:layout_alignParentBottom="true" android:paddingHorizontal="8dp">
+            <View android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"/>
+            <com.google.android.material.card.MaterialCardView android:layout_gravity="center_vertical" android:id="@+id/learn_more_btn" android:background="?attr/selectableItemBackground" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:backgroundTint="@color/white" app:cardCornerRadius="10dp" app:cardElevation="0dp">
+                <TextView android:textSize="12sp" android:textColor="@color/orange_900" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@+id/learn_more_txt" android:paddingLeft="10dp" android:paddingTop="4dp" android:paddingRight="10dp" android:paddingBottom="4dp" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/learn_more" android:paddingHorizontal="10dp" android:paddingVertical="4dp"/>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+    </RelativeLayout>
+</com.google.android.material.card.MaterialCardView>

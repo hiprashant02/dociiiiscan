@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:id="@+id/share_bottom_sheet_container" android:paddingLeft="8dp" android:paddingRight="8dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="8dp" android:layout_marginRight="8dp" android:layout_marginBottom="8dp">
+        <com.google.android.material.textview.MaterialTextView android:textAppearance="?attr/textAppearanceBody2" android:id="@+id/share_format_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/share_as_pdf"/>
+        <View android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"/>
+        <com.google.android.material.button.MaterialButtonToggleGroup android:id="@+id/pdf_image_toggle_button" android:layout_width="wrap_content" android:layout_height="wrap_content" app:checkedButton="@+id/pdf_button" app:selectionRequired="true" app:singleSelection="true" style="@style/TextAppearance.AppCompat.Headline">
+            <Button android:id="@+id/pdf_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/pdf" style="?attr/materialButtonOutlinedStyleSecondaryColor"/>
+            <Button android:id="@+id/image_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/jpeg" style="?attr/materialButtonOutlinedStyleSecondaryColor"/>
+        </com.google.android.material.button.MaterialButtonToggleGroup>
+    </LinearLayout>
+    <View android:layout_width="match_parent" android:layout_height="1dp" style="@style/DividerStyle"/>
+    <com.google.android.material.switchmaterial.SwitchMaterial android:textAppearance="?attr/textAppearanceBody2" android:gravity="start|center_vertical" android:id="@+id/password_switch" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="8dp" android:layout_marginRight="8dp" android:text="@string/enable_password_protection"/>
+    <View android:layout_width="match_parent" android:layout_height="1dp" style="@style/DividerStyle"/>
+    <com.google.android.material.switchmaterial.SwitchMaterial android:textAppearance="?attr/textAppearanceBody2" android:gravity="start|center_vertical" android:id="@+id/ocr_text_switch" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="8dp" android:layout_marginRight="8dp" android:text="@string/pdf_search_text"/>
+    <View android:layout_width="match_parent" android:layout_height="1dp" style="@style/DividerStyle"/>
+    <com.google.android.material.switchmaterial.SwitchMaterial android:textAppearance="?attr/textAppearanceBody2" android:gravity="start|center_vertical" android:id="@+id/create_long_image" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="8dp" android:layout_marginRight="8dp" android:text="@string/create_long_image"/>
+    <View android:id="@+id/long_image_view" android:layout_width="match_parent" android:layout_height="1dp" style="@style/DividerStyle"/>
+    <com.google.android.material.switchmaterial.SwitchMaterial android:textAppearance="?attr/textAppearanceBody2" android:gravity="start|center_vertical" android:id="@+id/create_zip" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="8dp" android:layout_marginRight="8dp" android:text="@string/create_zip_file"/>
+    <View android:layout_width="match_parent" android:layout_height="1dp" style="@style/DividerStyle"/>
+    <View android:visibility="gone" android:layout_width="match_parent" android:layout_height="1dp" style="@style/DividerStyle"/>
+    <LinearLayout android:gravity="start|center_vertical" android:orientation="horizontal" android:id="@+id/pdf_size_layout" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="42dp" android:layout_marginRight="8dp">
+        <TextView android:textAppearance="?attr/textAppearanceBody2" android:id="@+id/pdf_page_size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8dp" android:text="@string/title_pdf_page_size"/>
+        <TextView android:textAppearance="?attr/textAppearanceBody2" android:textColor="@color/blue_500" android:id="@+id/pdf_size_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12dp" android:text="A4"/>
+    </LinearLayout>
+    <View android:id="@+id/pdf_size_divider" android:layout_width="match_parent" android:layout_height="1dp" style="@style/DividerStyle"/>
+    <LinearLayout android:orientation="horizontal" android:id="@+id/compress_layout" android:paddingTop="12dp" android:paddingBottom="12dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="8dp" android:layout_marginRight="8dp">
+        <TextView android:textSize="13sp" android:gravity="center_vertical" android:id="@+id/compress_txt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/compress"/>
+        <TextView android:textSize="13sp" android:textColor="@color/blue_500" android:gravity="center_vertical" android:id="@+id/compress_link_txt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/compress"/>
+    </LinearLayout>
+    <LinearLayout android:gravity="end" android:orientation="horizontal" android:id="@+id/share_buttons_container" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:layout_marginBottom="16dp">
+        <Button android:id="@+id/cancel_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="8dp" android:text="@string/cancel" style="?attr/materialButtonOutlinedStyleSecondaryColor"/>
+        <Button android:id="@+id/share_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="8dp" android:text="@string/share"/>
+    </LinearLayout>
+</LinearLayout>

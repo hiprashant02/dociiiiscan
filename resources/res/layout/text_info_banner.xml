@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/text_info_layout_banner" android:layout_width="match_parent" android:layout_height="match_parent">
+    <com.google.android.material.card.MaterialCardView android:id="@+id/banner_card_view" android:layout_width="match_parent" android:layout_height="match_parent" app:cardCornerRadius="0dp">
+        <RelativeLayout android:id="@+id/banner_content" android:background="@color/grey_300" android:layout_width="match_parent" android:layout_height="match_parent">
+            <TextView android:textSize="16sp" android:textStyle="bold" android:textColor="@color/white_90" android:gravity="center" android:id="@+id/feature_title_text" android:paddingLeft="8dp" android:paddingRight="8dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Hii" android:layout_centerInParent="true" android:fontFamily="sans-serif-medium" android:paddingHorizontal="8dp"/>
+        </RelativeLayout>
+    </com.google.android.material.card.MaterialCardView>
+</RelativeLayout>

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="horizontal" android:id="@+id/split_tag_vertical_id" android:layout_width="wrap_content" android:layout_height="match_parent">
+    <View android:background="?attr/primaryDividerColor" android:layout_width="2dp" android:layout_height="match_parent" android:layout_marginTop="12dp" android:layout_marginBottom="12dp" android:layout_marginStart="6dp" android:layout_marginEnd="6dp"/>
+</LinearLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/print" android:title="@string/print" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_printer" app:ico_padding="1dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+    <item android:id="@+id/resize" android:title="@string/resize" android:checkable="true" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_crop" app:ico_padding="1dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+    <item android:id="@+id/margin_pdf" android:title="@string/add_margin_pdf" android:checkable="true" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cds_document_file_pdf1" app:ico_padding="1dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+    <item android:icon="@drawable/collage_color_square_icon" android:id="@+id/merge_and_share" android:title="@string/merge_document" android:checkable="true" app:showAsAction="withText|always"/>
+    <item android:id="@+id/pdf_background_color" android:title="@string/change_pdf_background_color" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_palette" app:ico_padding="1dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+    <item android:id="@+id/pdf_header_footer_settings" android:title="@string/pdf_header_footer_setting" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_page_layout_body" app:ico_padding="1dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+    <item android:id="@+id/pdf_settings" android:title="@string/pdf_settings" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_settings" app:ico_padding="1dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+</menu>

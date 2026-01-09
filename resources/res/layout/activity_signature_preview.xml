@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent">
+    <com.google.android.material.appbar.AppBarLayout android:id="@+id/signature_edit_appbar_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:elevation="6dp">
+        <androidx.appcompat.widget.Toolbar android:theme="@style/AppToolbarStyle" android:id="@+id/signature_preview_toolbar" android:layout_width="match_parent" android:layout_height="?attr/actionBarSize"/>
+    </com.google.android.material.appbar.AppBarLayout>
+    <androidx.viewpager.widget.ViewPager android:id="@+id/signature_viewpager" android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="16dp" android:layout_above="@+id/page_no_layout" android:layout_below="@+id/signature_edit_appbar_layout"/>
+    <RelativeLayout android:orientation="horizontal" android:id="@+id/page_no_layout" android:layout_width="match_parent" android:layout_height="60dp" android:layout_above="@+id/darken_seekBar_layout">
+        <com.google.android.material.card.MaterialCardView android:id="@+id/previous_image_btn" android:focusable="true" android:clickable="true" android:layout_width="40dp" android:layout_height="40dp" android:layout_marginLeft="24dp" android:layout_marginTop="8dp" android:layout_marginBottom="8dp" android:foreground="?attr/selectableItemBackground" app:cardCornerRadius="20dp" app:strokeColor="@color/md_grey_500" app:strokeWidth="1dp">
+            <com.mikepenz.iconics.view.IconicsImageView android:layout_gravity="center" android:id="@+id/previous_btn_icon" android:layout_width="12dp" android:layout_height="12dp"/>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.card.MaterialCardView android:padding="8dp" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:foreground="?attr/selectableItemBackground" android:layout_centerInParent="true" app:cardCornerRadius="16dp" app:strokeColor="@color/md_grey_500" app:strokeWidth="1dp">
+            <TextView android:textSize="12sp" android:layout_gravity="center" android:id="@+id/page_num_text" android:paddingLeft="16sp" android:paddingTop="8sp" android:paddingRight="16sp" android:paddingBottom="8sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAlignment="center"/>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.card.MaterialCardView android:id="@+id/next_image_btn" android:focusable="true" android:clickable="true" android:layout_width="40dp" android:layout_height="40dp" android:layout_marginTop="8dp" android:layout_marginRight="24dp" android:layout_marginBottom="8dp" android:foreground="?attr/selectableItemBackground" android:layout_alignParentRight="true" app:cardCornerRadius="20dp" app:strokeColor="@color/md_grey_500" app:strokeWidth="1dp">
+            <com.mikepenz.iconics.view.IconicsImageView android:layout_gravity="center" android:id="@+id/next_btn_icon" android:layout_width="12dp" android:layout_height="12dp"/>
+        </com.google.android.material.card.MaterialCardView>
+    </RelativeLayout>
+    <LinearLayout android:id="@+id/darken_seekBar_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="50dp" android:layout_marginBottom="8dp" android:layout_above="@+id/bottom_icons">
+        <com.xw.repo.BubbleSeekBar android:layout_gravity="center_vertical" android:id="@+id/darken_seekBar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="32dp" android:layout_marginRight="32dp"/>
+    </LinearLayout>
+    <View android:background="@color/md_grey_500" android:layout_width="match_parent" android:layout_height="2dp" android:layout_above="@+id/bottom_icons" style="@style/DividerStyle"/>
+    <LinearLayout android:orientation="horizontal" android:id="@+id/bottom_icons" android:layout_width="match_parent" android:layout_height="60dp" android:weightSum="5" android:layout_alignParentBottom="true">
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/signature_edit_icon_list" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="3"/>
+        <View android:background="@color/md_grey_500" android:layout_width="2dp" android:layout_height="match_parent" style="@style/DividerStyle"/>
+        <LinearLayout android:gravity="center" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="2">
+            <com.google.android.material.card.MaterialCardView android:gravity="center" android:id="@+id/sign_share_btn" android:focusable="true" android:clickable="true" android:layout_width="0dp" android:layout_height="35dp" android:layout_margin="8dp" android:foreground="?attr/selectableItemBackground" android:layout_weight="1" app:cardBackgroundColor="#398e3b" app:cardCornerRadius="8dp">
+                <com.mikepenz.iconics.view.IconicsImageView android:layout_gravity="center" android:layout_width="25dp" android:layout_height="20dp" app:iiv_color="@color/white" app:iiv_icon="cmd_share_variant"/>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView android:gravity="center" android:id="@+id/sign_save_btn" android:focusable="true" android:clickable="true" android:layout_width="0dp" android:layout_height="35dp" android:layout_margin="8dp" android:foreground="?attr/selectableItemBackground" android:layout_weight="1" app:cardBackgroundColor="#398e3b" app:cardCornerRadius="8dp">
+                <com.mikepenz.iconics.view.IconicsImageView android:layout_gravity="center" android:layout_width="25dp" android:layout_height="20dp" app:iiv_color="@color/white" app:iiv_icon="cmd_content_save"/>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

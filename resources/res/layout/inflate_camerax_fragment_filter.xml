@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:gravity="center" android:orientation="vertical" android:id="@+id/reletive_color_model" android:background="?attr/selectableItemBackgroundBorderless" android:padding="4dp" android:focusable="true" android:clickable="true" android:layout_width="80dp" android:layout_height="match_parent">
+    <ImageView android:id="@+id/bottom_list_image" android:padding="4dp" android:layout_width="60dp" android:layout_height="60dp"/>
+    <TextView android:textSize="12sp" android:textColor="@color/white" android:id="@+id/filter_name_txt" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="4dp" android:text="@string/black_white" android:lines="1" style="@style/ToolStyle.LabelStyle"/>
+</LinearLayout>

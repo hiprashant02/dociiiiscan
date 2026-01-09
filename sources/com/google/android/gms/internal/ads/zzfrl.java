@@ -1,0 +1,10 @@
+package com.google.android.gms.internal.ads;
+/* compiled from: com.google.android.gms:play-services-ads@@24.2.0 */
+/* loaded from: classes3.dex */
+public abstract class zzfrl {
+    public abstract zzfrl zza(String str);
+
+    public abstract zzfrl zzb(String str);
+
+    public abstract zzfrm zzc();
+}

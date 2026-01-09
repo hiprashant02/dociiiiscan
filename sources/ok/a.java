@@ -1,0 +1,8 @@
+package ok;
+
+import java.lang.Comparable;
+/* compiled from: Range.kt */
+/* loaded from: classes5.dex */
+public interface a<T extends Comparable<? super T>> {
+    boolean a(T t10);
+}

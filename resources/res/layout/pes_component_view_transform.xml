@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:background="?attr/bottomToolbarBGColor" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:paddingTop="2dp" android:paddingBottom="8dp" android:clickable="true" android:layout_width="match_parent" android:layout_height="48dp">
+        <TextView android:textSize="12sp" android:id="@+id/rotation_angle_label" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/zero" style="@style/ToolStyle.LabelStyle"/>
+        <com.cv.lufick.editor.docscannereditor.ext.internal.cmp.componentview.customview.RadioScrollSlider android:gravity="center" android:layout_gravity="center" android:id="@+id/slider" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+    </LinearLayout>
+    <include layout="@layout/pes_title_with_option_list"/>
+</LinearLayout>

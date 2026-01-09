@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:id="@+id/parent_layout" android:background="?attr/imageBackgroundColor" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent">
+    <TextView android:textSize="14sp" android:id="@+id/loading_text_view" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/loading_with_dots" android:layout_centerInParent="true"/>
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="8dp">
+        <FrameLayout android:layout_gravity="center" android:id="@+id/source_parent_frame" android:layout_width="match_parent" android:layout_height="match_parent">
+            <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@+id/sourceImageView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/scanPadding" android:adjustViewBounds="true"/>
+            <com.cv.lufick.editor.docscannereditor.view.PolygonView android:layout_gravity="center" android:id="@+id/polygonView" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layoutDirection="ltr"/>
+        </FrameLayout>
+        <com.cv.lufick.common.helper.ImageMagnifier android:id="@+id/imageMagnifier" android:layout_width="match_parent" android:layout_height="match_parent"/>
+        <ProgressBar android:id="@+id/edge_loading_view" android:layout_width="32dp" android:layout_height="32dp" android:layout_marginLeft="32dp" android:layout_centerInParent="true" android:layout_marginStart="32dp"/>
+    </RelativeLayout>
+</RelativeLayout>

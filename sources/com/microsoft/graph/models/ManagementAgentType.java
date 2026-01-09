@@ -1,0 +1,18 @@
+package com.microsoft.graph.models;
+/* loaded from: classes4.dex */
+public enum ManagementAgentType {
+    EAS,
+    MDM,
+    EAS_MDM,
+    INTUNE_CLIENT,
+    EAS_INTUNE_CLIENT,
+    CONFIGURATION_MANAGER_CLIENT,
+    CONFIGURATION_MANAGER_CLIENT_MDM,
+    CONFIGURATION_MANAGER_CLIENT_MDM_EAS,
+    UNKNOWN,
+    JAMF,
+    GOOGLE_CLOUD_DEVICE_POLICY_CONTROLLER,
+    MICROSOFT365_MANAGED_MDM,
+    MS_SENSE,
+    UNEXPECTED_VALUE
+}

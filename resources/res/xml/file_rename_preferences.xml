@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:title="@string/document_name_template">
+        <Preference android:title="@string/prefix_folder_name" android:key="prefix_name" android:summary="@string/name_template_desc"/>
+        <SwitchPreference android:title="@string/current_date" android:key="current_date"/>
+        <Preference android:title="@string/date_format" android:key="date_format"/>
+        <SwitchPreference android:title="@string/current_time" android:key="current_time" android:defaultValue="@bool/current_time_visibility_dv"/>
+        <Preference android:title="@string/time_format" android:key="time_format"/>
+        <Preference android:title="@string/postfix_folder_name" android:key="postfix_name"/>
+        <com.cv.docscanner.views.InflateFolderNamePreview android:name="com.cv.docscanner.views.InflateFolderNamePreview" android:selectable="false" android:key="preview_folder_name"/>
+    </PreferenceCategory>
+</PreferenceScreen>

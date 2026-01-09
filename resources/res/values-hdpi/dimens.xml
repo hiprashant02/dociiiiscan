@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="welcome_images_height">50dp</dimen>
+    <dimen name="welcome_images_image_height">140dp</dimen>
+    <dimen name="welcome_images_image_width">140dp</dimen>
+    <dimen name="welcome_images_marginTop">10dp</dimen>
+    <dimen name="welcome_images_marginTop_bottom">5dp</dimen>
+    <dimen name="welcome_images_margin_top">10dp</dimen>
+    <dimen name="welcome_images_size">320dp</dimen>
+    <dimen name="welcome_images_size_bottom">280dp</dimen>
+    <dimen name="welcome_layer_images_size">170dp</dimen>
+</resources>

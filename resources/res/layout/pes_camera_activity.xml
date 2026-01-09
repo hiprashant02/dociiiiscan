@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerInParent="true">
+        <com.cv.lufick.editor.docscannereditor.ext.internal.cab.manager.ViewCam android:id="@+id/cameraView" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerInParent="true"/>
+        <com.cv.lufick.editor.docscannereditor.ext.internal.cab.manager.TouchFocusView android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerInParent="true"/>
+    </RelativeLayout>
+    <com.cv.lufick.editor.docscannereditor.util.GridLines android:id="@+id/grid_lines" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent"/>
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:orientation="horizontal" android:background="@color/transparent" android:paddingLeft="0dp" android:paddingRight="0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true"/>
+        <com.cv.lufick.editor.docscannereditor.ext.internal.cmp.componentview.customview.SPEShowHideRelativeLayout android:id="@+id/expandableView" android:background="@color/black_20" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_above="@+id/tab_layout">
+            <com.cv.lufick.editor.docscannereditor.ext.internal.cmp.componentview.customview.SPEHRecycler android:id="@+id/filterList" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        </com.cv.lufick.editor.docscannereditor.ext.internal.cmp.componentview.customview.SPEShowHideRelativeLayout>
+        <LinearLayout android:id="@+id/tab_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_above="@+id/button_view_for_camera">
+            <com.google.android.material.tabs.TabLayout android:id="@+id/button_tab_for_chang_setting" android:background="@color/black_30" android:layout_width="match_parent" android:layout_height="wrap_content" app:tabGravity="center" app:tabIndicatorColor="@color/transparent" app:tabMode="fixed"/>
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@+id/button_view_for_camera" android:background="@color/black_40" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+            <LinearLayout android:padding="10dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <RelativeLayout android:layout_gravity="center_vertical" android:background="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <com.cv.lufick.editor.docscannereditor.ext.internal.cmp.componentview.customview.btn.GalrIntentBbtn android:layout_gravity="center_vertical" android:id="@+id/galleryButton" android:padding="2dp" android:layout_width="52dp" android:layout_height="52dp"/>
+                </RelativeLayout>
+                <Space android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1"/>
+                <com.cv.lufick.editor.docscannereditor.ext.internal.cmp.componentview.customview.btn.ShutterButton android:layout_gravity="center_vertical" android:id="@+id/shutterButton" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                <Space android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1"/>
+                <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@+id/show_filter_button" android:layout_width="wrap_content" android:layout_height="match_parent">
+                    <ImageView android:layout_gravity="center" android:id="@+id/style_image" android:layout_width="wrap_content" android:layout_height="match_parent"/>
+                    <ImageView android:layout_gravity="center" android:id="@+id/filter_button" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </RelativeLayout>
+    <TextView android:textSize="80sp" android:textColor="@color/white" android:gravity="center" android:id="@+id/counter_start" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent"/>
+    <TextView android:textSize="40sp" android:typeface="serif" android:textColor="@color/white" android:gravity="center" android:id="@+id/filter_name" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent"/>
+</RelativeLayout>

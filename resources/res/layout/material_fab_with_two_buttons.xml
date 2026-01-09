@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/home_fab_btn" android:layout_width="128dp" android:layout_height="48dp" style="@style/fab_button_style">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.mikepenz.iconics.view.IconicsImageView android:gravity="center" android:id="@+id/camera_btn" android:background="?attr/selectableItemBackgroundBorderless" android:clickable="true" android:layout_width="0dp" android:layout_height="match_parent" android:layout_margin="8dp" android:layout_weight="1" app:iiv_color="@color/white" app:iiv_icon="cmd_camera" app:iiv_padding="7dp"/>
+        <View android:background="@color/white_transparent" android:layout_width="1dp" android:layout_height="match_parent" android:layout_marginTop="12dp" android:layout_marginBottom="12dp"/>
+        <com.mikepenz.iconics.view.IconicsImageView android:gravity="center" android:id="@+id/gallery_btn" android:background="?attr/selectableItemBackgroundBorderless" android:clickable="true" android:layout_width="0dp" android:layout_height="match_parent" android:layout_margin="8dp" android:layout_weight="1" app:iiv_color="@color/white" app:iiv_icon="cmd_plus" app:iiv_padding="7dp"/>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

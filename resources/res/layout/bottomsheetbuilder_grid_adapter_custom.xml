@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/bs_grid_container" android:background="?android:attr/selectableItemBackground" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:padding="8dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:gravity="center" android:layout_width="48dp" android:layout_height="48dp">
+            <com.mikepenz.iconics.view.IconicsImageView android:id="@+id/online_img" android:visibility="gone" android:layout_width="12dp" android:layout_height="12dp" android:layout_alignParentRight="true" app:iiv_padding="6dp" app:iiv_size="12dp"/>
+            <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@+id/imageView" android:layout_width="40dp" android:layout_height="40dp" android:src="@drawable/ads" android:scaleType="fitXY"/>
+        </RelativeLayout>
+        <TextView android:textSize="12sp" android:gravity="center" android:id="@+id/textView" android:paddingTop="4dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sample_title"/>
+    </LinearLayout>
+</FrameLayout>

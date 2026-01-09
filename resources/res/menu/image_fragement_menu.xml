@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/search_section" android:visible="true" android:orderInCategory="99" android:title="@string/search" app:actionViewClass="androidx.appcompat.widget.SearchView" app:ico_color="?attr/iconColorSecondary" app:ico_icon="cmd_magnify" app:ico_padding="3dp" app:ico_size="24dp" app:showAsAction="collapseActionView|always"/>
+    <item android:id="@+id/open_as_pdf" android:orderInCategory="100" android:title="@string/open_pdf" app:ico_color="?attr/iconColorSecondary" app:ico_icon="cds_document_file_pdf1" app:ico_padding="3dp" app:ico_size="24dp" app:showAsAction="always"/>
+    <item android:id="@+id/more_items" android:orderInCategory="101" android:title="@string/more" app:ico_color="?attr/iconColorSecondary" app:ico_icon="cmd_dots_vertical" app:ico_padding="3dp" app:ico_size="24dp" app:showAsAction="always"/>
+</menu>

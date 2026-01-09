@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_gravity="center" android:id="@+id/parent" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="160dp" android:layout_margin="8dp" android:foreground="?attr/selectableItemBackground" app:cardBackgroundColor="@color/white" app:cardCornerRadius="0dp" app:cardElevation="8dp" app:strokeColor="@color/white" app:strokeWidth="0.5dp">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.appcompat.widget.Toolbar android:id="@+id/template_toolbar" android:layout_width="match_parent" android:layout_height="wrap_content" android:elevation="8dp"/>
+        <com.google.android.material.card.MaterialCardView android:id="@+id/list_Card" android:layout_width="match_parent" android:layout_height="40dp" android:layout_margin="8dp" android:layout_below="@+id/template_toolbar" app:cardElevation="12dp" app:strokeColor="@color/white" app:strokeWidth="0.5dp"/>
+        <TextView android:textSize="16sp" android:id="@+id/template_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="8dp" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true"/>
+    </RelativeLayout>
+</com.google.android.material.card.MaterialCardView>

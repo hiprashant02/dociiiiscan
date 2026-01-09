@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <com.cv.lufick.editor.docscannereditor.ext.internal.cmp.componentview.customview.SeekSlider android:id="@+id/seekBar" style="@style/SeekBarSliderStyle"/>
+    <LinearLayout android:gravity="center" android:background="?attr/bottomToolbarBGColor" android:layout_width="match_parent" android:layout_height="80dp">
+        <com.cv.lufick.editor.docscannereditor.ext.internal.cmp.componentview.customview.SPEHRecycler android:id="@+id/optionList" android:layout_width="wrap_content" android:layout_height="@dimen/list_view_height"/>
+    </LinearLayout>
+    <include layout="@layout/ps_title_bar"/>
+</LinearLayout>

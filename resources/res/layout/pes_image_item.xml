@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:padding="2dp" android:focusable="true" android:clickable="true" android:layout_width="60dp" android:layout_height="60dp" android:layout_marginLeft="6dp" android:layout_marginTop="9dp" android:layout_marginRight="6dp" android:foreground="?attr/selectableItemBackgroundBorderless">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/contentHolder" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="5dp" android:layout_marginRight="5dp" android:layout_centerInParent="true">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@+id/image" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" style="@style/ToolStyle.IconStyle"/>
+        <TextView android:id="@+id/label" android:layout_width="match_parent" android:layout_height="12dp" android:text="@string/orientation" style="@style/ToolStyle.LabelStyle"/>
+    </LinearLayout>
+    <RelativeLayout android:background="@drawable/spe_item_sticker_selection" android:layout_width="55dp" android:layout_height="55dp"/>
+</RelativeLayout>

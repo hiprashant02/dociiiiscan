@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+    <com.google.android.material.appbar.AppBarLayout android:id="@+id/qr_share_toolbar_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:elevation="6dp">
+        <androidx.appcompat.widget.Toolbar android:theme="@style/AppToolbarStyle" android:id="@+id/qr_share_toolbar" android:layout_width="match_parent" android:layout_height="?attr/actionBarSize"/>
+    </com.google.android.material.appbar.AppBarLayout>
+    <ScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:id="@+id/saved_qr_layout" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+            <FrameLayout android:id="@+id/saved_qr_img" android:layout_width="match_parent" android:layout_height="0dp" android:layout_margin="16dp" android:layout_weight="2">
+                <ImageView android:layout_gravity="center" android:id="@+id/saved_qr_code" android:layout_width="250dp" android:layout_height="250dp" android:layout_margin="10dp"/>
+            </FrameLayout>
+            <LinearLayout android:orientation="vertical" android:id="@+id/saved_qr_save_option_layout" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+                <TextView android:textSize="20sp" android:textStyle="bold" android:textColor="?attr/iconColorPrimary" android:gravity="center_horizontal" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="4dp" android:text="@string/share_to"/>
+                <LinearLayout android:orientation="horizontal" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10dp">
+                    <FrameLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"/>
+                    <FrameLayout android:id="@+id/share_to_whatsapp" android:background="?attr/selectableItemBackground" android:layout_width="wrap_content" android:layout_height="match_parent">
+                        <LinearLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:layout_width="80dp" android:layout_height="wrap_content">
+                            <ImageView android:layout_gravity="center_horizontal" android:id="@+id/whatsapp_share" android:padding="3dp" android:layout_width="40dp" android:layout_height="40dp"/>
+                            <TextView android:textSize="14sp" android:textColor="@color/blue" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/share_to_whatsup"/>
+                        </LinearLayout>
+                    </FrameLayout>
+                    <FrameLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"/>
+                    <FrameLayout android:id="@+id/share_to_facebook" android:background="?attr/selectableItemBackground" android:layout_width="wrap_content" android:layout_height="match_parent">
+                        <LinearLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                            <ImageView android:layout_gravity="center_horizontal" android:id="@+id/facebook_share" android:padding="3dp" android:layout_width="40dp" android:layout_height="40dp"/>
+                            <TextView android:textSize="14sp" android:textColor="@color/blue" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:layout_width="80dp" android:layout_height="wrap_content" android:text="@string/share_to_facebook"/>
+                        </LinearLayout>
+                    </FrameLayout>
+                    <FrameLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"/>
+                    <FrameLayout android:id="@+id/share_to_instagram" android:background="?attr/selectableItemBackground" android:layout_width="wrap_content" android:layout_height="match_parent">
+                        <LinearLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:layout_width="80dp" android:layout_height="wrap_content">
+                            <ImageView android:layout_gravity="center_horizontal" android:id="@+id/instagram_share" android:padding="3dp" android:layout_width="40dp" android:layout_height="40dp"/>
+                            <TextView android:textSize="14sp" android:textColor="@color/blue" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/share_to_insta"/>
+                        </LinearLayout>
+                    </FrameLayout>
+                    <FrameLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"/>
+                    <FrameLayout android:id="@+id/share_to_twitter" android:background="?attr/selectableItemBackground" android:layout_width="80dp" android:layout_height="match_parent">
+                        <LinearLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                            <ImageView android:layout_gravity="center_horizontal" android:id="@+id/twitter_share" android:padding="3dp" android:layout_width="40dp" android:layout_height="40dp"/>
+                            <TextView android:textSize="14sp" android:textColor="@color/blue" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/share_to_twitter"/>
+                        </LinearLayout>
+                    </FrameLayout>
+                    <FrameLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"/>
+                </LinearLayout>
+                <View android:visibility="gone" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+                <TextView android:textSize="20sp" android:textStyle="bold" android:textColor="?attr/iconColorPrimary" android:gravity="center_horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="4dp" android:text="@string/tools"/>
+                <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10dp">
+                    <FrameLayout android:visibility="gone" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"/>
+                    <FrameLayout android:id="@+id/share_to_fb_messenger" android:background="?attr/selectableItemBackground" android:visibility="gone" android:layout_width="80dp" android:layout_height="match_parent">
+                        <LinearLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                            <ImageView android:layout_gravity="center_horizontal" android:id="@+id/fb_messenger_share" android:padding="3dp" android:layout_width="40dp" android:layout_height="40dp"/>
+                            <TextView android:textSize="14sp" android:textColor="@color/blue" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/share_to_messenger"/>
+                        </LinearLayout>
+                    </FrameLayout>
+                    <FrameLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"/>
+                    <FrameLayout android:id="@+id/share_to" android:background="?attr/selectableItemBackground" android:layout_width="80dp" android:layout_height="match_parent">
+                        <LinearLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                            <ImageView android:layout_gravity="center_horizontal" android:id="@+id/share_to_any" android:padding="3dp" android:layout_width="40dp" android:layout_height="40dp"/>
+                            <TextView android:textSize="14sp" android:textColor="@color/blue" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/share"/>
+                        </LinearLayout>
+                    </FrameLayout>
+                    <FrameLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"/>
+                    <FrameLayout android:id="@+id/save_to_gallery" android:background="?attr/selectableItemBackground" android:layout_width="80dp" android:layout_height="match_parent">
+                        <LinearLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                            <ImageView android:layout_gravity="center_horizontal" android:id="@+id/save_gallery" android:padding="3dp" android:layout_width="40dp" android:layout_height="40dp"/>
+                            <TextView android:textSize="14sp" android:textColor="@color/blue" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/save_to_gallery"/>
+                        </LinearLayout>
+                    </FrameLayout>
+                    <FrameLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"/>
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

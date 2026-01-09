@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="8dp" android:layout_marginTop="16dp" android:layout_marginRight="8dp" android:layout_marginBottom="16dp" app:cardCornerRadius="5dp" app:cardElevation="8dp" app:strokeColor="?attr/primaryDividerColor" app:strokeWidth="1dp">
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:id="@+id/top" android:background="?attr/colorSurface" android:layout_width="match_parent" android:layout_height="100dp">
+            <ImageView android:layout_gravity="center" android:id="@+id/icon" android:layout_width="50dp" android:layout_height="50dp" android:layout_margin="10dp" android:src="@drawable/photo_editor"/>
+            <TextView android:textSize="16sp" android:gravity="left" android:layout_gravity="center" android:id="@+id/name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="10dp" android:text="File Manager - Local and Cloud File Explorer" android:shadowColor="@color/grey_300" android:layout_alignLeft="@+id/icon"/>
+        </LinearLayout>
+        <RelativeLayout android:id="@+id/material_drawer_account_header" android:layout_width="match_parent" android:layout_height="250dp" android:layout_below="@+id/top">
+            <ProgressBar android:id="@+id/banner_image_progress" android:layout_width="50dp" android:layout_height="50dp" android:layout_centerInParent="true"/>
+            <com.cv.lufick.common.ViewTypeModels.AutoScrollViewPager android:id="@+id/banner_slide" android:layout_width="match_parent" android:layout_height="match_parent"/>
+            <RelativeLayout android:background="@drawable/transparent_gradient_bg" android:layout_width="match_parent" android:layout_height="60dp" android:layout_alignParentBottom="true">
+                <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true">
+                    <Button android:textSize="10sp" android:id="@+id/install_app_btn" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="8dp" android:text="@string/install_now"/>
+                    <LinearLayout android:layout_gravity="center" android:id="@+id/share_layout" android:background="@color/black_50" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8dp" android:layout_marginRight="8dp" android:layout_marginStart="8dp" android:layout_marginEnd="8dp">
+                        <com.mikepenz.iconics.view.IconicsImageView android:id="@+id/share_icon" android:padding="6dp" android:visibility="visible" android:layout_width="36dp" android:layout_height="36dp" app:iiv_color="@color/white" app:iiv_size="36dp"/>
+                    </LinearLayout>
+                </LinearLayout>
+                <com.tbuonomo.viewpagerdotsindicator.DotsIndicator android:id="@+id/oa_dots_indicator" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8dp" android:layout_marginBottom="20dp" android:layout_alignParentBottom="true" app:dotsColor="@color/white" app:dotsCornerRadius="4dp" app:dotsSize="8dp" app:dotsSpacing="4dp" app:dotsWidthFactor="2.5" app:progressMode="true" app:selectedDotColor="@color/blue"/>
+                <com.google.android.material.tabs.TabLayout android:id="@+id/tabDots" android:layout_width="wrap_content" android:layout_height="20dp" android:layout_margin="8dp" android:layout_centerVertical="true" app:tabBackground="@drawable/tab_selector" app:tabGravity="center" app:tabIndicatorHeight="0dp"/>
+            </RelativeLayout>
+        </RelativeLayout>
+    </RelativeLayout>
+</com.google.android.material.card.MaterialCardView>

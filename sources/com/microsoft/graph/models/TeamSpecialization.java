@@ -1,0 +1,13 @@
+package com.microsoft.graph.models;
+/* loaded from: classes4.dex */
+public enum TeamSpecialization {
+    NONE,
+    EDUCATION_STANDARD,
+    EDUCATION_CLASS,
+    EDUCATION_PROFESSIONAL_LEARNING_COMMUNITY,
+    EDUCATION_STAFF,
+    HEALTHCARE_STANDARD,
+    HEALTHCARE_CARE_COORDINATION,
+    UNKNOWN_FUTURE_VALUE,
+    UNEXPECTED_VALUE
+}

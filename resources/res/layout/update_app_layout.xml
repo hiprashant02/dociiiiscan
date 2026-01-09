@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <androidx.cardview.widget.CardView android:id="@+id/card_view" android:visibility="visible" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="5dp" android:foreground="?android:attr/selectableItemBackground" app:cardBackgroundColor="?attr/colorSurface">
+        <RelativeLayout android:layout_gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:orientation="horizontal" android:id="@+id/text_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="4dp">
+                <ImageView android:id="@+id/image" android:padding="8dp" android:layout_width="48dp" android:layout_height="48dp" android:src="@drawable/menu_play_icon"/>
+                <TextView android:textSize="14sp" android:gravity="start|center_vertical" android:layout_gravity="center" android:id="@+id/text" android:padding="4dp" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/new_version_update_info"/>
+            </LinearLayout>
+            <LinearLayout android:gravity="end" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="4dp" android:layout_below="@+id/text_container">
+                <Button android:textSize="12sp" android:id="@+id/close" android:padding="12dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="12dp" android:minWidth="0dp" android:minHeight="0dp" android:text="@string/close" android:layout_marginEnd="12dp" style="@style/Widget.AppCompat.Button"/>
+                <Button android:textSize="12sp" android:id="@+id/update" android:padding="12dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="12dp" android:minWidth="0dp" android:minHeight="0dp" android:text="@string/update" android:layout_marginEnd="12dp" style="@style/Widget.AppCompat.Button.Colored"/>
+            </LinearLayout>
+        </RelativeLayout>
+    </androidx.cardview.widget.CardView>
+</RelativeLayout>

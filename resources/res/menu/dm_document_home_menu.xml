@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/search_section" android:visible="true" android:orderInCategory="101" android:title="@string/search" app:actionViewClass="androidx.appcompat.widget.SearchView" app:ico_color="?attr/iconColorSecondary" app:ico_icon="cmd_magnify" app:ico_padding="3dp" app:ico_size="24dp" app:showAsAction="collapseActionView|always"/>
+    <item android:id="@+id/empty" android:orderInCategory="103" android:title="@string/more" app:ico_color="?attr/iconColorSecondary" app:ico_icon="cmd_dots_vertical" app:ico_padding="3dp" app:ico_size="24dp" app:showAsAction="always">
+        <menu>
+            <item android:id="@+id/import_doc" android:title="@string/import_document" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cds_picture_as_pdf" app:ico_padding="3dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+            <item android:id="@+id/pdf_options" android:title="@string/pdf_tools" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_tools" app:ico_padding="4dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+            <item android:id="@+id/sort_by_section" android:title="@string/sort_by" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_import" app:ico_padding="4dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+            <item android:id="@+id/multi_select" android:title="@string/multi_select" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_checkbox_marked_outline" app:ico_padding="4dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+            <item android:id="@+id/create_folder" android:title="@string/create_folder" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_folder_plus" app:ico_padding="3dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+            <item android:id="@+id/sync_now" android:title="@string/Sync_now" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_cloud_sync" app:ico_padding="3dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+        </menu>
+    </item>
+</menu>

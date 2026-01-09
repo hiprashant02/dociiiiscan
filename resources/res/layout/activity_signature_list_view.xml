@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent">
+    <com.google.android.material.appbar.AppBarLayout android:id="@+id/signature_appbar_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:elevation="6dp">
+        <androidx.appcompat.widget.Toolbar android:theme="@style/AppToolbarStyle" android:id="@+id/signature_toolbar" android:layout_width="match_parent" android:layout_height="?attr/actionBarSize">
+            <RelativeLayout android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+                <TextView android:textSize="16sp" android:textColor="?attr/iconColorSecondary" android:ellipsize="end" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="150dp" android:text="@string/signature" android:singleLine="true"/>
+                <com.mikepenz.iconics.view.IconicsImageView android:id="@+id/signature_help_icon" android:focusable="true" android:clickable="true" android:layout_width="24dp" android:layout_height="24dp" android:layout_marginEnd="18dp" android:layout_alignParentEnd="true" app:iiv_color="?attr/colorSecondary" app:iiv_icon="cmd_help_circle"/>
+            </RelativeLayout>
+        </androidx.appcompat.widget.Toolbar>
+    </com.google.android.material.appbar.AppBarLayout>
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@+id/empty_signature_list" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@+id/signature_appbar_layout">
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.mikepenz.iconics.view.IconicsImageView android:id="@+id/inside_imageview" android:layout_width="120dp" android:layout_height="120dp" android:layout_margin="8dp" app:iiv_color="@color/md_grey_500" app:iiv_icon="cmd_border_none_variant" app:iiv_padding="8dp"/>
+            <com.mikepenz.iconics.view.IconicsImageView android:id="@+id/outside_image" android:layout_width="50dp" android:layout_height="50dp" android:layout_marginTop="10dp" android:layout_marginBottom="10dp" android:layout_alignLeft="@+id/inside_imageview" android:layout_alignTop="@+id/inside_imageview" android:layout_alignRight="@+id/inside_imageview" android:layout_alignBottom="@+id/inside_imageview" android:layout_marginStart="10dp" android:layout_marginEnd="10dp" app:iiv_color="@color/md_grey_500" app:iiv_icon="cmd_draw" app:iiv_padding="20dp"/>
+        </RelativeLayout>
+        <TextView android:textSize="20sp" android:textStyle="bold" android:textColor="@color/md_grey_500" android:gravity="center" android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/no_signature_found" android:maxLines="1"/>
+        <TextView android:textSize="20sp" android:textColor="@color/md_grey_500" android:gravity="center" android:layout_gravity="center" android:padding="5dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/tap_on_to_add_signature" android:maxLines="2"/>
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/signature_list_view" android:scrollbars="vertical" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@+id/signature_appbar_layout" android:layout_centerInParent="true"/>
+    <LinearLayout android:orientation="vertical" android:id="@+id/signature_add_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="16dp" android:layout_marginBottom="32dp" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" android:layout_marginEnd="16dp" android:layout_alignParentEnd="true">
+        <com.google.android.material.card.MaterialCardView android:layout_gravity="center" android:id="@+id/signature_card_view" android:focusable="true" android:clickable="true" android:layout_width="50dp" android:layout_height="50dp" android:foreground="?attr/selectableItemBackground" app:cardBackgroundColor="?attr/colorSecondary" app:cardCornerRadius="25dp" app:cardElevation="2dp">
+            <com.mikepenz.iconics.view.IconicsImageView android:layout_gravity="center" android:id="@+id/add_signature_btn" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.card.MaterialCardView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" app:cardCornerRadius="6dp" app:cardElevation="2dp">
+            <TextView android:textSize="14sp" android:textStyle="bold" android:textColor="?attr/colorOnBackground" android:id="@+id/add_signature_txt" android:background="?attr/bottomToolbarBGColor" android:padding="4dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/add_signature"/>
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+</RelativeLayout>

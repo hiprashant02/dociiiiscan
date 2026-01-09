@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="@dimen/toolbar_height" android:layout_height="@dimen/toolbar_height" android:layout_marginLeft="0.5dp" android:layout_marginTop="8dp" android:layout_marginRight="0.5dp" style="@style/ToolStyle">
+    <RelativeLayout android:id="@+id/contentHolder" android:background="@drawable/pse_item_border" android:layout_width="24dp" android:layout_height="24dp" android:layout_centerHorizontal="true" style="@style/ToolStyle"/>
+    <TextView android:gravity="center" android:id="@+id/label" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/none" android:maxLines="5" android:lines="5" android:layout_below="@+id/contentHolder" style="@style/ToolStyle.LabelStyle"/>
+</RelativeLayout>

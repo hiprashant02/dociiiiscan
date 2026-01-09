@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/header_layout" android:layout_width="match_parent" android:layout_height="32dp">
+    <RelativeLayout android:gravity="center" android:id="@+id/close_btn" android:background="?android:attr/selectableItemBackground" android:layout_width="40dp" android:layout_height="40dp" android:layout_marginLeft="8dp" android:layout_marginStart="8dp">
+        <com.google.android.material.card.MaterialCardView android:focusable="true" android:layout_width="24dp" android:layout_height="24dp" app:cardBackgroundColor="@color/grey_300">
+            <com.mikepenz.iconics.view.IconicsImageView android:layout_width="match_parent" android:layout_height="match_parent" app:iiv_color="@color/grey_900" app:iiv_icon="cmd_close" app:iiv_padding="6dp"/>
+        </com.google.android.material.card.MaterialCardView>
+    </RelativeLayout>
+    <com.mikepenz.iconics.view.IconicsImageView android:id="@+id/prem_crown" android:layout_width="32dp" android:layout_height="32dp" android:layout_margin="8dp" android:layout_toLeftOf="@+id/prem_header_textview" android:layout_centerVertical="true" android:layout_toStartOf="@+id/prem_header_textview" app:iiv_color="@color/amber_900" app:iiv_icon="cmd_crown" app:iiv_padding="4dp"/>
+    <TextView android:textAppearance="?attr/textAppearanceSubtitle1" android:id="@+id/prem_header_textview" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/premium" android:layout_centerInParent="true"/>
+    <com.mikepenz.iconics.view.IconicsImageView android:id="@+id/premium_more" android:background="?android:attr/selectableItemBackground" android:focusable="true" android:clickable="true" android:layout_width="40dp" android:layout_height="40dp" android:layout_marginRight="8dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_marginEnd="8dp" android:layout_alignParentEnd="true" app:iiv_color="?attr/iconColorPrimary" app:iiv_icon="cmd_dots_vertical" app:iiv_padding="10dp"/>
+    <View android:background="?attr/primaryDividerColor" android:visibility="gone" android:layout_width="match_parent" android:layout_height="1dp" android:layout_alignParentBottom="true"/>
+</RelativeLayout>

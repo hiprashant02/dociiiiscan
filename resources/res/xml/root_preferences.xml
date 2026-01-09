@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory app:icon="@drawable/settings_icon" app:title="Internal Settings for testing">
+        <SwitchPreferenceCompat android:defaultValue="false" app:key="SHOW_INTERNAL_SETTINGS_IN_DRAWER_MENU" app:title="Internal Settings in Drawer"/>
+    </PreferenceCategory>
+    <PreferenceCategory app:title="Premium Purchase Settings">
+        <SwitchPreferenceCompat android:defaultValue="false" app:key="PRE_ACC_KEY" app:title="Enable Premium"/>
+        <SwitchPreferenceCompat app:key="CONSUME_PREFERENCE" app:title="Enable Consume"/>
+        <Preference app:key="CONSUME_MAIN_PURCHASE" app:title="Consume main purchase"/>
+        <Preference app:key="START_PREM_ACTIVITY" app:title="Start purchase screen"/>
+        <Preference app:key="START_SUPPORT_DEVELOPMENT_ACTIVITY" app:title="Start support development screen"/>
+        <SwitchPreferenceCompat app:defaultValue="false" app:key="TEST_ENABLE_PAID_THEME" app:title="Enable Theme"/>
+        <Preference app:key="CONSUME_THEME_PURCHASE" app:title="Consume theme purchase"/>
+    </PreferenceCategory>
+    <PreferenceCategory app:title="Server Banner Settings">
+        <SwitchPreferenceCompat android:summary="debug | showOnlyThisBanner" android:defaultValue="false" app:key="SHOW_ALL_SERVER_BANNER" app:title="Show all server banner"/>
+        <SwitchPreferenceCompat android:defaultValue="false" app:key="SKIP_TIME_INTERVAL" app:title="Ignore time check"/>
+        <SwitchPreferenceCompat android:defaultValue="false" app:key="LOAD_ALWAYS_FIREBASE_CONFIG" app:title="Load Always Firebase Config"/>
+        <SwitchPreferenceCompat android:defaultValue="false" app:key="SHOW_TEMPLATE_JSON_SHARE_DIALOG" app:title="Show template json share dialog"/>
+        <Preference app:key="START_FIREBASE_NOTIFICATION_KEY_DIALOG" app:title="Start firebase notification key dialog"/>
+    </PreferenceCategory>
+    <PreferenceCategory app:title="Generate Dummy data on Home Screen">
+        <Preference app:key="CREATE_IMAGE_DOCUMENTS_WITH_FOLDERS" app:title="Create Dummy Image Documents/Folders"/>
+        <Preference app:key="CREATE_DOCUMENTS_WITH_FOLDERS" app:title="Create Dummy PDF/TXT Documents/Folders"/>
+    </PreferenceCategory>
+    <PreferenceCategory app:title="Other Settings">
+        <Preference app:key="SEND_CRASHLITICS_CRASH" app:title="Send crashlitics crash"/>
+        <SwitchPreferenceCompat android:defaultValue="false" app:key="DEBUG_SYNC_INTERVAL_TIME" app:title="Debug sync interval 60 minutes"/>
+        <SwitchPreferenceCompat android:defaultValue="false" app:key="SHOW_OCR_TEXT_OVER_PDF" app:title="Show ocr text over PDF."/>
+        <SwitchPreferenceCompat android:defaultValue="false" android:summaryOn="Always show premium request dialog on start of the app." android:summaryOff="Interval in days: 1,7,7,7,7,15,15,...." app:key="INTERNAL_SHOW_PREMIUM_DIALOG_ALWAYS" app:title="Show Premium Dialog"/>
+        <SwitchPreferenceCompat android:defaultValue="false" app:key="ALWAYS_SHOW_INTRO_SCREEN_ON_START" app:title="Always show intro screen on app start."/>
+    </PreferenceCategory>
+</PreferenceScreen>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent">
+    <com.google.android.material.appbar.AppBarLayout android:id="@+id/app_bar_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:elevation="6dp">
+        <androidx.appcompat.widget.Toolbar android:theme="@style/AppToolbarStyle" android:id="@+id/toolbar" android:layout_width="match_parent" android:layout_height="?attr/actionBarSize"/>
+    </com.google.android.material.appbar.AppBarLayout>
+    <RelativeLayout android:id="@+id/logo_layout" android:background="?attr/colorPrimary" android:layout_width="match_parent" android:layout_height="120dp" android:layout_below="@+id/app_bar_layout">
+        <com.google.android.material.card.MaterialCardView android:id="@+id/upload_icon_card" android:focusable="true" android:clickable="true" android:layout_width="60dp" android:layout_height="60dp" android:foreground="?attr/selectableItemBackground" android:layout_centerInParent="true" app:cardBackgroundColor="?attr/colorPrimary" app:cardCornerRadius="30dp" app:cardElevation="6dp" app:strokeWidth="0dp">
+            <com.mikepenz.iconics.view.IconicsImageView android:gravity="center" android:id="@+id/upload_icon" android:background="?attr/selectableItemBackgroundBorderless" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"/>
+        </com.google.android.material.card.MaterialCardView>
+    </RelativeLayout>
+    <TextView android:textColor="?attr/colorSecondary" android:id="@+id/sync_info" android:padding="12dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="@string/pls_select_cloud_storage" android:layout_below="@+id/logo_layout"/>
+    <View android:layout_gravity="bottom" android:id="@+id/bottom_line" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_below="@+id/sync_info" style="@style/DividerStyle"/>
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/recycler_view" android:padding="4dp" android:scrollbars="vertical" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:layout_below="@+id/bottom_line"/>
+</RelativeLayout>

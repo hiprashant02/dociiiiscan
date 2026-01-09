@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/bottom_menu_title" android:title="@string/create">
+        <menu>
+            <item android:id="@+id/bucket_save_pdf" android:title="@string/share_as_pdf" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_share_variant" app:ico_padding="2dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+            <item android:id="@+id/bucket_add_tag" android:title="@string/tags" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_tag_plus" app:ico_padding="2dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+            <item android:id="@+id/move" android:title="@string/move" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_exit_to_app" app:ico_padding="1dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+            <item android:id="@+id/bucket_rename" android:title="@string/rename" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_rename_box" app:ico_padding="2dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+            <item android:id="@+id/lock_menu" android:title="@string/lock" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_lock" app:ico_padding="2dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+            <item android:id="@+id/bucket_color" android:title="@string/set_bucket_color" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_palette" app:ico_padding="2dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+            <item android:id="@+id/bucket_shortcut" android:title="@string/add_desktop_shortcut" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_folder_plus" app:ico_padding="2dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+            <item android:id="@+id/bucket_delete" android:title="@string/delete" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_delete" app:ico_padding="1dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+        </menu>
+    </item>
+</menu>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent">
+    <ScrollView android:id="@+id/main_content" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@+id/watch_now_container">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <androidx.cardview.widget.CardView android:id="@+id/header" android:layout_width="match_parent" android:layout_height="100dp" android:layout_margin="8dp" android:layout_marginBottom="16dp" app:cardBackgroundColor="@color/green_500" app:cardCornerRadius="8dp" app:cardElevation="8dp">
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                    <TextView android:textSize="18sp" android:textColor="@color/white" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/watch_a_video_to_unlock_premium_features" android:layout_centerInParent="true"/>
+                </RelativeLayout>
+            </androidx.cardview.widget.CardView>
+            <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="80dp">
+                <ImageView android:layout_width="60dp" android:layout_height="60dp" android:layout_margin="8dp" android:src="@drawable/camera_scan_color_icon"/>
+                <TextView android:textSize="16sp" android:gravity="start|center_vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="8dp" android:text="@string/dos_scanner_unlimited_free_sub_title"/>
+            </LinearLayout>
+            <View android:background="@color/grey_300" android:layout_width="match_parent" android:layout_height="2dp" android:layout_marginLeft="16dp" android:layout_marginRight="16dp"/>
+            <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="80dp">
+                <ImageView android:layout_width="60dp" android:layout_height="60dp" android:layout_margin="8dp" android:src="@drawable/collage_color_square_icon"/>
+                <TextView android:textSize="16sp" android:gravity="start|center_vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="8dp" android:text="@string/collage_unlock_info"/>
+            </LinearLayout>
+            <View android:background="@color/grey_300" android:layout_width="match_parent" android:layout_height="2dp" android:layout_marginLeft="16dp" android:layout_marginRight="16dp"/>
+            <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="80dp">
+                <ImageView android:layout_width="60dp" android:layout_height="60dp" android:layout_margin="8dp" android:src="@drawable/ocr_color_icon"/>
+                <TextView android:textSize="16sp" android:gravity="start|center_vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="8dp" android:text="@string/ocr_info_text"/>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/watch_now_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="8dp" android:layout_alignParentBottom="true">
+        <com.facebook.shimmer.ShimmerFrameLayout android:layout_gravity="center" android:id="@+id/shimmer_view_container" android:layout_width="match_parent" android:layout_height="wrap_content" app:shimmer_base_alpha="1" app:shimmer_colored="false" app:shimmer_highlight_alpha="0.3" app:shimmer_tilt="40">
+            <Button android:textSize="20sp" android:id="@+id/watch_now" android:padding="16dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/watch_now" style="@style/Widget.AppCompat.Button.Colored"/>
+        </com.facebook.shimmer.ShimmerFrameLayout>
+    </LinearLayout>
+</RelativeLayout>

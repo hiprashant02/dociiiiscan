@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <at.grabner.circleprogress.CircleProgressView android:id="@+id/progress_view_ring" android:layout_width="50dp" android:layout_height="50dp" android:layout_marginLeft="24dp" android:layout_marginTop="20dp" android:layout_marginRight="24dp" android:layout_marginBottom="20dp" app:cpv_barWidth="5dp" app:cpv_maxValue="100" app:cpv_rimWidth="5dp" app:cpv_value="50"/>
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="24dp">
+            <TextView android:textSize="15sp" android:id="@+id/progress_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/please_wait_progress" android:fontFamily="sans-serif-medium"/>
+            <TextView android:textSize="12sp" android:id="@+id/warning_progress_text" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="0dp" android:layout_marginBottom="6dp" android:text="@string/please_do_not_minimize_or_close_the_app_while_processing" android:fontFamily="sans-serif-medium"/>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

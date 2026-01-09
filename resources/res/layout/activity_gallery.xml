@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+    <com.google.android.material.appbar.AppBarLayout android:id="@+id/app_bar_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:elevation="6dp">
+        <androidx.appcompat.widget.Toolbar android:theme="@style/AppToolbarStyle" android:id="@+id/toolbar" android:layout_width="match_parent" android:layout_height="?attr/actionBarSize"/>
+    </com.google.android.material.appbar.AppBarLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <LinearLayout android:orientation="vertical" android:layout_width="90dp" android:layout_height="match_parent">
+            <androidx.recyclerview.widget.RecyclerView android:id="@+id/Bucket_list" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="match_parent"/>
+        </LinearLayout>
+        <View android:layout_width="1dp" android:layout_height="match_parent" style="@style/DividerStyle"/>
+        <com.qtalk.recyclerviewfastscroller.RecyclerViewFastScroller android:id="@+id/fastscroller" android:layout_width="match_parent" android:layout_height="match_parent" app:addLastItemPadding="false" app:handleDrawable="@drawable/gallery_custom_scroll_view" app:handleHasFixedSize="false" app:handleHeight="34dp" app:handleWidth="22dp">
+            <androidx.recyclerview.widget.RecyclerView android:id="@+id/BucketImage_list" android:layout_width="match_parent" android:layout_height="match_parent"/>
+        </com.qtalk.recyclerviewfastscroller.RecyclerViewFastScroller>
+    </LinearLayout>
+    <View android:visibility="visible" android:layout_width="match_parent" android:layout_height="2dp" style="@style/DividerStyle"/>
+    <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="72dp" app:cardCornerRadius="0dp" app:cardElevation="0dp" app:strokeColor="?attr/primaryDividerColor" app:strokeWidth="0dp">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent">
+            <androidx.recyclerview.widget.RecyclerView android:id="@+id/selectedImagesList" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"/>
+            <View android:background="?attr/primaryDividerColor" android:layout_width="1dp" android:layout_height="match_parent"/>
+            <RelativeLayout android:id="@+id/btnSelected" android:background="?attr/selectableItemBackgroundBorderless" android:focusable="true" android:clickable="true" android:layout_width="80dp" android:layout_height="match_parent">
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <TextView android:textAppearance="@style/TextAppearance.MaterialComponents.Button" android:gravity="center" android:id="@+id/numImages" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="0"/>
+                    <TextView android:textAppearance="@style/TextAppearance.MaterialComponents.Button" android:gravity="center" android:id="@+id/done_button_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/done_button"/>
+                </LinearLayout>
+                <RelativeLayout android:id="@+id/loading_progress_layout" android:background="@color/white_85" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <ProgressBar android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="16dp"/>
+                </RelativeLayout>
+            </RelativeLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <View android:visibility="visible" android:layout_width="match_parent" android:layout_height="2dp" style="@style/DividerStyle"/>
+</LinearLayout>

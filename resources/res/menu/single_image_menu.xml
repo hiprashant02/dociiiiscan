@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ic_edit_white_24dp" android:id="@+id/re_edit" android:orderInCategory="100" android:title="@string/re_edit" app:showAsAction="ifRoom"/>
+    <item android:icon="@drawable/ic_share_white_24dp" android:id="@+id/share" android:orderInCategory="100" android:title="@string/share" app:showAsAction="ifRoom"/>
+    <item android:icon="@drawable/ic_delete_white_24dp" android:id="@+id/delete" android:title="@string/delete" app:showAsAction="never"/>
+</menu>

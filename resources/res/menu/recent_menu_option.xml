@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/bottom_menu_title" android:title="@string/create">
+        <menu>
+            <item android:id="@+id/menu_save" android:title="@string/share_as_pdf" app:ico_color="@color/primary_dark" app:ico_icon="cds_document_file_pdf1" app:ico_padding="1dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+            <item android:id="@+id/menu_share" android:title="@string/save_as_pdf" app:ico_color="@color/primary_dark" app:ico_icon="cmd_share_variant" app:ico_padding="1dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+        </menu>
+    </item>
+</menu>

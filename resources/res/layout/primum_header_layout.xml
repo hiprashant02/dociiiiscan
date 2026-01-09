@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:background="?attr/colorPrimary" android:layout_width="match_parent" android:layout_height="220dp">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="24dp">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="16dp" android:paddingRight="16dp" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@+id/header_bottom_toolbar">
+            <com.google.android.material.card.MaterialCardView android:id="@+id/profile_icon_card" android:focusable="true" android:clickable="true" android:layout_width="56dp" android:layout_height="56dp" android:foreground="?attr/selectableItemBackground" app:cardCornerRadius="28dp" app:strokeColor="@color/white" app:strokeWidth="2dp">
+                <ImageView android:id="@+id/user_profile_img" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/user_profile_portrait" android:scaleType="centerCrop"/>
+            </com.google.android.material.card.MaterialCardView>
+            <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@+id/profile_text_container" android:background="?attr/selectableItemBackground" android:padding="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textSize="16sp" android:textStyle="bold" android:textColor="@color/white" android:ellipsize="end" android:id="@+id/user_name_txt" android:padding="4dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/username" android:maxLines="1"/>
+                <TextView android:textSize="14sp" android:textColor="@color/white" android:ellipsize="end" android:id="@+id/email_txt" android:padding="4dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/email_hint" android:maxLines="1"/>
+                <TextView android:textSize="14sp" android:textColor="@color/white" android:ellipsize="end" android:id="@+id/cloud_txt" android:padding="4dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/email_hint" android:maxLines="1"/>
+            </LinearLayout>
+        </LinearLayout>
+        <View android:background="?attr/primaryDividerColor" android:visibility="visible" android:layout_width="match_parent" android:layout_height="1dp" android:layout_above="@+id/header_bottom_toolbar"/>
+        <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@+id/header_bottom_toolbar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_above="@+id/include_premium_layout">
+            <TextView android:textSize="12sp" android:textColor="@color/white" android:id="@+id/last_sync_time" android:padding="4dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12dp" android:layout_marginRight="12dp" android:text="@string/last_sync_time" android:layout_marginStart="12dp"/>
+            <TextView android:textSize="12sp" android:textColor="@color/white" android:id="@+id/total_space_consumed_txt" android:padding="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12dp" android:text="@string/cloud_space" android:layout_marginStart="12dp"/>
+        </LinearLayout>
+        <include android:id="@+id/include_premium_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" layout="@layout/premium_row_layout"/>
+    </RelativeLayout>
+</FrameLayout>

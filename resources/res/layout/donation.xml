@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:animateLayoutChanges="true">
+    <com.google.android.material.card.MaterialCardView android:id="@+id/sub" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="8dp" android:foreground="?android:attr/selectableItemBackground" app:cardCornerRadius="12dp">
+        <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:background="@drawable/do_premium_banner_bg" android:paddingLeft="12dp" android:paddingTop="8dp" android:paddingRight="12dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <ImageView android:id="@+id/image" android:padding="5dp" android:layout_width="48dp" android:layout_height="48dp" android:src="@drawable/icon_luncher"/>
+                <TextView android:textSize="15sp" android:textColor="@color/white" android:id="@+id/text" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="4dp" android:text="@string/buy_now_pro" android:fontFamily="sans-serif-medium"/>
+            </LinearLayout>
+            <LinearLayout android:gravity="end" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp">
+                <TextView android:textAppearance="?attr/textAppearanceHeadline6" android:textSize="13sp" android:textColor="@color/white" android:gravity="end" android:id="@+id/close_text" android:background="?android:attr/selectableItemBackground" android:padding="4dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8dp" android:text="@string/close" android:textAllCaps="true"/>
+                <TextView android:textAppearance="?attr/textAppearanceHeadline6" android:textSize="13sp" android:textColor="@color/white" android:gravity="end" android:id="@+id/primium_never_remind" android:background="?android:attr/selectableItemBackground" android:padding="4dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8dp" android:text="@string/never_remind" android:textAllCaps="true"/>
+                <TextView android:textAppearance="?attr/textAppearanceHeadline6" android:textSize="13sp" android:textColor="@color/white" android:gravity="end" android:id="@+id/buy_now" android:background="?android:attr/selectableItemBackground" android:padding="4dp" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/learn_more" android:textAllCaps="true"/>
+            </LinearLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</RelativeLayout>

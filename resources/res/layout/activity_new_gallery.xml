@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+    <com.google.android.material.appbar.AppBarLayout android:id="@+id/app_bar_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:elevation="6dp">
+        <androidx.appcompat.widget.Toolbar android:theme="@style/AppToolbarStyle" android:id="@+id/toolbar" android:layout_width="match_parent" android:layout_height="?attr/actionBarSize" app:contentInsetStartWithNavigation="0dp">
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@+id/toolbar_text_parent" android:padding="4dp" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginTop="4dp" android:layout_marginBottom="4dp" android:foreground="?android:attr/selectableItemBackground" android:minWidth="48dp">
+                <TextView android:textSize="16sp" android:textColor="?attr/iconColorSecondary" android:gravity="center" android:id="@+id/toolbar_text" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                <com.mikepenz.iconics.view.IconicsImageView android:id="@+id/dropdown_icon" android:layout_width="24dp" android:layout_height="24dp" app:iiv_color="?attr/iconColorSecondary" app:iiv_icon="cmd_chevron_down" app:iiv_padding="3dp" app:iiv_size="18sp"/>
+            </LinearLayout>
+        </androidx.appcompat.widget.Toolbar>
+    </com.google.android.material.appbar.AppBarLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/bucket_empty_view" android:layout_width="match_parent" android:layout_height="0dp" android:layout_centerInParent="true" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintHorizontal_bias="0.5" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+            <ImageView android:id="@+id/empty_image_view" android:layout_width="300dp" android:layout_height="230dp" android:layout_margin="4dp" android:src="@drawable/gallery_import" android:scaleType="centerCrop"/>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/permission_view_child" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/alerter_text_medium" android:textColor="@color/md_grey_500" android:gravity="center" android:layout_gravity="center" android:padding="4dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/allow_media_permission_to_use_n_app_gallery" android:maxLines="2"/>
+                <Button android:id="@+id/permission_button" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/allow_media_permission" style="@style/Widget.AppCompat.Button.Colored"/>
+                <TextView android:textSize="@dimen/alerter_text_small" android:textColor="@color/md_grey_500" android:gravity="center" android:layout_gravity="center" android:padding="4dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/or_use"/>
+                <Button android:textSize="12sp" android:id="@+id/sys_gallery_button" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="48dp" android:text="@string/sys_gallery" style="@style/Widget.AppCompat.Button.Colored"/>
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@+id/linearLayout2" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0dp" app:layout_constraintBottom_toTopOf="@+id/materialCardView" app:layout_constraintEnd_toEndOf="0" app:layout_constraintHorizontal_bias="0.5" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0" app:layout_constraintVertical_bias="0.5">
+            <FrameLayout android:id="@+id/relativeLayout" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0">
+                <androidx.recyclerview.widget.RecyclerView android:id="@+id/BucketImage_list" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="3dp" android:layout_marginRight="3dp"/>
+                <com.cv.docscanner.helper.FastScroller android:layout_gravity="end" android:orientation="vertical" android:id="@+id/fastscroll" android:background="@color/transparent" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginEnd="2dp"/>
+                <ProgressBar android:layout_gravity="center" android:id="@+id/loader_bar" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            </FrameLayout>
+        </LinearLayout>
+        <com.google.android.material.card.MaterialCardView android:id="@+id/materialCardView" android:visibility="gone" android:layout_width="match_parent" android:layout_height="82dp" app:cardCornerRadius="0dp" app:cardElevation="0dp" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintHorizontal_bias="0.5" app:layout_constraintStart_toStartOf="0" app:strokeWidth="0dp">
+            <View android:layout_gravity="top" android:layout_width="match_parent" android:layout_height="2dp" style="@style/DividerStyle"/>
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent">
+                <androidx.recyclerview.widget.RecyclerView android:id="@+id/selectedImagesList" android:layout_width="0dp" android:layout_height="match_parent" android:layout_margin="4dp" android:layout_weight="1"/>
+                <View android:background="?attr/primaryDividerColor" android:layout_width="1dp" android:layout_height="match_parent"/>
+                <RelativeLayout android:gravity="center" android:id="@+id/btnSelected" android:background="?attr/colorSecondary" android:focusable="true" android:clickable="true" android:layout_width="90dp" android:layout_height="match_parent" android:foreground="?android:attr/selectableItemBackground">
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:padding="4dp" android:layout_width="match_parent" android:layout_height="match_parent">
+                        <TextView android:textAppearance="@style/TextAppearance.MaterialComponents.Button" android:textSize="16sp" android:textColor="@color/white" android:gravity="center" android:id="@+id/done_button_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/import_button"/>
+                        <TextView android:textAppearance="@style/TextAppearance.MaterialComponents.Button" android:textSize="16sp" android:textColor="@color/white" android:gravity="center" android:id="@+id/numImages" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/_0"/>
+                    </LinearLayout>
+                    <RelativeLayout android:id="@+id/loading_progress_layout" android:background="@color/white_85" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerInParent="true">
+                        <ProgressBar android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="16dp"/>
+                    </RelativeLayout>
+                </RelativeLayout>
+            </LinearLayout>
+            <View android:layout_gravity="bottom" android:layout_width="match_parent" android:layout_height="1dp" style="@style/DividerStyle"/>
+        </com.google.android.material.card.MaterialCardView>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

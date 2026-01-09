@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.cardview.widget.CardView android:id="@+id/qr_url" android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="8dp" app:cardElevation="0dp">
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="200dp" android:layout_margin="10dp">
+                <TextView android:textStyle="bold" android:textColor="?attr/iconColorPrimary" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="*Url:"/>
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+                    <EditText android:id="@+id/qr_website_type_url" android:background="@android:color/transparent" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:maxHeight="100dp" android:hint="Enter your website address..." android:maxLength="150" android:paddingStart="10dp"/>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <FrameLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_margin="1dp" android:layout_weight="1">
+                        <Button android:layout_gravity="center_horizontal" android:id="@+id/qr_website_type_http_btn" android:padding="10dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="http://" android:textAllCaps="false" android:backgroundTint="@android:color/darker_gray"/>
+                    </FrameLayout>
+                    <FrameLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_margin="1dp" android:layout_weight="1">
+                        <Button android:layout_gravity="center_horizontal" android:id="@+id/qr_website_type_https_btn" android:padding="10dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="https://" android:textAllCaps="false" android:backgroundTint="@android:color/darker_gray"/>
+                    </FrameLayout>
+                    <FrameLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_margin="1dp" android:layout_weight="1">
+                        <Button android:layout_gravity="center_horizontal" android:id="@+id/qr_website_type_www_btn" android:padding="10dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="www." android:textAllCaps="false" android:backgroundTint="@android:color/darker_gray"/>
+                    </FrameLayout>
+                    <FrameLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_margin="1dp" android:layout_weight="1">
+                        <Button android:layout_gravity="center_horizontal" android:id="@+id/qr_website_type_com_btn" android:padding="10dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=".com" android:textAllCaps="false" android:backgroundTint="@android:color/darker_gray"/>
+                    </FrameLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

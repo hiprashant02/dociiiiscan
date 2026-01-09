@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:gravity="center" android:id="@+id/progress_sync" android:visibility="visible" android:layout_width="match_parent" android:layout_height="90dp" android:layout_marginLeft="16dp" android:layout_marginRight="16dp">
+    <LinearLayout android:orientation="horizontal" android:id="@+id/progress_linear" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.mikepenz.iconics.view.IconicsImageView android:layout_gravity="left" android:layout_width="48dp" android:layout_height="48dp" app:iiv_color="?attr/colorSecondary" app:iiv_icon="cmd_cellphone" app:iiv_padding="4dp" app:iiv_size="48dp"/>
+        <ProgressBar android:layout_gravity="center" android:id="@+id/progress_infinite" android:visibility="visible" android:layout_width="0dp" android:layout_height="15dp" android:layout_margin="20dp" android:indeterminate="true" android:layout_weight="1" style="@style/Base.Widget.AppCompat.ProgressBar.Horizontal"/>
+        <com.mikepenz.iconics.view.IconicsImageView android:layout_width="48dp" android:layout_height="48dp" app:iiv_color="?attr/colorSecondary" app:iiv_icon="cmd_web" app:iiv_padding="4dp" app:iiv_size="48dp"/>
+    </LinearLayout>
+    <TextView android:textSize="14sp" android:id="@+id/sync_txt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/syncronizing" android:layout_below="@+id/progress_linear" android:layout_centerInParent="true"/>
+</RelativeLayout>

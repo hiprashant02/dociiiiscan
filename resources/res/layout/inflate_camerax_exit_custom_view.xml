@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+    <RelativeLayout android:background="@color/primary_dark" android:padding="16dp" android:layout_width="match_parent" android:layout_height="60dp">
+        <TextView android:textSize="20sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/confirmation" android:layout_alignParentLeft="true" android:layout_centerInParent="true" android:textAllCaps="false" android:layout_alignParentStart="true"/>
+        <com.mikepenz.iconics.view.IconicsImageView android:id="@+id/close_img" android:background="?attr/selectableItemBackgroundBorderless" android:focusable="true" android:clickable="true" android:layout_width="32dp" android:layout_height="32dp" android:layout_alignParentRight="true" android:layout_centerInParent="true" android:layout_alignParentEnd="true" app:iiv_color="@color/white" app:iiv_icon="cmd_close" app:iiv_padding="4dp" app:iiv_size="24dp"/>
+    </RelativeLayout>
+    <TextView android:textSize="14sp" android:padding="8dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="8dp" android:text="@string/are_you_sure_you_want_to_exit"/>
+    <TextView android:textSize="14sp" android:padding="8dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="8dp" android:layout_marginRight="8dp" android:text="@string/it_cannot_be_restored_if_you_delete_images"/>
+</LinearLayout>

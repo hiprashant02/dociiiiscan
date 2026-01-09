@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+    <RelativeLayout android:padding="10dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentLeft="true">
+            <TextView android:textSize="16sp" android:textColor="@color/black" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/quick_access"/>
+            <TextView android:textSize="13sp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/show_recent_documents_summary"/>
+        </LinearLayout>
+        <Switch android:id="@+id/switch_btn" android:layout_width="match_parent" android:layout_height="wrap_content" android:shadowColor="@color/colorAccent" android:layout_alignParentRight="true"/>
+    </RelativeLayout>
+    <TextView android:textSize="16sp" android:paddingLeft="10dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/quick_access_disable_info" android:paddingStart="10dp"/>
+    <LinearLayout android:gravity="right" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp">
+        <Button android:textColor="@color/colorAccent" android:id="@+id/cancel_btn" android:background="@color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cancel" android:textAllCaps="false"/>
+        <Button android:textColor="@color/colorAccent" android:id="@+id/ok_btn" android:background="@color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ok" android:textAllCaps="false"/>
+    </LinearLayout>
+</LinearLayout>

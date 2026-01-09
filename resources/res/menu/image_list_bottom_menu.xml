@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/rename_bottom_menu" android:visible="false" android:title="@string/rename" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_rename_box" app:ico_padding="2dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+    <item android:id="@+id/resize_bottom_menu" android:title="@string/resize" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_arrow_collapse" app:ico_padding="1dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+    <item android:id="@+id/favourite_bottom_menu" android:visible="false" android:title="@string/favourite" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_heart" app:ico_padding="1dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+    <item android:id="@+id/move_bottom_menu" android:title="@string/move" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_cursor_move" app:ico_padding="1dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+    <item android:id="@+id/retake_bottom_menu" android:title="@string/retake" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_camera_account" app:ico_padding="1dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+    <item android:id="@+id/edit_bottom_menu" android:title="@string/batch_edit" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_square_edit_outline" app:ico_padding="1dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+    <item android:id="@+id/manual_edit" android:title="@string/manual_edit" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_checkbox_multiple_marked_circle_outline" app:ico_padding="1dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+    <item android:id="@+id/delete_bottom_menu" android:title="@string/delete" app:ico_color="?attr/iconColorPrimary" app:ico_icon="cmd_delete" app:ico_padding="1dp" app:ico_size="24dp" app:showAsAction="withText|always"/>
+</menu>

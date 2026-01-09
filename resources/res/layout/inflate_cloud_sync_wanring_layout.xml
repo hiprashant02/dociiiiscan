@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent">
+    <RelativeLayout android:id="@+id/header_layout" android:background="@drawable/cloud_sync_warning_header_bg" android:layout_width="match_parent" android:layout_height="70dp">
+        <ImageView android:id="@+id/passport_photo_icon" android:layout_width="50dp" android:layout_height="50dp" android:layout_centerInParent="true" android:contentDescription="@string/passport_photo" app:srcCompat="@drawable/cloud_login"/>
+    </RelativeLayout>
+    <ScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@+id/header_layout">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="24dp" android:layout_marginTop="24dp" android:layout_marginRight="24dp">
+            <TextView android:textSize="14sp" android:id="@+id/message_txt" android:padding="8dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/application_name"/>
+            <CheckBox android:id="@+id/never_remind_me_checkbox" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="24dp" android:text="@string/never_remind"/>
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

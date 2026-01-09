@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+    <RelativeLayout android:background="#000000" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@+id/bottom_linear_view">
+        <com.cv.docscanner.collage.Views.CollageView android:id="@+id/collage" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerInParent="true"/>
+    </RelativeLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/bottom_list_recycl" android:background="?attr/imageBackgroundColor" android:visibility="gone" android:layout_width="match_parent" android:layout_height="72dp" android:layout_above="@+id/bottom_linear_view"/>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/bottom_linear_view" android:layout_width="match_parent" android:layout_height="60dp" android:layout_above="@+id/save_cancel_button_layout">
+        <View android:layout_width="match_parent" android:layout_height="1dp" style="@style/DividerStyle"/>
+        <androidx.recyclerview.widget.RecyclerView android:layout_gravity="center" android:id="@+id/bottom_list" android:layout_width="match_parent" android:layout_height="match_parent"/>
+    </LinearLayout>
+    <RelativeLayout android:orientation="horizontal" android:id="@+id/save_cancel_button_layout" android:layout_width="match_parent" android:layout_height="48dp" android:layout_alignParentBottom="true">
+        <View android:layout_width="match_parent" android:layout_height="1dp" style="@style/DividerStyle"/>
+        <ImageView android:id="@+id/close_collage" android:background="?attr/selectableItemBackgroundBorderless" android:focusable="true" android:clickable="true" android:layout_width="32dp" android:layout_height="32dp" android:layout_marginLeft="32dp" android:layout_centerVertical="true" android:layout_marginStart="32dp"/>
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginRight="32dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_marginEnd="32dp" android:layout_alignParentEnd="true">
+            <ImageView android:id="@+id/premium_icon" android:layout_width="16dp" android:layout_height="16dp" android:src="@drawable/crown_yellow_icon"/>
+            <ImageView android:id="@+id/save_collage" android:background="?attr/selectableItemBackgroundBorderless" android:focusable="true" android:clickable="true" android:layout_width="32dp" android:layout_height="32dp"/>
+        </LinearLayout>
+        <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_alignParentBottom="true" style="@style/DividerStyle"/>
+    </RelativeLayout>
+</RelativeLayout>

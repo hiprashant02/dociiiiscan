@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_alignParentRight="true" android:animateLayoutChanges="true">
+    <LinearLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_toLeftOf="@+id/scroll_handle_semi">
+        <com.google.android.material.card.MaterialCardView android:layout_width="wrap_content" android:layout_height="wrap_content" app:strokeColor="?attr/primaryDividerColor" app:strokeWidth="0.5dp">
+            <TextView android:textSize="12sp" android:id="@+id/page_no_textview" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4dp" android:layout_marginTop="0dp" android:layout_marginRight="4dp" android:layout_marginBottom="0dp" android:text="0/0"/>
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+    <com.google.android.material.card.MaterialCardView android:id="@+id/scroll_handle_semi" android:layout_width="25dp" android:layout_height="match_parent" android:layout_marginTop="4dp" android:layout_marginBottom="4dp" android:layout_alignParentRight="true" app:shapeAppearanceOverlay="@style/ShapeAppearanceOverlay.MaterialCardView.Cut" app:strokeColor="?attr/primaryDividerColor" app:strokeWidth="0.5dp">
+        <RelativeLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.mikepenz.iconics.view.IconicsImageView android:layout_width="24dp" android:layout_height="24dp" app:iiv_color="?attr/iconColorPrimary" app:iiv_icon="cmd_unfold_more_horizontal" app:iiv_padding="2dp" style="@style/ToolStyle.IconStyle"/>
+        </RelativeLayout>
+    </com.google.android.material.card.MaterialCardView>
+</RelativeLayout>
